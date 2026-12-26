@@ -265,6 +265,20 @@ function diffConcepts(prevRec, curRec, yrPrev, yrCur) {
   return out;
 }
 
+function expandBirthYears(text, yr) {
+  if (!text || yr < 1800) return text;
+  const yyCut = yr % 100;
+  return String(text).replace(/\bf\.?\s*(\d{2,4})\b/g, (m, digits) => {
+    if (digits.length === 4) return `f. ${digits}`;
+    if (digits.length === 2) {
+      const n = Number(digits);
+      const full = n > yyCut ? 1700 + n : 1800 + n;
+      return `f. ${full}`;
+    }
+    return m;
+  });
+}
+
 function unitTitle(u) {
   return u.farm_name || u.slot_label || u.id;
 }
@@ -481,10 +495,11 @@ function renderTimeline() {
               const pillCls = /knekt|soldat|rytt/.test(relLow) ? "rel-mil"
                 : (/inbruk|inhys|arm/.test(relLow) || stot > 0 ? "rel-sub"
                   : (/befriad|enkling/.test(relLow) ? "rel-ex" : "rel-fam"));
+              const dispSub = expandBirthYears(s.raw_name, y);
               if (stot > 0) {
-                return `<div class="sub-item sub-hh"><span class="rel-pill ${pillCls}">${esc(s.raw_relation)}</span><strong>${esc(s.raw_name)}</strong><div class="cl">${esc(fmtCounts(scc))}</div></div>`;
+                return `<div class="sub-item sub-hh" title="${esc(s.raw_name)}"><span class="rel-pill ${pillCls}">${esc(s.raw_relation)}</span><strong>${esc(dispSub)}</strong><div class="cl">${esc(fmtCounts(scc))}</div></div>`;
               }
-              return `<div class="sub-item"><span class="rel-pill ${pillCls}">${esc(s.raw_relation)}</span>${esc(s.raw_name)}</div>`;
+              return `<div class="sub-item" title="${esc(s.raw_name)}"><span class="rel-pill ${pillCls}">${esc(s.raw_relation)}</span>${esc(dispSub)}</div>`;
             }).join("")}</div>`
           : "";
 
@@ -501,7 +516,7 @@ function renderTimeline() {
 
         h += `<td class="${cls}" onclick="selCell('${u.id}', ${y})">
           ${hostTag}
-          <div class="rn">${esc(e.raw_name)}${e.raw_birth ? `<span class="birth-tag">${esc(e.raw_birth)}</span>` : ""}</div>
+          <div class="rn">${esc(e.raw_name)}${e.raw_birth ? `<span class="birth-tag" title="${esc(e.raw_birth)}">${esc(expandBirthYears(e.raw_birth, y))}</span>` : ""}</div>
           <div class="cl">${esc(fmtCounts(ccMain))}</div>
           ${subHtml}
           ${detachedHtml}
