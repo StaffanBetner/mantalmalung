@@ -479,7 +479,8 @@ function renderTimeline() {
               const stot = sumCounts(scc);
               const relLow = (s.raw_relation || "").toLowerCase();
               const pillCls = /knekt|soldat|rytt/.test(relLow) ? "rel-mil"
-                : (/inbruk|inhys|arm/.test(relLow) || stot > 0 ? "rel-sub" : "rel-fam");
+                : (/inbruk|inhys|arm/.test(relLow) || stot > 0 ? "rel-sub"
+                  : (/befriad|enkling/.test(relLow) ? "rel-ex" : "rel-fam"));
               if (stot > 0) {
                 return `<div class="sub-item sub-hh"><span class="rel-pill ${pillCls}">${esc(s.raw_relation)}</span><strong>${esc(s.raw_name)}</strong><div class="cl">${esc(fmtCounts(scc))}</div></div>`;
               }
@@ -500,7 +501,7 @@ function renderTimeline() {
 
         h += `<td class="${cls}" onclick="selCell('${u.id}', ${y})">
           ${hostTag}
-          <div class="rn">${esc(e.raw_name)}</div>
+          <div class="rn">${esc(e.raw_name)}${e.raw_birth ? `<span class="birth-tag">${esc(e.raw_birth)}</span>` : ""}</div>
           <div class="cl">${esc(fmtCounts(ccMain))}</div>
           ${subHtml}
           ${detachedHtml}
