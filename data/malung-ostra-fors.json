@@ -1,0 +1,3257 @@
+{
+  "parish": "malung-ostra-fors",
+  "years": [
+    1821
+  ],
+  "read_only": true,
+  "allow_images": false,
+  "registers": {
+    "1821": {
+      "year": 1821,
+      "title_raw": "Pag. 13–14: Östra Forss (samt Wästra Forss nr 1–10), 1821",
+      "register_date": null,
+      "tax_type": null,
+      "archive_ref": "Riksarkivet, Kammararkivet, Mantalslängder Kopparbergs län 1821, vol. 7 (s. 4194–4197; direktkopior för Östra Fors by)",
+      "source": null,
+      "notes": "Särskild samling (RA direktkopior, TIFF) för Östra Fors 1821–1836, beställd eftersom husförhörslängderna för Östra Fors saknas dessa år. Tryckt 1821 års formulär: tomma överflödsskattekolumner under 5:dje art. (Viner, Kortspel, Caffe & Thé, Sidenbruk, Siden-Tapeter, Meubler) och tomma hemmantalskolumner under Brännvins-Bränning utelämnas i columns. Enskilda ettor skrivs som snedstreck '/' i originalet och återges som '1'. 'Hb Ag' = hemmansbrukande ägare; överskriften 'Pag. 13/14' skrivs med snirkligt P/g-släng ('Pagl'/'Page'). Uppslag 2 innehåller även Wästra Forss nr 1–10 (sektion s2) för fullständig sid- och kolumnsummekontroll (Alt B). Totalt för enbart Östra Forss (nr 1–33): 33 rökar, 123 skattskrivna (c1=27, c2=28, c3=30, c4=4, c5=28, c6=6), 73 befriade (2 indelta, 7 män, 11 kvinnor, 27+26 underåriga), 36 tobak, 90 kannor pannerymd (6 pannor), 14 utskrivningsmanskap.",
+      "external_links": {},
+      "columns": [
+        {
+          "key": "rok",
+          "raw_label": "Behållne Rökar.",
+          "canonical_concept": "other",
+          "role": "other_tax"
+        },
+        {
+          "key": "c1",
+          "raw_label": "Männer af alla Stånd, under särskilde benämningar.",
+          "canonical_concept": "bonde",
+          "role": "taxed"
+        },
+        {
+          "key": "c2",
+          "raw_label": "Hustrur, Enkor och ogifta Qvinnor under särskilde benämningar.",
+          "canonical_concept": "hustru",
+          "role": "taxed"
+        },
+        {
+          "key": "c3",
+          "raw_label": "Mågar Söner och Drängar: Från 18 år och framgent.",
+          "canonical_concept": "son",
+          "role": "taxed"
+        },
+        {
+          "key": "c4",
+          "raw_label": "Mågar Söner och Drängar: Från fyllda 15 till fyllda 18 år.",
+          "canonical_concept": "son",
+          "role": "taxed"
+        },
+        {
+          "key": "c5",
+          "raw_label": "Sonhustrur Döttrar och Pigor: Från 18 år och framgent.",
+          "canonical_concept": "dotter",
+          "role": "taxed"
+        },
+        {
+          "key": "c6",
+          "raw_label": "Sonhustrur Döttrar och Pigor: Från fyllda 15 till fyllda 18 år.",
+          "canonical_concept": "dotter",
+          "role": "taxed"
+        },
+        {
+          "key": "tob",
+          "raw_label": "För Tobaks nyttjande: Allmogen.",
+          "canonical_concept": "other",
+          "role": "other_tax"
+        },
+        {
+          "key": "gem",
+          "raw_label": "Befriade: Gemenskapen af Indelte Arméen m. m.",
+          "canonical_concept": "knekt",
+          "role": "exempt"
+        },
+        {
+          "key": "bef_m",
+          "raw_label": "Befriade: Männer.",
+          "canonical_concept": "befriad",
+          "role": "exempt"
+        },
+        {
+          "key": "bef_q",
+          "raw_label": "Befriade: Qvinnor.",
+          "canonical_concept": "befriad",
+          "role": "exempt"
+        },
+        {
+          "key": "und_m",
+          "raw_label": "Befriade Underårige: Mankön.",
+          "canonical_concept": "befriad",
+          "role": "exempt"
+        },
+        {
+          "key": "und_q",
+          "raw_label": "Befriade Underårige: Qvinkön.",
+          "canonical_concept": "befriad",
+          "role": "exempt"
+        },
+        {
+          "key": "panna",
+          "raw_label": "Bränvins-Bränning: Pannerymd.",
+          "canonical_concept": "other",
+          "role": "other_tax"
+        },
+        {
+          "key": "utskr",
+          "raw_label": "Utskrifnings-Manskap.",
+          "canonical_concept": "other",
+          "role": "other_tax"
+        }
+      ],
+      "pages": [
+        {
+          "page_ref": "4194–4195",
+          "image_ref": null,
+          "notes": "Uppslag 1 (Pag. 13 i Malungs längd). Endast Östra Forss nr 1–22. Pannerymd (16 kannor på nr 5) ej nedsummerad på sidfoten.",
+          "external_links": {}
+        },
+        {
+          "page_ref": "4196–4197",
+          "image_ref": null,
+          "notes": "Uppslag 2 (Pag. 14 i Malungs längd). Innehåller Östra Forss nr 23–33 (forts.) samt början av Wästra Forss nr 1–10 (inkluderade i Lager 1 enligt Alt B för 100 % kontrollsummevalidering). Pannerymd (74 kannor) ej nedsummerad på sidfoten.",
+          "external_links": {}
+        }
+      ],
+      "sections": [
+        {
+          "id": "s1",
+          "raw_label": "Östra Forss",
+          "section_type": "by",
+          "page_ref": "4194–4195",
+          "label_position": "mellanrubrik",
+          "parent": null,
+          "resolved_place": "ostra_fors"
+        },
+        {
+          "id": "s2",
+          "raw_label": "Wästra Forss",
+          "section_type": "by",
+          "page_ref": "4196–4197",
+          "label_position": "mellanrubrik",
+          "parent": null,
+          "resolved_place": "vastra_fors"
+        }
+      ],
+      "entries": [
+        {
+          "id": "1821-1",
+          "global_seq": 1,
+          "section": "s1",
+          "section_seq": 1,
+          "page_ref": "4194–4195",
+          "house_no": "1",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "Hb Ag Marjo Lars Perss:s Ea",
+          "values": {
+            "rok": "1",
+            "c2": "1",
+            "und_q": "2"
+          },
+          "raw_total": "1",
+          "marginal_note": "f 76.",
+          "proofread_status": "unverified",
+          "proofread_note": "Pass 2: gårdsnamnet korrigerat från Pass 1 'Skarp' till 'Marjo' (bekräftat i detaljzoom samt mot 1832 Östra Fors nr 1).",
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-2",
+          "global_seq": 2,
+          "section": "s1",
+          "section_seq": 2,
+          "page_ref": "4194–4195",
+          "house_no": "2",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Pig Brita Ersdtr",
+          "values": {
+            "rok": "1",
+            "c5": "2"
+          },
+          "raw_total": "2",
+          "marginal_note": "f 86 Kjerst f 99.",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-3",
+          "global_seq": 3,
+          "section": "s1",
+          "section_seq": 3,
+          "page_ref": "4194–4195",
+          "house_no": "3",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Ean Kjerst Ersdtr",
+          "values": {
+            "rok": "1",
+            "c2": "1",
+            "c3": "2",
+            "c5": "1",
+            "tob": "2",
+            "bef_m": "1",
+            "bef_q": "1",
+            "utskr": "1"
+          },
+          "raw_total": "4",
+          "marginal_note": "f 67 S Halfvard f 91 h f 85 Per f 99 (Eric f 93 Kjerst f 96. Krympl b:e",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-4",
+          "global_seq": 4,
+          "section": "s1",
+          "section_seq": 4,
+          "page_ref": "4194–4195",
+          "house_no": "4",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Tros Dan Jansson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c3": "3",
+            "c5": "1",
+            "tob": "1",
+            "utskr": "1"
+          },
+          "raw_total": "6",
+          "marginal_note": "f 60 h f 69. Jonas f 92. Dan f 95 Eric f 98 Marit f 1802",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-5",
+          "global_seq": 5,
+          "section": "s1",
+          "section_seq": 5,
+          "page_ref": "4194–4195",
+          "house_no": "5",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d Joms Olof Jonsson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c3": "3",
+            "c5": "3",
+            "tob": "2",
+            "und_m": "1",
+            "panna": "16"
+          },
+          "raw_total": "8",
+          "marginal_note": "f 54 h f 60 S Jonas f 82 h f 97. Eric f 92 Olof f 1802 Brita f 95. Anna f 98.",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-6",
+          "global_seq": 6,
+          "section": "s1",
+          "section_seq": 6,
+          "page_ref": "4194–4195",
+          "house_no": "6",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Per Persson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c3": "1",
+            "c4": "1",
+            "c5": "4",
+            "tob": "2",
+            "und_m": "1",
+            "und_q": "2"
+          },
+          "raw_total": "8",
+          "marginal_note": "f 92 h f 92 Dr Eric f 94 h f 93 Brita f 96 Marit f 1800 Lars f 1805 Modr f 59.",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-7",
+          "global_seq": 7,
+          "section": "s1",
+          "section_seq": 7,
+          "page_ref": "4194–4195",
+          "house_no": "7",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Staffans Lars Olsson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c5": "1",
+            "tob": "1",
+            "bef_q": "2"
+          },
+          "raw_total": "2",
+          "marginal_note": "f 93 Marit f 89. Modr f 52 fattig (o Pig Kjerst f 67 går på Krycka",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-8",
+          "global_seq": 8,
+          "section": "s1",
+          "section_seq": 8,
+          "page_ref": "4194–4195",
+          "house_no": "8",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Jonas Olsson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c5": "1",
+            "tob": "1",
+            "gem": "1",
+            "bef_m": "1",
+            "bef_q": "1",
+            "und_q": "1"
+          },
+          "raw_total": "3",
+          "marginal_note": "f 93 h f 88 Sold Hane f 82 h f 79 (Fadr f 48 h f 55 fattige",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-9",
+          "global_seq": 9,
+          "section": "s1",
+          "section_seq": 9,
+          "page_ref": "4194–4195",
+          "house_no": "9",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Joms Lars Andersson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c6": "1",
+            "tob": "1",
+            "bef_q": "1",
+            "und_m": "1"
+          },
+          "raw_total": "3",
+          "marginal_note": "f 87 h f 92 Karin f 1804 (Modr f 64 Blind",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-10",
+          "global_seq": 10,
+          "section": "s1",
+          "section_seq": 10,
+          "page_ref": "4194–4195",
+          "house_no": "10",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Ingvalds Per Persson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c3": "1",
+            "tob": "1",
+            "und_m": "2",
+            "und_q": "1",
+            "utskr": "1"
+          },
+          "raw_total": "3",
+          "marginal_note": "f 68 h f 84 S Jonas f 1800 19/12",
+          "proofread_status": "unverified",
+          "proofread_note": "Pass 2: 'h f 84' och '19/12' verifierade i detaljzoom (Pass 1 hade '81' och '19/12(?)').",
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-11",
+          "global_seq": 11,
+          "section": "s1",
+          "section_seq": 11,
+          "page_ref": "4194–4195",
+          "house_no": "11",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Afsked Sold Boyort",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c6": "1",
+            "tob": "1",
+            "und_q": "1"
+          },
+          "raw_total": "3",
+          "marginal_note": "f 72 har pension h f 81 Brita f 1805.",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-12",
+          "global_seq": 12,
+          "section": "s1",
+          "section_seq": 12,
+          "page_ref": "4194–4195",
+          "house_no": "12",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o d:o Olof Jonsson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "tob": "1",
+            "bef_q": "1",
+            "und_q": "1"
+          },
+          "raw_total": "2",
+          "marginal_note": "f 70 h f 80 Anna f 66 fånig och Lamb",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-13",
+          "global_seq": 13,
+          "section": "s1",
+          "section_seq": 13,
+          "page_ref": "4194–4195",
+          "house_no": "13",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Jonas Thomsson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "tob": "1",
+            "bef_m": "1",
+            "bef_q": "1",
+            "und_m": "2",
+            "und_q": "2"
+          },
+          "raw_total": "2",
+          "marginal_note": "f 85 h f 87 Fadr f 47 h f 50 fattige",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-14",
+          "global_seq": 14,
+          "section": "s1",
+          "section_seq": 14,
+          "page_ref": "4194–4195",
+          "house_no": "14",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Eric Thomsson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c3": "1",
+            "c6": "1",
+            "tob": "1",
+            "und_m": "1",
+            "und_q": "2"
+          },
+          "raw_total": "4",
+          "marginal_note": "f 76 h f 75 S Eric f 1802 Dr Kjerst f 1804.",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-15",
+          "global_seq": 15,
+          "section": "s1",
+          "section_seq": 15,
+          "page_ref": "4194–4195",
+          "house_no": "15",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Ingvalds Olof Persson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c3": "1",
+            "tob": "2",
+            "bef_q": "1",
+            "und_m": "1",
+            "und_q": "2"
+          },
+          "raw_total": "3",
+          "marginal_note": "f 81 h f 87 S Jonas f 91 Pig Brita f 79 fånig",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-16",
+          "global_seq": 16,
+          "section": "s1",
+          "section_seq": 16,
+          "page_ref": "4194–4195",
+          "house_no": "16",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Afsked Sold Watter",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c6": "1",
+            "tob": "1",
+            "bef_q": "1",
+            "und_m": "1",
+            "und_q": "1"
+          },
+          "raw_total": "3",
+          "marginal_note": "f 79 h f 75 Kjerst f 1803 (Modr f 52 fattig",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-17",
+          "global_seq": 17,
+          "section": "s1",
+          "section_seq": 17,
+          "page_ref": "4194–4195",
+          "house_no": "17",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Halfvard Larsson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c5": "1",
+            "tob": "1",
+            "und_q": "1"
+          },
+          "raw_total": "3",
+          "marginal_note": "f 92 h f 93. Kjerst f 90.",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-18",
+          "global_seq": 18,
+          "section": "s1",
+          "section_seq": 18,
+          "page_ref": "4194–4195",
+          "house_no": "18",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Britt Jonas Olsson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c5": "1",
+            "tob": "1",
+            "bef_m": "1",
+            "bef_q": "1",
+            "utskr": "1"
+          },
+          "raw_total": "2",
+          "marginal_note": "f 98. Karin f 94 (Fadr f 47 h f 55 fattige",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-19",
+          "global_seq": 19,
+          "section": "s1",
+          "section_seq": 19,
+          "page_ref": "4194–4195",
+          "house_no": "19",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Ean Karin Matsdtr",
+          "values": {
+            "rok": "1",
+            "c2": "1",
+            "und_q": "1"
+          },
+          "raw_total": "1",
+          "marginal_note": "f 84.",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-20",
+          "global_seq": 20,
+          "section": "s1",
+          "section_seq": 20,
+          "page_ref": "4194–4195",
+          "house_no": "20",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Pig Ingeb Halfvardsdtr",
+          "values": {
+            "rok": "1",
+            "c5": "1",
+            "und_q": "1"
+          },
+          "raw_total": "1",
+          "marginal_note": "f 73.",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-21",
+          "global_seq": 21,
+          "section": "s1",
+          "section_seq": 21,
+          "page_ref": "4194–4195",
+          "house_no": "21",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Jacobs Eric Larsson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c3": "3",
+            "c5": "2",
+            "tob": "1",
+            "gem": "1",
+            "bef_q": "1",
+            "und_m": "2",
+            "und_q": "2",
+            "utskr": "1"
+          },
+          "raw_total": "6",
+          "marginal_note": "f 58 h f 54 Sängl S Per f 93 h f 93 Jonas f 97 Lars f 77 Sold Modig f 86 h f 85.",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-22",
+          "global_seq": 22,
+          "section": "s1",
+          "section_seq": 22,
+          "page_ref": "4194–4195",
+          "house_no": "22",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o d:o Lars Larsson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c3": "1",
+            "tob": "1",
+            "utskr": "1"
+          },
+          "raw_total": "3",
+          "marginal_note": "f 56 h f 72 S Eric f 1800 28/8.",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-23",
+          "global_seq": 23,
+          "section": "s1",
+          "section_seq": 23,
+          "page_ref": "4196–4197",
+          "house_no": "23",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "Hb Ag Toris Anders Andersson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c3": "1",
+            "c5": "2",
+            "tob": "1",
+            "bef_m": "1",
+            "und_m": "1",
+            "utskr": "1"
+          },
+          "raw_total": "5",
+          "marginal_note": "f 92 h f 90 Dr Eric f 1800 14/11(?) Brita f 90 Modr f 60 (o Fadr f 55. Blind",
+          "proofread_status": "unverified",
+          "proofread_note": "Pass 2: bråket vid Dr Eric f 1800 ser ut som 14/11 (alt. 4/11).",
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-24",
+          "global_seq": 24,
+          "section": "s1",
+          "section_seq": 24,
+          "page_ref": "4196–4197",
+          "house_no": "24",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Lisskjerst Eric Olsson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c3": "3",
+            "c4": "1",
+            "bef_m": "1",
+            "und_m": "1",
+            "und_q": "1",
+            "utskr": "2"
+          },
+          "raw_total": "6",
+          "marginal_note": "f 66 h f 71 S Hans f 96 Eric f 99. Olof f 94 Lars f 1802 Svagsind Jonas f 1805.",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-25",
+          "global_seq": 25,
+          "section": "s1",
+          "section_seq": 25,
+          "page_ref": "4196–4197",
+          "house_no": "25",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Toris Anders Larsson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c5": "1",
+            "tob": "1"
+          },
+          "raw_total": "3",
+          "marginal_note": "f 64 h f 58 Walborg f 66.",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-26",
+          "global_seq": 26,
+          "section": "s1",
+          "section_seq": 26,
+          "page_ref": "4196–4197",
+          "house_no": "26",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Lindjo gl Half: Gabrielsson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c3": "1",
+            "c5": "1",
+            "tob": "1",
+            "und_m": "1",
+            "und_q": "1",
+            "panna": "12"
+          },
+          "raw_total": "4",
+          "marginal_note": "f 46 h f 46 S Olof f 75 h f 82",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-27",
+          "global_seq": 27,
+          "section": "s1",
+          "section_seq": 27,
+          "page_ref": "4196–4197",
+          "house_no": "27",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o d u: Halfv: Gabrielsson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c3": "2",
+            "c4": "1",
+            "c5": "1",
+            "tob": "2",
+            "und_m": "3",
+            "panna": "12",
+            "utskr": "2"
+          },
+          "raw_total": "6",
+          "marginal_note": "f 95 h f 80 Dr Per f 97 Gabriel f 1800 15/5. Jonas f 1803 Modr f 62.",
+          "proofread_status": "unverified",
+          "proofread_note": "Originalet skriver tydligt 'f 95' (trol. skrivfel för f 75 med tanke på äldre hustru och söner f. 1797–1803); bevaras diplomatiskt i Lager 1.",
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-28",
+          "global_seq": 28,
+          "section": "s1",
+          "section_seq": 28,
+          "page_ref": "4196–4197",
+          "house_no": "28",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Olof Jansson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c3": "1",
+            "c4": "1",
+            "c5": "1",
+            "tob": "2"
+          },
+          "raw_total": "5",
+          "marginal_note": "f 69 h f 63 S Jan f 94 Dan f 1804 Brita f 97.",
+          "proofread_status": "unverified",
+          "proofread_note": "Pass 2: första födelseåret korrigerat från Pass 1 'f 63' till 'f 69' (tydlig 9:a i detaljzoom).",
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-29",
+          "global_seq": 29,
+          "section": "s1",
+          "section_seq": 29,
+          "page_ref": "4196–4197",
+          "house_no": "29",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Jan Hansson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c3": "1",
+            "c5": "1",
+            "tob": "1",
+            "und_m": "1",
+            "und_q": "1",
+            "panna": "16",
+            "utskr": "1"
+          },
+          "raw_total": "4",
+          "marginal_note": "f 92 h f 91. Modr f 64 Dr Nils f 98.",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-30",
+          "global_seq": 30,
+          "section": "s1",
+          "section_seq": 30,
+          "page_ref": "4196–4197",
+          "house_no": "30",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Lindjo Gabriel Larsson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c3": "2",
+            "c5": "2",
+            "c6": "1",
+            "tob": "3",
+            "und_m": "2",
+            "und_q": "2",
+            "panna": "16"
+          },
+          "raw_total": "7",
+          "marginal_note": "f 84 h f 86 Dr Eric f 90 Jonas f 95 h f 98 Ingeb f 99. Carin f 1804",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-31",
+          "global_seq": 31,
+          "section": "s1",
+          "section_seq": 31,
+          "page_ref": "4196–4197",
+          "house_no": "31",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Ingeb Eric Larsson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c3": "1",
+            "c5": "1",
+            "tob": "2",
+            "und_m": "2",
+            "und_q": "1",
+            "utskr": "1"
+          },
+          "raw_total": "4",
+          "marginal_note": "f 69 h f 76 S Lars f 98 h f 94",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-32",
+          "global_seq": 32,
+          "section": "s1",
+          "section_seq": 32,
+          "page_ref": "4196–4197",
+          "house_no": "32",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Ean Karin Olsdtr",
+          "values": {
+            "rok": "1",
+            "c2": "1",
+            "und_m": "1"
+          },
+          "raw_total": "1",
+          "marginal_note": "f 78",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-33",
+          "global_seq": 33,
+          "section": "s1",
+          "section_seq": 33,
+          "page_ref": "4196–4197",
+          "house_no": "33",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Ingeb: Gabriel Larsson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c3": "2",
+            "c6": "1",
+            "tob": "1",
+            "bef_m": "1",
+            "und_m": "3",
+            "panna": "18",
+            "utskr": "1"
+          },
+          "raw_total": "5",
+          "marginal_note": "f 74 h f 76 S Lars f 98 Halfv f 1801 Marit f 1805 (E Olof f 52 fattig",
+          "proofread_status": "unverified",
+          "proofread_note": "Bock 'v' i vänstermarginalen; 'E Olof' = trol. Enkling Olof.",
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "ostra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-34",
+          "global_seq": 34,
+          "section": "s2",
+          "section_seq": 1,
+          "page_ref": "4196–4197",
+          "house_no": "1",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "Hb Ag Eric Olssons Ea",
+          "values": {
+            "rok": "1",
+            "c2": "1",
+            "c3": "1",
+            "c4": "1",
+            "c5": "1",
+            "tob": "1",
+            "utskr": "1"
+          },
+          "raw_total": "4",
+          "marginal_note": "f 75 S Olof f 98 Kjerst f 1802 Halfv f 1805.",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "vastra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-35",
+          "global_seq": 35,
+          "section": "s2",
+          "section_seq": 2,
+          "page_ref": "4196–4197",
+          "house_no": "2",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Brus Eric Larsson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c5": "1",
+            "tob": "1",
+            "bef_m": "1",
+            "und_m": "3",
+            "und_q": "1"
+          },
+          "raw_total": "3",
+          "marginal_note": "f 85 h f 88 Fadr f 53 fattig h f 64.",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "vastra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-36",
+          "global_seq": 36,
+          "section": "s2",
+          "section_seq": 3,
+          "page_ref": "4196–4197",
+          "house_no": "3",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Pig Ingeb: Persdtr",
+          "values": {
+            "rok": "1",
+            "c5": "1",
+            "bef_m": "1",
+            "bef_q": "1"
+          },
+          "raw_total": "1",
+          "marginal_note": "f 97 Modr f 67 myket fattig mäst Sjuk, Enkl L Erss f 58 fånig",
+          "proofread_status": "unverified",
+          "proofread_note": "Pass 2: 'f 97' och 'myket fattig mäst Sjuk' verifierade i detaljzoom (Pass 1 hade 'f 94').",
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "vastra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-37",
+          "global_seq": 37,
+          "section": "s2",
+          "section_seq": 4,
+          "page_ref": "4196–4197",
+          "house_no": "4",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Lars Olsson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "tob": "1",
+            "und_m": "1",
+            "und_q": "1"
+          },
+          "raw_total": "2",
+          "marginal_note": "f 74 h f 78.",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "vastra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-38",
+          "global_seq": 38,
+          "section": "s2",
+          "section_seq": 5,
+          "page_ref": "4196–4197",
+          "house_no": "5",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Eric Ersson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "tob": "1",
+            "bef_q": "1",
+            "und_m": "1",
+            "und_q": "1"
+          },
+          "raw_total": "2",
+          "marginal_note": "f 75 h f 75 Modr f 50 fattig",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "vastra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-39",
+          "global_seq": 39,
+          "section": "s2",
+          "section_seq": 6,
+          "page_ref": "4196–4197",
+          "house_no": "6",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d: Borta Olof Olsson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "tob": "1",
+            "und_q": "3"
+          },
+          "raw_total": "2",
+          "marginal_note": "f 86 h f 88.",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "vastra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-40",
+          "global_seq": 40,
+          "section": "s2",
+          "section_seq": 7,
+          "page_ref": "4196–4197",
+          "house_no": "7",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Lajos Jonas Olsson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c3": "2",
+            "c5": "1",
+            "tob": "2"
+          },
+          "raw_total": "4",
+          "marginal_note": "f 56. S Olof f 90 Halfv f 94 Kjerst f 98.",
+          "proofread_status": "unverified",
+          "proofread_note": "Pass 2: gårdsnamnet 'Lajos' (= Larsjös) bekräftat i detaljzoom.",
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "vastra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-41",
+          "global_seq": 41,
+          "section": "s2",
+          "section_seq": 8,
+          "page_ref": "4196–4197",
+          "house_no": "8",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Perjos Jonas Olsson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c3": "1",
+            "c4": "1",
+            "c5": "1",
+            "tob": "2",
+            "bef_q": "1",
+            "und_m": "1"
+          },
+          "raw_total": "5",
+          "marginal_note": "f 67 h f 72 Måg Halfv f 89 h f 91 S Olof f 1805 Modr f 37 fattig",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "vastra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-42",
+          "global_seq": 42,
+          "section": "s2",
+          "section_seq": 9,
+          "page_ref": "4196–4197",
+          "house_no": "9",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Lissmarit Lars Olsson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "c6": "1",
+            "tob": "1"
+          },
+          "raw_total": "3",
+          "marginal_note": "f 71 h f 70 Dr Brita f 1803.",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "vastra_fors",
+          "image_ref": null,
+          "external_links": {}
+        },
+        {
+          "id": "1821-43",
+          "global_seq": 43,
+          "section": "s2",
+          "section_seq": 10,
+          "page_ref": "4196–4197",
+          "house_no": "10",
+          "parent": null,
+          "raw_relation": null,
+          "raw_name": "d:o Oles Eric Olsson",
+          "values": {
+            "rok": "1",
+            "c1": "1",
+            "c2": "1",
+            "tob": "1",
+            "und_q": "2"
+          },
+          "raw_total": "2",
+          "marginal_note": "f 79 h f 76",
+          "proofread_status": "unverified",
+          "proofread_note": null,
+          "corrected_values": null,
+          "applied_corrections": [],
+          "resolved_place": "vastra_fors",
+          "image_ref": null,
+          "external_links": {}
+        }
+      ],
+      "control_totals": [
+        {
+          "scope": "page",
+          "scope_ref": "4194–4195",
+          "column": "rok",
+          "written_value": "22",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4194–4195",
+          "column": "c1",
+          "written_value": "17",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4194–4195",
+          "column": "c2",
+          "written_value": "17",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4194–4195",
+          "column": "c3",
+          "written_value": "16",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4194–4195",
+          "column": "c4",
+          "written_value": "1",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4194–4195",
+          "column": "c5",
+          "written_value": "18",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4194–4195",
+          "column": "c6",
+          "written_value": "4",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4194–4195",
+          "column": null,
+          "written_value": "73",
+          "note": "Summa Personer som betala Mantals-Pengar (s. 4194)."
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4194–4195",
+          "column": "tob",
+          "written_value": "22",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4194–4195",
+          "column": "gem",
+          "written_value": "2",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4194–4195",
+          "column": "bef_m",
+          "written_value": "4",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4194–4195",
+          "column": "bef_q",
+          "written_value": "11",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4194–4195",
+          "column": "und_m",
+          "written_value": "12",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4194–4195",
+          "column": "und_q",
+          "written_value": "20",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4194–4195",
+          "column": "utskr",
+          "written_value": "6",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4196–4197",
+          "column": "rok",
+          "written_value": "21",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4196–4197",
+          "column": "c1",
+          "written_value": "18",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4196–4197",
+          "column": "c2",
+          "written_value": "19",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4196–4197",
+          "column": "c3",
+          "written_value": "18",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4196–4197",
+          "column": "c4",
+          "written_value": "5",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4196–4197",
+          "column": "c5",
+          "written_value": "15",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4196–4197",
+          "column": "c6",
+          "written_value": "3",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4196–4197",
+          "column": null,
+          "written_value": "78",
+          "note": "Summa Personer som betala Mantals-Pengar (s. 4196; omfattar Östra Forss nr 23–33 och Wästra Forss nr 1–10)."
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4196–4197",
+          "column": "tob",
+          "written_value": "25",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4196–4197",
+          "column": "bef_m",
+          "written_value": "5",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4196–4197",
+          "column": "bef_q",
+          "written_value": "3",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4196–4197",
+          "column": "und_m",
+          "written_value": "21",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4196–4197",
+          "column": "und_q",
+          "written_value": "14",
+          "note": null
+        },
+        {
+          "scope": "page",
+          "scope_ref": "4196–4197",
+          "column": "utskr",
+          "written_value": "9",
+          "note": null
+        }
+      ],
+      "attestations": [],
+      "checks_raw": [
+        {
+          "label": "page 4194–4195 kolumn rok",
+          "written_raw": "22",
+          "computed": 22.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 kolumn c1",
+          "written_raw": "17",
+          "computed": 17.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 kolumn c2",
+          "written_raw": "17",
+          "computed": 17.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 kolumn c3",
+          "written_raw": "16",
+          "computed": 16.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 kolumn c4",
+          "written_raw": "1",
+          "computed": 1.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 kolumn c5",
+          "written_raw": "18",
+          "computed": 18.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 kolumn c6",
+          "written_raw": "4",
+          "computed": 4.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 totalt",
+          "written_raw": "73",
+          "computed": 73.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": "Summa Personer som betala Mantals-Pengar (s. 4194)."
+        },
+        {
+          "label": "page 4194–4195 kolumn tob",
+          "written_raw": "22",
+          "computed": 22.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 kolumn gem",
+          "written_raw": "2",
+          "computed": 2.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 kolumn bef_m",
+          "written_raw": "4",
+          "computed": 4.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 kolumn bef_q",
+          "written_raw": "11",
+          "computed": 11.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 kolumn und_m",
+          "written_raw": "12",
+          "computed": 12.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 kolumn und_q",
+          "written_raw": "20",
+          "computed": 20.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 kolumn utskr",
+          "written_raw": "6",
+          "computed": 6.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 kolumn rok",
+          "written_raw": "21",
+          "computed": 21.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 kolumn c1",
+          "written_raw": "18",
+          "computed": 18.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 kolumn c2",
+          "written_raw": "19",
+          "computed": 19.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 kolumn c3",
+          "written_raw": "18",
+          "computed": 18.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 kolumn c4",
+          "written_raw": "5",
+          "computed": 5.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 kolumn c5",
+          "written_raw": "15",
+          "computed": 15.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 kolumn c6",
+          "written_raw": "3",
+          "computed": 3.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 totalt",
+          "written_raw": "78",
+          "computed": 78.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": "Summa Personer som betala Mantals-Pengar (s. 4196; omfattar Östra Forss nr 23–33 och Wästra Forss nr 1–10)."
+        },
+        {
+          "label": "page 4196–4197 kolumn tob",
+          "written_raw": "25",
+          "computed": 25.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 kolumn bef_m",
+          "written_raw": "5",
+          "computed": 5.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 kolumn bef_q",
+          "written_raw": "3",
+          "computed": 3.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 kolumn und_m",
+          "written_raw": "21",
+          "computed": 21.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 kolumn und_q",
+          "written_raw": "14",
+          "computed": 14.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 kolumn utskr",
+          "written_raw": "9",
+          "computed": 9.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        }
+      ],
+      "checks_corrected": [
+        {
+          "label": "page 4194–4195 kolumn rok",
+          "written_raw": "22",
+          "computed": 22.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 kolumn c1",
+          "written_raw": "17",
+          "computed": 17.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 kolumn c2",
+          "written_raw": "17",
+          "computed": 17.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 kolumn c3",
+          "written_raw": "16",
+          "computed": 16.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 kolumn c4",
+          "written_raw": "1",
+          "computed": 1.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 kolumn c5",
+          "written_raw": "18",
+          "computed": 18.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 kolumn c6",
+          "written_raw": "4",
+          "computed": 4.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 totalt",
+          "written_raw": "73",
+          "computed": 73.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": "Summa Personer som betala Mantals-Pengar (s. 4194)."
+        },
+        {
+          "label": "page 4194–4195 kolumn tob",
+          "written_raw": "22",
+          "computed": 22.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 kolumn gem",
+          "written_raw": "2",
+          "computed": 2.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 kolumn bef_m",
+          "written_raw": "4",
+          "computed": 4.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 kolumn bef_q",
+          "written_raw": "11",
+          "computed": 11.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 kolumn und_m",
+          "written_raw": "12",
+          "computed": 12.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 kolumn und_q",
+          "written_raw": "20",
+          "computed": 20.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4194–4195 kolumn utskr",
+          "written_raw": "6",
+          "computed": 6.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 kolumn rok",
+          "written_raw": "21",
+          "computed": 21.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 kolumn c1",
+          "written_raw": "18",
+          "computed": 18.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 kolumn c2",
+          "written_raw": "19",
+          "computed": 19.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 kolumn c3",
+          "written_raw": "18",
+          "computed": 18.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 kolumn c4",
+          "written_raw": "5",
+          "computed": 5.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 kolumn c5",
+          "written_raw": "15",
+          "computed": 15.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 kolumn c6",
+          "written_raw": "3",
+          "computed": 3.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 totalt",
+          "written_raw": "78",
+          "computed": 78.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": "Summa Personer som betala Mantals-Pengar (s. 4196; omfattar Östra Forss nr 23–33 och Wästra Forss nr 1–10)."
+        },
+        {
+          "label": "page 4196–4197 kolumn tob",
+          "written_raw": "25",
+          "computed": 25.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 kolumn bef_m",
+          "written_raw": "5",
+          "computed": 5.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 kolumn bef_q",
+          "written_raw": "3",
+          "computed": 3.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 kolumn und_m",
+          "written_raw": "21",
+          "computed": 21.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 kolumn und_q",
+          "written_raw": "14",
+          "computed": 14.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        },
+        {
+          "label": "page 4196–4197 kolumn utskr",
+          "written_raw": "9",
+          "computed": 9.0,
+          "status": "ok",
+          "uncertain_inputs": 0,
+          "note": null
+        }
+      ]
+    }
+  },
+  "places": {
+    "places": [
+      {
+        "id": "malung-ostra-fors",
+        "canonical_name": "Östra Fors",
+        "place_type": "socken",
+        "lat": 60.751,
+        "lon": 13.713,
+        "external_refs": {},
+        "note": "Särskild samling (RA direktkopior) för Östra Fors by i Malung 1821–1836."
+      },
+      {
+        "id": "ostra_fors",
+        "canonical_name": "Östra Fors",
+        "place_type": "by",
+        "lat": 60.751,
+        "lon": 13.713,
+        "external_refs": {},
+        "note": "Huvudby i samlingen (nr 1–33 år 1821)."
+      },
+      {
+        "id": "vastra_fors",
+        "canonical_name": "Västra Fors (del av uppslag)",
+        "place_type": "by",
+        "lat": 60.752,
+        "lon": 13.702,
+        "external_refs": {},
+        "note": "Grannby som delvis förekommer på delade start-/slutuppslag (inkluderad i Lager 1 enligt Alt B för 100 % kontrollsummevalidering)."
+      }
+    ],
+    "place_names": [
+      {
+        "place_id": "ostra_fors",
+        "name": "Östra Fors",
+        "valid_from": null,
+        "valid_to": null,
+        "is_preferred": true
+      },
+      {
+        "place_id": "ostra_fors",
+        "name": "Östra Forss",
+        "valid_from": null,
+        "valid_to": null,
+        "is_preferred": false
+      },
+      {
+        "place_id": "vastra_fors",
+        "name": "Västra Fors",
+        "valid_from": null,
+        "valid_to": null,
+        "is_preferred": true
+      },
+      {
+        "place_id": "vastra_fors",
+        "name": "Wästra Forss",
+        "valid_from": null,
+        "valid_to": null,
+        "is_preferred": false
+      },
+      {
+        "place_id": "vastra_fors",
+        "name": "Wästra Fors",
+        "valid_from": null,
+        "valid_to": null,
+        "is_preferred": false
+      }
+    ],
+    "place_relations": [
+      {
+        "child": "ostra_fors",
+        "parent": "malung-ostra-fors",
+        "hierarchy_type": "settlement",
+        "relation_type": "part_of",
+        "valid_from": null,
+        "valid_to": null
+      },
+      {
+        "child": "vastra_fors",
+        "parent": "malung-ostra-fors",
+        "hierarchy_type": "settlement",
+        "relation_type": "part_of",
+        "valid_from": null,
+        "valid_to": null
+      }
+    ]
+  },
+  "corrections": {
+    "editorial_corrections": []
+  },
+  "fiscal_regimes": {
+    "fiscal_regimes": [
+      {
+        "id": "of_1821_1823",
+        "scope_place": "malung-ostra-fors",
+        "year_from": 1821,
+        "year_to": 1823,
+        "label": "1821–1823 års tryckta formulär (1:sta & 5:dje art.)",
+        "description": "En rad per rök/gård med skattskrivna (18+, 15–18), befriade (indelta, överåriga, underåriga), tobak, brännvinspannor och utskrivningsmanskap samt fullständiga hushållsförteckningar med födelseår i Anteckningar."
+      },
+      {
+        "id": "of_1827_1836",
+        "scope_place": "malung-ostra-fors",
+        "year_from": 1827,
+        "year_to": 1836,
+        "label": "1827–1836 års nyare formulär",
+        "description": "Flerradiga hushåll direkt i namnspalten med födelseår på husbonde, hustru och vuxna barn, separat kolumn för gårdsnamn och barnavkortning (3 eller fler barn under 15 år)."
+      }
+    ]
+  },
+  "farm_units": {
+    "farm_units": [
+      {
+        "id": "malung-ostra-fors-001",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "Marjo #1",
+        "slot_label": "#1",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-002",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "#2",
+        "slot_label": "#2",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-003",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "#3",
+        "slot_label": "#3",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-004",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "Tros #4",
+        "slot_label": "#4",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-005",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "Joms #5",
+        "slot_label": "#5",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-006",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "#6",
+        "slot_label": "#6",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-007",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "Staffans #7",
+        "slot_label": "#7",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-008",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "#8",
+        "slot_label": "#8",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-009",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "Joms #9",
+        "slot_label": "#9",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-010",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "Ingvalds #10",
+        "slot_label": "#10",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-011",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "#11",
+        "slot_label": "#11",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-012",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "#12",
+        "slot_label": "#12",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-013",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "#13",
+        "slot_label": "#13",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-014",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "#14",
+        "slot_label": "#14",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-015",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "Ingvalds #15",
+        "slot_label": "#15",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-016",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "#16",
+        "slot_label": "#16",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-017",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "#17",
+        "slot_label": "#17",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-018",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "Britt #18",
+        "slot_label": "#18",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-019",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "#19",
+        "slot_label": "#19",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-020",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "#20",
+        "slot_label": "#20",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-021",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "Jacobs #21",
+        "slot_label": "#21",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-022",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "Jacobs #22",
+        "slot_label": "#22",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-023",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "Toris #23",
+        "slot_label": "#23",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-024",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "Lisskjerst #24",
+        "slot_label": "#24",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-025",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "Toris #25",
+        "slot_label": "#25",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-026",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "Lindjo #26",
+        "slot_label": "#26",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-027",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "Lindjo #27",
+        "slot_label": "#27",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-028",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "#28",
+        "slot_label": "#28",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-029",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "#29",
+        "slot_label": "#29",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-030",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "Lindjo #30",
+        "slot_label": "#30",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-031",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "Ingeb #31",
+        "slot_label": "#31",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-032",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "#32",
+        "slot_label": "#32",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-033",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "ostra_fors",
+        "farm_name": "Ingeb #33",
+        "slot_label": "#33",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-034",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "vastra_fors",
+        "farm_name": "#1",
+        "slot_label": "#1",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-035",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "vastra_fors",
+        "farm_name": "Brus #2",
+        "slot_label": "#2",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-036",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "vastra_fors",
+        "farm_name": "#3",
+        "slot_label": "#3",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-037",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "vastra_fors",
+        "farm_name": "#4",
+        "slot_label": "#4",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-038",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "vastra_fors",
+        "farm_name": "#5",
+        "slot_label": "#5",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-039",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "vastra_fors",
+        "farm_name": "Borta #6",
+        "slot_label": "#6",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-040",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "vastra_fors",
+        "farm_name": "Lajos #7",
+        "slot_label": "#7",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-041",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "vastra_fors",
+        "farm_name": "Perjos #8",
+        "slot_label": "#8",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-042",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "vastra_fors",
+        "farm_name": "Lissmarit #9",
+        "slot_label": "#9",
+        "notes": null
+      },
+      {
+        "id": "malung-ostra-fors-043",
+        "parish": "malung-ostra-fors",
+        "canonical_place": "vastra_fors",
+        "farm_name": "Oles #10",
+        "slot_label": "#10",
+        "notes": null
+      }
+    ],
+    "entry_farm_links": [
+      {
+        "entry_id": "1821-1",
+        "farm_unit": "malung-ostra-fors-001",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 1)."
+      },
+      {
+        "entry_id": "1821-2",
+        "farm_unit": "malung-ostra-fors-002",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 2)."
+      },
+      {
+        "entry_id": "1821-3",
+        "farm_unit": "malung-ostra-fors-003",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 3)."
+      },
+      {
+        "entry_id": "1821-4",
+        "farm_unit": "malung-ostra-fors-004",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 4)."
+      },
+      {
+        "entry_id": "1821-5",
+        "farm_unit": "malung-ostra-fors-005",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 5)."
+      },
+      {
+        "entry_id": "1821-6",
+        "farm_unit": "malung-ostra-fors-006",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 6)."
+      },
+      {
+        "entry_id": "1821-7",
+        "farm_unit": "malung-ostra-fors-007",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 7)."
+      },
+      {
+        "entry_id": "1821-8",
+        "farm_unit": "malung-ostra-fors-008",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 8)."
+      },
+      {
+        "entry_id": "1821-9",
+        "farm_unit": "malung-ostra-fors-009",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 9)."
+      },
+      {
+        "entry_id": "1821-10",
+        "farm_unit": "malung-ostra-fors-010",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 10)."
+      },
+      {
+        "entry_id": "1821-11",
+        "farm_unit": "malung-ostra-fors-011",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 11)."
+      },
+      {
+        "entry_id": "1821-12",
+        "farm_unit": "malung-ostra-fors-012",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 12)."
+      },
+      {
+        "entry_id": "1821-13",
+        "farm_unit": "malung-ostra-fors-013",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 13)."
+      },
+      {
+        "entry_id": "1821-14",
+        "farm_unit": "malung-ostra-fors-014",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 14)."
+      },
+      {
+        "entry_id": "1821-15",
+        "farm_unit": "malung-ostra-fors-015",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 15)."
+      },
+      {
+        "entry_id": "1821-16",
+        "farm_unit": "malung-ostra-fors-016",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 16)."
+      },
+      {
+        "entry_id": "1821-17",
+        "farm_unit": "malung-ostra-fors-017",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 17)."
+      },
+      {
+        "entry_id": "1821-18",
+        "farm_unit": "malung-ostra-fors-018",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 18)."
+      },
+      {
+        "entry_id": "1821-19",
+        "farm_unit": "malung-ostra-fors-019",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 19)."
+      },
+      {
+        "entry_id": "1821-20",
+        "farm_unit": "malung-ostra-fors-020",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 20)."
+      },
+      {
+        "entry_id": "1821-21",
+        "farm_unit": "malung-ostra-fors-021",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 21)."
+      },
+      {
+        "entry_id": "1821-22",
+        "farm_unit": "malung-ostra-fors-022",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 22)."
+      },
+      {
+        "entry_id": "1821-23",
+        "farm_unit": "malung-ostra-fors-023",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 23)."
+      },
+      {
+        "entry_id": "1821-24",
+        "farm_unit": "malung-ostra-fors-024",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 24)."
+      },
+      {
+        "entry_id": "1821-25",
+        "farm_unit": "malung-ostra-fors-025",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 25)."
+      },
+      {
+        "entry_id": "1821-26",
+        "farm_unit": "malung-ostra-fors-026",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 26)."
+      },
+      {
+        "entry_id": "1821-27",
+        "farm_unit": "malung-ostra-fors-027",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 27)."
+      },
+      {
+        "entry_id": "1821-28",
+        "farm_unit": "malung-ostra-fors-028",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 28)."
+      },
+      {
+        "entry_id": "1821-29",
+        "farm_unit": "malung-ostra-fors-029",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 29)."
+      },
+      {
+        "entry_id": "1821-30",
+        "farm_unit": "malung-ostra-fors-030",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 30)."
+      },
+      {
+        "entry_id": "1821-31",
+        "farm_unit": "malung-ostra-fors-031",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 31)."
+      },
+      {
+        "entry_id": "1821-32",
+        "farm_unit": "malung-ostra-fors-032",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 32)."
+      },
+      {
+        "entry_id": "1821-33",
+        "farm_unit": "malung-ostra-fors-033",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Östra Fors nr 33)."
+      },
+      {
+        "entry_id": "1821-34",
+        "farm_unit": "malung-ostra-fors-034",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Västra Fors nr 1)."
+      },
+      {
+        "entry_id": "1821-35",
+        "farm_unit": "malung-ostra-fors-035",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Västra Fors nr 2)."
+      },
+      {
+        "entry_id": "1821-36",
+        "farm_unit": "malung-ostra-fors-036",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Västra Fors nr 3)."
+      },
+      {
+        "entry_id": "1821-37",
+        "farm_unit": "malung-ostra-fors-037",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Västra Fors nr 4)."
+      },
+      {
+        "entry_id": "1821-38",
+        "farm_unit": "malung-ostra-fors-038",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Västra Fors nr 5)."
+      },
+      {
+        "entry_id": "1821-39",
+        "farm_unit": "malung-ostra-fors-039",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Västra Fors nr 6)."
+      },
+      {
+        "entry_id": "1821-40",
+        "farm_unit": "malung-ostra-fors-040",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Västra Fors nr 7)."
+      },
+      {
+        "entry_id": "1821-41",
+        "farm_unit": "malung-ostra-fors-041",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Västra Fors nr 8)."
+      },
+      {
+        "entry_id": "1821-42",
+        "farm_unit": "malung-ostra-fors-042",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Västra Fors nr 9)."
+      },
+      {
+        "entry_id": "1821-43",
+        "farm_unit": "malung-ostra-fors-043",
+        "confidence": 1.0,
+        "method": "manual",
+        "status": "verified",
+        "rationale": "Basår 1821 (Västra Fors nr 10)."
+      }
+    ],
+    "tenures": [
+      {
+        "id": "malung-ostra-fors-001-t1",
+        "farm_unit": "malung-ostra-fors-001",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Lars Perssons änka",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-002-t1",
+        "farm_unit": "malung-ostra-fors-002",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Brita Eriksdotter",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-003-t1",
+        "farm_unit": "malung-ostra-fors-003",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Kerstin Eriksdotter (änka)",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-004-t1",
+        "farm_unit": "malung-ostra-fors-004",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Dan Jansson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-005-t1",
+        "farm_unit": "malung-ostra-fors-005",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Olof Jonsson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-006-t1",
+        "farm_unit": "malung-ostra-fors-006",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Per Persson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-007-t1",
+        "farm_unit": "malung-ostra-fors-007",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Lars Olsson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-008-t1",
+        "farm_unit": "malung-ostra-fors-008",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Jonas Olsson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-009-t1",
+        "farm_unit": "malung-ostra-fors-009",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Lars Andersson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-010-t1",
+        "farm_unit": "malung-ostra-fors-010",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Per Persson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-011-t1",
+        "farm_unit": "malung-ostra-fors-011",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Avsk. sold. Bojort",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-012-t1",
+        "farm_unit": "malung-ostra-fors-012",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Avsk. sold. Olof Jonsson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-013-t1",
+        "farm_unit": "malung-ostra-fors-013",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Jonas Thomsson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-014-t1",
+        "farm_unit": "malung-ostra-fors-014",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Erik Thomsson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-015-t1",
+        "farm_unit": "malung-ostra-fors-015",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Olof Persson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-016-t1",
+        "farm_unit": "malung-ostra-fors-016",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Avsk. sold. Vatter",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-017-t1",
+        "farm_unit": "malung-ostra-fors-017",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Halvar Larsson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-018-t1",
+        "farm_unit": "malung-ostra-fors-018",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Jonas Olsson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-019-t1",
+        "farm_unit": "malung-ostra-fors-019",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Karin Matsdotter (änka)",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-020-t1",
+        "farm_unit": "malung-ostra-fors-020",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Ingeborg Halvarsdotter",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-021-t1",
+        "farm_unit": "malung-ostra-fors-021",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Erik Larsson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-022-t1",
+        "farm_unit": "malung-ostra-fors-022",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Lars Larsson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-023-t1",
+        "farm_unit": "malung-ostra-fors-023",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Anders Andersson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-024-t1",
+        "farm_unit": "malung-ostra-fors-024",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Erik Olsson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-025-t1",
+        "farm_unit": "malung-ostra-fors-025",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Anders Larsson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-026-t1",
+        "farm_unit": "malung-ostra-fors-026",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "gl. Halvar Gabrielsson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-027-t1",
+        "farm_unit": "malung-ostra-fors-027",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "u. Halvar Gabrielsson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-028-t1",
+        "farm_unit": "malung-ostra-fors-028",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Olof Jansson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-029-t1",
+        "farm_unit": "malung-ostra-fors-029",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Jan Hansson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-030-t1",
+        "farm_unit": "malung-ostra-fors-030",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Gabriel Larsson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-031-t1",
+        "farm_unit": "malung-ostra-fors-031",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Erik Larsson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-032-t1",
+        "farm_unit": "malung-ostra-fors-032",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Karin Olsdotter (änka)",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-033-t1",
+        "farm_unit": "malung-ostra-fors-033",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Gabriel Larsson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-034-t1",
+        "farm_unit": "malung-ostra-fors-034",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Erik Olssons änka",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-035-t1",
+        "farm_unit": "malung-ostra-fors-035",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Erik Larsson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-036-t1",
+        "farm_unit": "malung-ostra-fors-036",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Ingeborg Persdotter",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-037-t1",
+        "farm_unit": "malung-ostra-fors-037",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Lars Olsson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-038-t1",
+        "farm_unit": "malung-ostra-fors-038",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Erik Ersson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-039-t1",
+        "farm_unit": "malung-ostra-fors-039",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Olof Olsson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-040-t1",
+        "farm_unit": "malung-ostra-fors-040",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Jonas Olsson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-041-t1",
+        "farm_unit": "malung-ostra-fors-041",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Jonas Olsson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-042-t1",
+        "farm_unit": "malung-ostra-fors-042",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Lars Olsson",
+        "meta_note": null
+      },
+      {
+        "id": "malung-ostra-fors-043-t1",
+        "farm_unit": "malung-ostra-fors-043",
+        "person": null,
+        "year_from": 1821,
+        "year_to": 1821,
+        "display_name": "Erik Olsson",
+        "meta_note": null
+      }
+    ]
+  }
+}

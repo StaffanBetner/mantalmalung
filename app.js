@@ -207,12 +207,17 @@ function activeValues(entry) {
   return entry.values || {};
 }
 
+function colRole(cmap, key) {
+  return cmap[key]?.role || "taxed";
+}
+
 function conceptCounts(entry, subs, yr) {
   const cmap = IDX.colMapByYear[yr] || {};
   const out = {};
   for (const row of [entry, ...(subs || [])]) {
     const vals = activeValues(row);
     for (const [k, v] of Object.entries(vals)) {
+      if (colRole(cmap, k) !== "taxed") continue;
       const n = parseNum(v);
       if (!n) continue;
       const concept = cmap[k]?.canonical_concept || "other";
@@ -220,6 +225,18 @@ function conceptCounts(entry, subs, yr) {
     }
   }
   return out;
+}
+
+function exemptCount(entry, subs, yr) {
+  const cmap = IDX.colMapByYear[yr] || {};
+  let sum = 0;
+  for (const row of [entry, ...(subs || [])]) {
+    const vals = activeValues(row);
+    for (const [k, v] of Object.entries(vals)) {
+      if (colRole(cmap, k) === "exempt") sum += parseNum(v);
+    }
+  }
+  return sum;
 }
 
 function sumCounts(obj) {
@@ -436,6 +453,7 @@ function renderTimeline() {
         const ccMain = conceptCounts(e, [], y);
         const totAll = sumCounts(ccAll);
         const totMain = sumCounts(ccMain);
+        const exAll = exemptCount(e, rec.subs, y);
         const hasValSubs = rec.subs.some(s => sumCounts(conceptCounts(s, [], y)) > 0);
         const hasCorr = (e.applied_corrections || []).length > 0;
         const isSel = st.sel && st.sel.uid === u.id && st.sel.year === y;
@@ -488,6 +506,7 @@ function renderTimeline() {
           ${detachedHtml}
           <div class="badges">
             <span class="b bs">${totBadge}</span>
+            ${exAll ? `<span class="b bo" title="Befriade personer (indelta, överåriga, underåriga)">+${fmtNum(exAll)} befr</span>` : ""}
             ${isUnc ? `<span class="b bu" title="${esc(lk.rationale || "")}">? ${Math.round(lk.confidence * 100)}%</span>` : ""}
             ${isProp ? `<span class="b bp" title="Föreslagen länk (ej manuellt godkänd)">föresl.</span>` : ""}
             ${df.length && st.hiChg ? `<span class="b ${(!pRec && pY) ? "bn" : "bd"}">${esc(df.join(", "))}</span>` : ""}
@@ -582,7 +601,7 @@ function renderYearSheet() {
     let rtot = 0;
     for (const c of cols) {
       const n = parseNum(vals[c.key]);
-      rtot += n;
+      if ((c.role || "taxed") === "taxed") rtot += n;
       csums[c.key] += n;
     }
     grand += rtot;
@@ -719,6 +738,7 @@ function renderInspector() {
     const reg = BUNDLE.registers[String(y)];
     const sec = reg.sections.find(s => s.id === e.section);
     const ccRaw = conceptCounts(e, rec.subs, y);
+    const exRaw = exemptCount(e, rec.subs, y);
     const cmap = IDX.colMapByYear[y] || {};
     const rawDetail = Object.entries(e.values || {}).map(([k, v]) => `${cmap[k]?.raw_label || k}: ${v}`).join(", ") || "—";
     const corrDetail = e.corrected_values
@@ -766,7 +786,7 @@ function renderInspector() {
           ${hostEntry ? `<div class="k">Värdrad i källa</div><div>${esc(e.raw_relation)} under ${hostLink ? `<a href="#" onclick="event.preventDefault(); selCell('${hostLink.farm_unit}', ${y})">${esc(hostEntry.raw_name)} (${esc(hostLink.farm_unit)})</a>` : esc(hostEntry.raw_name)}</div>` : ""}
           <div class="k">Sektion i källa</div><div><code>${esc(sec?.raw_label || "(Ståndspersoner)")}</code></div>
           <div class="k">Originalnamn</div><div><strong>${esc(e.raw_name)}</strong></div>
-          <div class="k">Råvärden</div><div>${esc(rawDetail)} (<strong>${fmtNum(sumCounts(ccRaw))} pers</strong>)</div>
+          <div class="k">Råvärden</div><div>${esc(rawDetail)} (<strong>${fmtNum(sumCounts(ccRaw))} pers${exRaw ? ` + ${fmtNum(exRaw)} befr` : ""}</strong>)</div>
           ${corrDetail ? `<div class="k">L2-korrigerat</div><div style="color:#6b21a8;font-weight:600">${esc(corrDetail)}</div>` : ""}
           ${e.marginal_note ? `<div class="k">Marginalnot</div><div>${esc(e.marginal_note)}</div>` : ""}
           ${e.proofread_note ? `<div class="k">Korrekturnot</div><div style="color:var(--mut)">${esc(e.proofread_note)}</div>` : ""}
@@ -1088,8 +1108,9 @@ async function loadParish(parish) {
   st.sjokFilter = "ALL";
   st.placeFilter = "ALL";
   const pName = IDX.pmap[parish]?.canonical_name || parish;
-  const genitive = /[sxz]$/i.test(pName) ? pName : `${pName}s`;
-  const fullTitle = `${genitive} mantalslängder ${IDX.years[0]}–${IDX.years[IDX.years.length - 1]}`;
+  const genitive = /[sxz)]$/i.test(pName) ? pName : `${pName}s`;
+  const yrSpan = IDX.years.length > 1 ? `${IDX.years[0]}–${IDX.years[IDX.years.length - 1]}` : `${IDX.years[0]}`;
+  const fullTitle = `${genitive} mantalslängder ${yrSpan}`;
   document.title = fullTitle;
   document.getElementById("hdrTitle").textContent = fullTitle;
   const roTxt = BUNDLE.read_only ? " · Skrivskyddat visningsläge" : "";
