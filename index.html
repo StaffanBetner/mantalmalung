@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Malungs mantalslängder</title>
+<meta name="mantal-static" content="1">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<header>
+  <div>
+    <h1 id="hdrTitle">Malungs mantalslängder</h1>
+    <div class="sub" id="hdrSub">Lager 1 (källtroget dokument) + Lager 2 (gårdslänkning, platshierarki &amp; källkritik)</div>
+  </div>
+  <div class="hdr-actions">
+    <select id="parishSelect" title="Välj socken"></select>
+    <a id="btnExportCsv" class="btn-exp" href="#" download>⬇ CSV (Excel)</a>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="grp" id="viewTabs">
+    <button class="active" data-v="timeline">Tidslinje (Gantt)</button>
+    <button data-v="yearsheet">Årsblad (Kolumner)</button>
+    <button data-v="summary">Översikt &amp; Kontroll</button>
+  </div>
+
+  <div class="grp" id="placeMode">
+    <button class="active" data-pm="fine">Platser: Backcastade</button>
+    <button data-pm="rollup">Platser: Ihoprullade</button>
+  </div>
+
+  <div class="grp" id="critMode">
+    <button class="active" data-cm="corr">Lager 2: Korr.</button>
+    <button data-cm="raw">Lager 1: Rå källa</button>
+  </div>
+
+  <select id="sjokFilter" title="Filtrera på by-sjok"></select>
+  <select id="placeFilter" title="Filtrera på by"></select>
+  <select id="sortMode" title="Sortera gårdar"></select>
+  <input type="search" id="searchBox" placeholder="Sök namn, by, enhet, not…">
+
+  <label class="chk" id="chgWrap"><input type="checkbox" id="chkChanges" checked> Ändringar</label>
+  <label class="chk chk-unc" id="uncWrap"><input type="checkbox" id="chkUncertain"> Bara osäkra [?] <span id="uncCount"></span></label>
+</div>
+
+<div class="layout">
+  <main id="app"><div class="loading">Laddar längder…</div></main>
+  <aside id="inspector"></aside>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script src="./app.js"></script>
+</body>
+</html>
