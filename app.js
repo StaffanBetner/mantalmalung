@@ -21,7 +21,10 @@ const CONCEPT_ORDER = [
 
 let BUNDLE = null;
 let IDX = null; // förberäknade uppslagsindex
-const IS_STATIC = !!document.querySelector('meta[name="mantal-static"]');
+const STATIC_META = document.querySelector('meta[name="mantal-static"]');
+const IS_STATIC = !!STATIC_META;
+const STATIC_VER = STATIC_META?.getAttribute("content") || "";
+const staticUrl = path => (STATIC_VER && STATIC_VER !== "1") ? `${path}?v=${encodeURIComponent(STATIC_VER)}` : path;
 
 const st = {
   parish: null,
@@ -844,7 +847,9 @@ function renderInspector() {
     <div style="font-size:12px;color:var(--mut)"><code>${esc(u.id)}</code> · ${esc(p.canonical_name)}</div>
     ${entryHtml}
     ${tenuresCardHtml}
-    ${BUNDLE.read_only ? "" : `<div class="card">
+    ${BUNDLE.read_only
+      ? (u.notes ? `<div class="card"><h3>Anteckning om gårdsenheten (${esc(u.id)})</h3><div style="font-size:12px;line-height:1.45">${esc(u.notes)}</div></div>` : "")
+      : `<div class="card">
       <h3>Redigera gårdsenhet (${esc(u.id)})</h3>
       <div class="field"><label for="fuName">Gårdsnamn (t.ex. Skinnar, Päs)</label><input type="text" id="fuName" value="${esc(u.farm_name || "")}"></div>
       <div class="field"><label for="fuSlot">Etikett</label><input type="text" id="fuSlot" value="${esc(u.slot_label || "")}"></div>
@@ -1073,7 +1078,7 @@ window.resetTenures = resetTenures;
 
 async function loadParish(parish) {
   document.getElementById("app").innerHTML = `<div class="loading">Laddar ${esc(parish)}…</div>`;
-  const url = IS_STATIC ? `./data/${encodeURIComponent(parish)}.json` : `/api/parish/${encodeURIComponent(parish)}/bundle`;
+  const url = IS_STATIC ? staticUrl(`./data/${encodeURIComponent(parish)}.json`) : `/api/parish/${encodeURIComponent(parish)}/bundle`;
   const res = await fetch(url);
   BUNDLE = await res.json();
   IDX = buildIndex(BUNDLE);
@@ -1097,7 +1102,7 @@ async function loadParish(parish) {
 }
 
 async function init() {
-  const res = await fetch(IS_STATIC ? "./data/parishes.json" : "/api/parishes");
+  const res = await fetch(IS_STATIC ? staticUrl("./data/parishes.json") : "/api/parishes");
   const { parishes } = await res.json();
   const sel = document.getElementById("parishSelect");
   sel.innerHTML = parishes.map(p => `<option value="${p.id}">${esc(p.id)} (${p.years[0]}–${p.years[p.years.length - 1]})</option>`).join("");
