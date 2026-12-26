@@ -531,11 +531,32 @@ function renderYearSheet() {
   const csums = Object.fromEntries(cols.map(c => [c.key, 0]));
   let grand = 0;
 
+  const ext = reg.external_links || {};
+  const extLinksHtml = [
+    ext.svar ? `<a class="ext-pill svar" href="${esc(ext.svar.url)}" target="_blank" rel="noopener" title="Öppna förstasidan hos Riksarkivet (gratis)">🔗 ${esc(ext.svar.label)} ↗</a>` : "",
+    ext.ad ? `<a class="ext-pill ad" href="${esc(ext.ad.url)}" target="_blank" rel="noopener" title="Öppna förstasidan hos ArkivDigital">🔗 ${esc(ext.ad.label)} ↗</a>` : "",
+  ].filter(Boolean).join("");
+
+  const pageBarHtml = reg.pages.length
+    ? `<div style="margin-bottom:8px;font-size:11.5px;color:var(--mut);display:flex;flex-wrap:wrap;gap:6px;align-items:center">
+        <strong>Sidor:</strong>
+        ${reg.pages.map(pg => {
+          const pel = pg.external_links || {};
+          const u = pel.ad?.url || pel.svar?.url;
+          const tip = pel.ad ? `${pel.ad.label} (ArkivDigital)` : (pel.svar ? `${pel.svar.label} (Riksarkivet)` : "");
+          return u
+            ? `<a class="ext-pill" href="${esc(u)}" target="_blank" rel="noopener" title="${esc(tip)}">s. ${esc(pg.page_ref)} ↗</a>`
+            : `<span class="b bo">s. ${esc(pg.page_ref)}</span>`;
+        }).join("")}
+      </div>`
+    : "";
+
   let h = `<div class="ybar">
     <div class="grp">${IDX.years.map(yr => `<button class="${yr === y ? "active" : ""}" onclick="setY(${yr})">${yr}</button>`).join("")}</div>
     <strong>${esc(reg.title_raw || `${BUNDLE.parish} ${y}`)}</strong>
+    ${extLinksHtml ? `<span class="ext-links">${extLinksHtml}</span>` : ""}
     <span style="color:var(--mut);font-size:12px">${esc(reg.archive_ref || "")}</span>
-  </div>`;
+  </div>${pageBarHtml}`;
 
   h += `<table class="dt"><thead><tr>
     <th class="num">#</th><th>Sida</th><th>Namn (källa)</th><th>Rel.</th>
@@ -568,9 +589,16 @@ function renderYearSheet() {
     const uid = lk?.farm_unit || "";
     const isSub = !!e.parent;
     const hasCorr = (e.applied_corrections || []).length > 0;
+    const pel = e.external_links || {};
+    const pageUrl = pel.ad?.url || pel.svar?.url;
+    const pageTitle = pel.ad ? pel.ad.label : (pel.svar ? pel.svar.label : "");
+    const pageCell = pageUrl
+      ? `<a class="pg-link" href="${esc(pageUrl)}" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="Öppna bild: ${esc(pageTitle)}">${esc(e.page_ref)} ↗</a>`
+      : esc(e.page_ref);
+
     h += `<tr class="${isSub ? "subrow" : "clickable"}" ${uid ? `onclick="selCell('${uid}', ${y})"` : ""}>
       <td class="num">${e.global_seq}</td>
-      <td>${esc(e.page_ref)}</td>
+      <td>${pageCell}</td>
       <td>${isSub ? "↳ " : ""}${esc(e.raw_name)} ${hasCorr ? '<span class="b bc">korr</span>' : ""}</td>
       <td>${esc(e.raw_relation || "")}</td>
       ${cols.map(c => `<td class="num">${esc(vals[c.key] ?? "")}</td>`).join("")}
@@ -604,6 +632,11 @@ function renderSummary() {
     const nVer = yrLinks.filter(l => l.status === "verified").length;
     const nProp = yrLinks.filter(l => l.status === "proposed").length;
     const nUnc = yrLinks.filter(l => l.status === "uncertain").length;
+    const ext = reg.external_links || {};
+    const srcLinks = [
+      ext.svar ? `<a class="pg-link" href="${esc(ext.svar.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="${esc(ext.svar.label)}">RA ↗</a>` : "",
+      ext.ad ? `<a class="pg-link" style="color:#6d28d9" href="${esc(ext.ad.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="${esc(ext.ad.label)}">AD ↗</a>` : "",
+    ].filter(Boolean).join(" · ");
     chkRows += `<tr class="clickable" onclick="jumpYear(${y})">
       <td><strong>${y}</strong></td>
       <td class="num">${nMain}${nSub ? ` (+${nSub})` : ""}</td>
@@ -615,6 +648,7 @@ function renderSummary() {
         ${nProp ? `<span class="b bp">${nProp} försl.</span>` : ""}
         ${nUnc ? `<span class="b bu">${nUnc} osäkra</span>` : ""}
       </td>
+      <td style="font-size:11.5px;white-space:nowrap">${srcLinks || "—"}</td>
     </tr>`;
   }
 
@@ -646,7 +680,7 @@ function renderSummary() {
 
   return `<div class="sh">Kontrollsummor &amp; länkstatus (${st.critMode === "corr" ? "Lager 2: korrigerat" : "Lager 1: rå källa"})</div>
     <table class="dt"><thead><tr>
-      <th>År</th><th class="num">Hushåll (+underr.)</th><th class="num">Beräknat</th><th class="num">Skrivet</th><th>Kontrollsummor</th><th>Lager 2-länkar</th>
+      <th>År</th><th class="num">Hushåll (+underr.)</th><th class="num">Beräknat</th><th class="num">Skrivet</th><th>Kontrollsummor</th><th>Lager 2-länkar</th><th>Källbilder</th>
     </tr></thead><tbody>${chkRows}</tbody></table>
 
     ${regHtml ? `<div class="card" style="margin-bottom:16px"><h3>Källkritiska skatteregimer (Lager 2)</h3>${regHtml}</div>` : ""}
@@ -736,7 +770,11 @@ function renderInspector() {
         </div>
         ${inlineSubsHtml}
         ${detachedSubsHtml}
-        ${e.image_ref && BUNDLE.allow_images !== false ? `<a class="img-preview" href="/api/image?ref=${encodeURIComponent(e.image_ref)}" target="_blank" rel="noopener">🖼 Öppna originalbild (s. ${esc(e.page_ref)}) ↗</a>` : ""}
+        <div class="ext-links" style="margin-top:8px">
+          ${e.image_ref && BUNDLE.allow_images !== false ? `<a class="ext-pill" href="/api/image?ref=${encodeURIComponent(e.image_ref)}" target="_blank" rel="noopener">🖼 Lokal bild (s. ${esc(e.page_ref)}) ↗</a>` : ""}
+          ${e.external_links?.svar ? `<a class="ext-pill svar" href="${esc(e.external_links.svar.url)}" target="_blank" rel="noopener">🔗 ${esc(e.external_links.svar.label)} ↗</a>` : ""}
+          ${e.external_links?.ad ? `<a class="ext-pill ad" href="${esc(e.external_links.ad.url)}" target="_blank" rel="noopener">🔗 ${esc(e.external_links.ad.label)} ↗</a>` : ""}
+        </div>
       </div>
 
       <div class="card">

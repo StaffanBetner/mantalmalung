@@ -446,6 +446,25 @@ table.dt tr.secrow td { background: var(--vil); font-weight: 700; border-top: 2p
 .sh { margin: 8px 0 8px; font-size: 14px; font-weight: 700; }
 .g2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(460px, 1fr)); gap: 16px; }
 .ybar { margin-bottom: 10px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.ext-links { display: inline-flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.ext-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 5px;
+  text-decoration: none;
+  border: 1px solid var(--bdr);
+  background: #fff;
+  color: #1e293b;
+}
+.ext-pill:hover { background: var(--acc-s); border-color: var(--acc); color: var(--acc); }
+.ext-pill.svar { border-color: #93c5fd; background: #eff6ff; color: #1d4ed8; }
+.ext-pill.ad { border-color: #c4b5fd; background: #f5f3ff; color: #6d28d9; }
+.pg-link { color: var(--acc); text-decoration: none; font-weight: 600; }
+.pg-link:hover { text-decoration: underline; }
 
 /* Inspector-formulär */
 .btn-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
