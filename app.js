@@ -202,13 +202,14 @@ function buildIndex(bundle) {
     (personsByUnit[p.farm_unit] ||= []).push(p);
   }
   const hasPersons = personsList.length > 0;
+  const hasBirthYears = personsList.some(p => p.birth_year != null);
 
   return {
     years, pmap, parentOf, rollupPlace, sjokOf,
     entryById, yearByEntry, subsByParent, inlineSubsByParent, detachedSubsByParent, colMapByYear,
     linkByEntry, unitYearEntry, tenuresByUnit, corrById,
     regimes, regimeStartByYear, uncertainUnits, uncertainCount,
-    personsByUnit, personById, hasPersons,
+    personsByUnit, personById, hasPersons, hasBirthYears,
   };
 }
 
@@ -299,14 +300,17 @@ function isUnitPersonsOpen(uid) {
   return st.personMode === "expanded" ? !st.closedPersons.has(uid) : st.openPersons.has(uid);
 }
 
-function sortFarmPersons(list, mode) {
-  const byBirth = (a, b) => {
+function sortFarmPersonBlocks(list, mode) {
+  const firstYr = p => p.mentions?.[0]?.year ?? 9999;
+  const isEverHb = p => (p.mentions || []).some(m => m.role === "husbonde") ? 0 : 1;
+  const cmp = (a, b) => {
     const ba = a.birth_year ?? 9999;
     const bb = b.birth_year ?? 9999;
-    return ba - bb || (a.display_name || "").localeCompare(b.display_name || "", "sv");
+    return ba - bb || firstYr(a) - firstYr(b) || isEverHb(a) - isEverHb(b)
+      || (a.display_name || "").localeCompare(b.display_name || "", "sv");
   };
   if (mode === "birth_strict") {
-    return [...list].sort(byBirth).map(p => ({ p, isPartner: false }));
+    return [...list].sort(cmp).map(p => [{ p, isPartner: false }]);
   }
   const idSet = new Set(list.map(p => p.id));
   const partnersOf = {};
@@ -318,98 +322,207 @@ function sortFarmPersons(list, mode) {
       anchors.push(p);
     }
   }
-  anchors.sort(byBirth);
-  const out = [];
+  anchors.sort(cmp);
+  const blocks = [];
   const placed = new Set();
   for (const a of anchors) {
     if (placed.has(a.id)) continue;
     placed.add(a.id);
-    out.push({ p: a, isPartner: false });
-    const pts = (partnersOf[a.id] || []).sort(byBirth);
+    const blk = [{ p: a, isPartner: false }];
+    const pts = (partnersOf[a.id] || []).sort(cmp);
     for (const pt of pts) {
       if (placed.has(pt.id)) continue;
       placed.add(pt.id);
-      out.push({ p: pt, isPartner: true });
+      blk.push({ p: pt, isPartner: true });
+    }
+    blocks.push(blk);
+  }
+  for (const p of [...list].sort(cmp)) {
+    if (!placed.has(p.id)) blocks.push([{ p, isPartner: false }]);
+  }
+  return blocks;
+}
+
+function packPersonLanes(list, years, mode) {
+  const yIdx = Object.fromEntries(years.map((y, idx) => [y, idx]));
+  const blocks = sortFarmPersonBlocks(list, mode);
+
+  const decorate = ({ p, isPartner }) => {
+    const mByYr = Object.fromEntries((p.mentions || []).map(m => [m.year, m]));
+    const idxs = (p.mentions || []).map(m => yIdx[m.year]).filter(x => x !== undefined).sort((a, b) => a - b);
+    if (!idxs.length) return null;
+    return {
+      p, isPartner, mByYr,
+      startIdx: idxs[0],
+      endIdx: idxs[idxs.length - 1],
+    };
+  };
+
+  const lanes = [];
+  const laneFree = (lIdx, s, e) => {
+    if (lIdx >= lanes.length) return true;
+    return lanes[lIdx].every(it => e < it.startIdx || s > it.endIdx);
+  };
+
+  for (const rawBlk of blocks) {
+    const items = rawBlk.map(decorate).filter(Boolean);
+    if (!items.length) continue;
+    const k = items.length;
+    let target = 0;
+    while (true) {
+      let ok = true;
+      for (let off = 0; off < k; off++) {
+        if (!laneFree(target + off, items[off].startIdx, items[off].endIdx)) {
+          ok = false;
+          break;
+        }
+      }
+      if (ok) break;
+      target++;
+    }
+    while (lanes.length < target + k) lanes.push([]);
+    for (let off = 0; off < k; off++) {
+      lanes[target + off].push(items[off]);
     }
   }
-  // Ev. kvarstående i cyklisk kedja
-  for (const p of [...list].sort(byBirth)) {
-    if (!placed.has(p.id)) out.push({ p, isPartner: false });
+  for (const ln of lanes) ln.sort((a, b) => a.startIdx - b.startIdx);
+  return lanes;
+}
+
+function anonItemsForYear(rec, y, uPersons) {
+  if (!rec) return [];
+  const e = rec.entry;
+  const vals = activeValues(e);
+  if (y >= 1800) {
+    const items = [];
+    const um = parseNum(vals.und_m);
+    const uq = parseNum(vals.und_q);
+    if (um || uq) {
+      const parts = [];
+      if (um) parts.push(`${fmtNum(um)} m`);
+      if (uq) parts.push(`${fmtNum(uq)} k`);
+      items.push(`${parts.join(", ")} underår.`);
+    }
+    if (parseNum(vals.c1) > 0 && parseNum(vals.c2) > 0) {
+      const hasWife = uPersons.some(p => (p.mentions || []).some(m => m.year === y && m.role === "hustru"));
+      if (!hasWife) items.push(`${fmtNum(parseNum(vals.c2))} h`);
+    }
+    return items;
   }
-  return out;
+  // 1600-tal: anonyma kolumnantal utöver huvudradens namngivna brukare
+  const cc = { ...conceptCounts(e, [], y) };
+  for (const headKey of ["bonde", "hustru", "son", "dotter", "piga", "drang", "other"]) {
+    if ((cc[headKey] || 0) >= 1) {
+      cc[headKey] -= 1;
+      break;
+    }
+  }
+  const items = [];
+  for (const k of CONCEPT_ORDER) {
+    const v = cc[k] || 0;
+    if (v <= 0) continue;
+    items.push(k === "other" ? `${fmtNum(v)} övr.` : `${fmtNum(v)} ${CONCEPT_SHORT[k] || k}`);
+  }
+  return items;
 }
 
 function renderPersonRows(u, years, uym) {
-  const plist = sortFarmPersons(IDX.personsByUnit[u.id] || [], st.personSort);
-  if (!plist.length) return "";
+  const uPersons = IDX.personsByUnit[u.id] || [];
+  const lanes = packPersonLanes(uPersons, years, st.personSort);
+  if (!lanes.length) return "";
 
-  // Kontrollera om gården har anonyma underåriga (und_m / und_q) något år
-  const undByYear = years.map(y => {
-    const rec = uym[y];
-    if (!rec) return { m: 0, q: 0 };
-    const vals = activeValues(rec.entry);
-    return { m: parseNum(vals.und_m), q: parseNum(vals.und_q) };
-  });
-  const hasUnd = undByYear.some(x => x.m > 0 || x.q > 0);
-
+  const anonByYear = years.map(y => anonItemsForYear(uym[y], y, uPersons));
+  const hasAnon = anonByYear.some(arr => arr.length > 0);
+  const n = years.length;
   let h = "";
-  plist.forEach(({ p, isPartner }, idx) => {
-    const isLast = !hasUnd && idx === plist.length - 1;
-    const mByYr = Object.fromEntries((p.mentions || []).map(m => [m.year, m]));
-    const firstYr = p.mentions?.[0]?.year ?? years[0];
-    const isSelP = st.sel && st.sel.pid === p.id;
-    const varWarn = (p.birth_year_variants || []).length > 1
-      ? ` <span class="b bu" title="Avvikande födelseår i källan: ${esc(p.birth_year_variants.join(', '))}">⚠ ${esc(p.birth_year_variants.join('/'))}</span>`
-      : "";
-    const birthTxt = p.birth_year != null ? `<span class="pbirth">f. ${p.birth_year}</span>` : "";
 
-    h += `<tr class="prow${isLast ? " prow-last" : ""}">`;
-    h += `<td class="sticky-col pcell${isPartner ? " partner" : ""}${isSelP ? " sel" : ""}" onclick="selPerson('${u.id}', '${p.id}', ${firstYr})" title="Klicka för personkort (${esc(p.display_name)})">
-      ${isPartner ? '<span style="color:#94a3b8;margin-right:3px">↳</span>' : ""}<span class="pname">${esc(p.display_name)}</span>${birthTxt}${varWarn}
-    </td>`;
+  lanes.forEach((lane, lIdx) => {
+    const isLastLane = !hasAnon && lIdx === lanes.length - 1;
+    const startMap = Object.fromEntries(lane.map(it => [it.startIdx, it]));
 
+    // Rad A: Personens namnbalk (1A: in-line i tidslinjen med sticky-etikett)
+    h += `<tr class="pl-hdr${isLastLane ? " prow-last-pair" : ""}">`;
+    h += `<td class="sticky-col pl-gutter" rowspan="2"></td>`;
     let i = 0;
-    while (i < years.length) {
-      const y = years[i];
-      const m = mByYr[y];
-      if (!m) {
-        h += `<td class="pempty">·</td>`;
+    while (i < n) {
+      const it = startMap[i];
+      if (!it) {
+        h += `<td class="pl-empty"></td>`;
         i++;
         continue;
       }
-      // Slå ihop sammanhängande år med samma roll, etikett och status till en obruten Gantt-bana
-      let endIdx = i;
-      const notes = m.exempt_note ? [m.exempt_note] : [];
-      while (endIdx + 1 < years.length) {
-        const nm = mByYr[years[endIdx + 1]];
-        if (!nm || nm.role !== m.role || nm.role_label !== m.role_label || nm.status !== m.status) break;
-        if (nm.exempt_note && !notes.includes(nm.exempt_note)) notes.push(nm.exempt_note);
-        endIdx++;
-      }
-      const span = endIdx - i + 1;
-      const isSegSel = isSelP && st.sel.year >= years[i] && st.sel.year <= years[endIdx];
-      const infCls = m.status === "inferred" ? " inferred" : "";
-      const tipParts = [];
-      for (let k = i; k <= endIdx; k++) {
-        const km = mByYr[years[k]];
-        tipParts.push(`${years[k]}: ${km.role_label} — ${km.raw_text}`);
-      }
-      const noteHtml = notes.length ? ` <span class="pnote">· ${esc(notes.join(" / "))}</span>` : "";
-      h += `<td class="pbar" colspan="${span}" onclick="selPerson('${u.id}', '${p.id}', ${y})" title="${esc(tipParts.join('\n'))}">
-        <div class="pbar-inner role-${esc(m.role)}${infCls}${isSegSel ? " sel" : ""}">${esc(m.role_label)}${noteHtml}</div>
+      const p = it.p;
+      const span = it.endIdx - it.startIdx + 1;
+      const everHb = (p.mentions || []).some(m => m.role === "husbonde");
+      const isSelP = st.sel && st.sel.pid === p.id;
+      const birthHtml = p.birth_year != null ? `<span class="pl-meta">f. ${p.birth_year}</span>` : "";
+      const sumHtml = p.role_summary ? `<span class="pl-meta">· ${esc(p.role_summary)}</span>` : "";
+      const varWarn = (p.birth_year_variants || []).length > 1
+        ? `<span class="b bu" title="Avvikande födelseår i källan: ${esc(p.birth_year_variants.join(', '))}">⚠ ${esc(p.birth_year_variants.join('/'))}</span>`
+        : "";
+      const tipLines = (p.mentions || []).map(m => `${m.year}: ${m.role_label} — ${m.raw_text}`);
+
+      h += `<td colspan="${span}">
+        <div class="phbar${everHb ? " ever-hb" : ""}${isSelP ? " sel" : ""}" onclick="selPerson('${u.id}', '${p.id}', ${years[it.startIdx]})" title="${esc(tipLines.join('\n'))}">
+          <span class="sticky-bar-lbl">
+            ${it.isPartner ? '<span class="pl-par">↳</span>' : ""}<span>${esc(p.display_name)}</span>${birthHtml}${sumHtml}${varWarn}
+          </span>
+        </div>
       </td>`;
       i += span;
     }
     h += `</tr>`;
+
+    // Rad B: Årsrutor med källans text + tydlig hb-markering år för år
+    h += `<tr class="pl-yrs${isLastLane ? " prow-last" : ""}">`;
+    for (let yi = 0; yi < n; yi++) {
+      const it = lane.find(x => yi >= x.startIdx && yi <= x.endIdx);
+      if (!it) {
+        h += `<td class="pl-empty-y">·</td>`;
+        continue;
+      }
+      const p = it.p;
+      const y = years[yi];
+      const m = it.mByYr[y];
+      if (!m) {
+        h += `<td><div class="pl-gap" title="Ej nämnd ${y}">·</div></td>`;
+        continue;
+      }
+      const isHb = m.role === "husbonde";
+      const isInf = m.status === "inferred";
+      const isFirst = yi === it.startIdx;
+      const isLast = yi === it.endIdx;
+      const isSelCell = st.sel && st.sel.pid === p.id && st.sel.year === y;
+      const tagCls = isHb ? "ptag-hb" : `ptag-${m.role}`;
+      const rawTxt = isInf ? "ej i anteckn. (1 h i kol.)" : expandBirthYears(m.raw_text, y);
+      const boxCls = [
+        "pl-box",
+        isHb ? "is-hb" : "",
+        isInf ? "inferred" : "",
+        isFirst ? "first" : "",
+        isLast ? "last" : "",
+        isSelCell ? "sel" : "",
+      ].filter(Boolean).join(" ");
+
+      h += `<td>
+        <div class="${boxCls}" onclick="selPerson('${u.id}', '${p.id}', ${y})" title="${esc(`${y}: ${m.role_label} — ${m.raw_text}`)}">
+          <div><span class="ptag ${tagCls}">${esc(m.role_label)}</span></div>
+          <div class="pl-raw">${esc(rawTxt)}</div>
+        </div>
+      </td>`;
+    }
+    h += `</tr>`;
   });
 
-  if (hasUnd) {
-    h += `<tr class="prow prow-und prow-last"><td class="sticky-col pcell">Underåriga (ej namng.)</td>`;
-    for (const uo of undByYear) {
-      const parts = [];
-      if (uo.m) parts.push(`${fmtNum(uo.m)} m`);
-      if (uo.q) parts.push(`${fmtNum(uo.q)} k`);
-      h += `<td class="pund">${parts.length ? esc(parts.join(", ")) : "—"}</td>`;
+  // 3B: En enda lugn samlingsrad för Ej namngivna
+  if (hasAnon) {
+    h += `<tr class="prow prow-und prow-last"><td class="sticky-col pcell-anon">Ej namngivna</td>`;
+    for (const items of anonByYear) {
+      if (!items.length) {
+        h += `<td class="pund"><span class="pund-empty">—</span></td>`;
+      } else {
+        h += `<td class="pund"><div class="pund-wrap">${items.map(txt => `<span class="ptag-anon">${esc(txt)}</span>`).join("")}</div></td>`;
+      }
     }
     h += `</tr>`;
   }
@@ -620,12 +733,12 @@ function renderTimeline() {
         const isUnc = lk.status === "uncertain";
         const isProp = lk.status === "proposed";
 
-        let cls = "ec";
+        let cls = pOpen ? "ec ec-compact" : "ec";
         if (isSel) cls += " sel";
         else if (isUnc) cls += " unc";
         else if (hasCorr) cls += " corr";
-        else if (st.hiChg && !pRec && pY) cls += " isnew";
-        else if (st.hiChg && df.length) cls += " chg";
+        else if (!pOpen && st.hiChg && !pRec && pY) cls += " isnew";
+        else if (!pOpen && st.hiChg && df.length) cls += " chg";
 
         // Om cellen själv är en utbruten underrad: visa vilken värdgård den stod under i källan
         const hostEntry = e.parent ? IDX.entryById[e.parent] : null;
@@ -660,22 +773,40 @@ function renderTimeline() {
           ? `${fmtNum(totMain)}+${fmtNum(totAll - totMain)} p`
           : `${fmtNum(totAll)} p`;
 
-        h += `<td class="${cls}" onclick="selCell('${u.id}', ${y})">
-          ${hostTag}
-          <div class="rn">${esc(e.raw_name)}${e.raw_birth ? `<span class="birth-tag" title="${esc(e.raw_birth)}">${esc(expandBirthYears(e.raw_birth, y))}</span>` : ""}</div>
-          <div class="cl">${esc(fmtCounts(ccMain))}</div>
-          ${subHtml}
-          ${detachedHtml}
-          <div class="badges">
-            <span class="b bs">${totBadge}</span>
-            ${exAll ? `<span class="b bo" title="Befriade personer (indelta, överåriga, underåriga)">+${fmtNum(exAll)} befr</span>` : ""}
-            ${isUnc ? `<span class="b bu" title="${esc(lk.rationale || "")}">? ${Math.round(lk.confidence * 100)}%</span>` : ""}
-            ${isProp ? `<span class="b bp" title="Föreslagen länk (ej manuellt godkänd)">föresl.</span>` : ""}
-            ${df.length && st.hiChg ? `<span class="b ${(!pRec && pY) ? "bn" : "bd"}">${esc(df.join(", "))}</span>` : ""}
-            ${hasCorr ? `<span class="b bc">${st.critMode === "corr" ? "L2-korr." : "Skrivfel"}</span>` : ""}
-            ${e.marginal_note ? `<span class="b bo" title="${esc(e.marginal_note)}">not</span>` : ""}
-          </div>
-        </td>`;
+        if (pOpen) {
+          // 2B: Kompakt gårdslist (bara siffror/taggar — källnamnen bor i personspåren under)
+          h += `<td class="${cls}" onclick="selCell('${u.id}', ${y})">
+            ${hostTag}
+            <div class="cl">${esc(fmtCounts(ccMain))}</div>
+            <div class="badges">
+              <span class="b bs">${totBadge}</span>
+              ${exAll ? `<span class="b bo" title="Befriade personer (indelta, överåriga, underåriga)">+${fmtNum(exAll)} befr</span>` : ""}
+              ${isUnc ? `<span class="b bu" title="${esc(lk.rationale || "")}">? ${Math.round(lk.confidence * 100)}%</span>` : ""}
+              ${isProp ? `<span class="b bp" title="Föreslagen länk (ej manuellt godkänd)">föresl.</span>` : ""}
+              ${df.length && st.hiChg ? `<span class="b ${(!pRec && pY) ? "bn" : "bd"}">${esc(df.join(", "))}</span>` : ""}
+              ${hasCorr ? `<span class="b bc">${st.critMode === "corr" ? "L2-korr." : "Skrivfel"}</span>` : ""}
+              ${e.marginal_note ? `<span class="b bo" title="${esc(e.marginal_note)}">not</span>` : ""}
+            </div>
+            ${detachedHtml}
+          </td>`;
+        } else {
+          h += `<td class="${cls}" onclick="selCell('${u.id}', ${y})">
+            ${hostTag}
+            <div class="rn">${esc(e.raw_name)}${e.raw_birth ? `<span class="birth-tag" title="${esc(e.raw_birth)}">${esc(expandBirthYears(e.raw_birth, y))}</span>` : ""}</div>
+            <div class="cl">${esc(fmtCounts(ccMain))}</div>
+            ${subHtml}
+            ${detachedHtml}
+            <div class="badges">
+              <span class="b bs">${totBadge}</span>
+              ${exAll ? `<span class="b bo" title="Befriade personer (indelta, överåriga, underåriga)">+${fmtNum(exAll)} befr</span>` : ""}
+              ${isUnc ? `<span class="b bu" title="${esc(lk.rationale || "")}">? ${Math.round(lk.confidence * 100)}%</span>` : ""}
+              ${isProp ? `<span class="b bp" title="Föreslagen länk (ej manuellt godkänd)">föresl.</span>` : ""}
+              ${df.length && st.hiChg ? `<span class="b ${(!pRec && pY) ? "bn" : "bd"}">${esc(df.join(", "))}</span>` : ""}
+              ${hasCorr ? `<span class="b bc">${st.critMode === "corr" ? "L2-korr." : "Skrivfel"}</span>` : ""}
+              ${e.marginal_note ? `<span class="b bo" title="${esc(e.marginal_note)}">not</span>` : ""}
+            </div>
+          </td>`;
+        }
       }
       h += `</tr>`;
       if (pOpen) {
@@ -1042,6 +1173,7 @@ function renderInspector() {
       <h3>Person i hushållet (Lager 2)</h3>
       <div class="kv">
         <div class="k">Namn</div><div><strong>${esc(pp.display_name)}</strong></div>
+        ${pp.role_summary ? `<div class="k">Roll</div><div>${esc(pp.role_summary)}</div>` : ""}
         <div class="k">Födelseår</div><div>${pp.birth_year != null ? `f. ${pp.birth_year}` : "okänt"}</div>
         ${varHtml}
         ${partnerObj ? `<div class="k">Partner till</div><div><a href="#" onclick="event.preventDefault(); selPerson('${u.id}', '${partnerObj.id}', ${y || pp.mentions[0].year})">${esc(partnerObj.display_name)}</a></div>` : ""}
@@ -1260,7 +1392,7 @@ function render() {
   const pmEl = document.getElementById("personMode");
   const psEl = document.getElementById("personSort");
   if (pmEl) pmEl.style.display = showP ? "inline-flex" : "none";
-  if (psEl) psEl.style.display = showP ? "inline-block" : "none";
+  if (psEl) psEl.style.display = (showP && IDX.hasBirthYears) ? "inline-block" : "none";
   const app = document.getElementById("app");
   if (st.view === "timeline") app.innerHTML = renderTimeline();
   else if (st.view === "yearsheet") app.innerHTML = renderYearSheet();
@@ -1314,6 +1446,9 @@ async function loadParish(parish) {
   st.placeFilter = "ALL";
   st.openPersons.clear();
   st.closedPersons.clear();
+  // 1800-talslängder öppnar med personspår utfällda; 1600-talet öppnar kompakt med gårdar (expanderbara per gård eller via knappen)
+  st.personMode = (IDX.years[0] >= 1800) ? "expanded" : "collapsed";
+  document.querySelectorAll("#personMode button").forEach(x => x.classList.toggle("active", x.dataset.pmode === st.personMode));
   const pName = IDX.pmap[parish]?.canonical_name || parish;
   const genitive = /[sxz)]$/i.test(pName) ? pName : `${pName}s`;
   const yrSpan = IDX.years.length > 1 ? `${IDX.years[0]}–${IDX.years[IDX.years.length - 1]}` : `${IDX.years[0]}`;
