@@ -31,6 +31,8 @@ const st = {
   view: "timeline",
   placeMode: "fine",
   critMode: "corr",
+  personMode: "expanded",
+  personSort: "birth_pairs",
   sjokFilter: "ALL",
   placeFilter: "ALL",
   sortMode: "unit_id",
@@ -39,7 +41,9 @@ const st = {
   onlyUncertain: false,
   year: null,
   collapsed: new Set(),
-  sel: null, // { uid, year } eller { uid, year: null }
+  openPersons: new Set(),
+  closedPersons: new Set(),
+  sel: null, // { uid, year, pid? }
 };
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
@@ -189,11 +193,22 @@ function buildIndex(bundle) {
     }
   }
 
+  // Indexera personer (Lager 2 person-Gantt inom varje hushåll)
+  const personsList = (bundle.persons && bundle.persons.persons) || [];
+  const personsByUnit = {};
+  const personById = {};
+  for (const p of personsList) {
+    personById[p.id] = p;
+    (personsByUnit[p.farm_unit] ||= []).push(p);
+  }
+  const hasPersons = personsList.length > 0;
+
   return {
     years, pmap, parentOf, rollupPlace, sjokOf,
     entryById, yearByEntry, subsByParent, inlineSubsByParent, detachedSubsByParent, colMapByYear,
     linkByEntry, unitYearEntry, tenuresByUnit, corrById,
     regimes, regimeStartByYear, uncertainUnits, uncertainCount,
+    personsByUnit, personById, hasPersons,
   };
 }
 
@@ -279,6 +294,128 @@ function expandBirthYears(text, yr) {
   });
 }
 
+function isUnitPersonsOpen(uid) {
+  if (!IDX.hasPersons || !(IDX.personsByUnit[uid] || []).length) return false;
+  return st.personMode === "expanded" ? !st.closedPersons.has(uid) : st.openPersons.has(uid);
+}
+
+function sortFarmPersons(list, mode) {
+  const byBirth = (a, b) => {
+    const ba = a.birth_year ?? 9999;
+    const bb = b.birth_year ?? 9999;
+    return ba - bb || (a.display_name || "").localeCompare(b.display_name || "", "sv");
+  };
+  if (mode === "birth_strict") {
+    return [...list].sort(byBirth).map(p => ({ p, isPartner: false }));
+  }
+  const idSet = new Set(list.map(p => p.id));
+  const partnersOf = {};
+  const anchors = [];
+  for (const p of list) {
+    if (p.partner_of && idSet.has(p.partner_of)) {
+      (partnersOf[p.partner_of] ||= []).push(p);
+    } else {
+      anchors.push(p);
+    }
+  }
+  anchors.sort(byBirth);
+  const out = [];
+  const placed = new Set();
+  for (const a of anchors) {
+    if (placed.has(a.id)) continue;
+    placed.add(a.id);
+    out.push({ p: a, isPartner: false });
+    const pts = (partnersOf[a.id] || []).sort(byBirth);
+    for (const pt of pts) {
+      if (placed.has(pt.id)) continue;
+      placed.add(pt.id);
+      out.push({ p: pt, isPartner: true });
+    }
+  }
+  // Ev. kvarstående i cyklisk kedja
+  for (const p of [...list].sort(byBirth)) {
+    if (!placed.has(p.id)) out.push({ p, isPartner: false });
+  }
+  return out;
+}
+
+function renderPersonRows(u, years, uym) {
+  const plist = sortFarmPersons(IDX.personsByUnit[u.id] || [], st.personSort);
+  if (!plist.length) return "";
+
+  // Kontrollera om gården har anonyma underåriga (und_m / und_q) något år
+  const undByYear = years.map(y => {
+    const rec = uym[y];
+    if (!rec) return { m: 0, q: 0 };
+    const vals = activeValues(rec.entry);
+    return { m: parseNum(vals.und_m), q: parseNum(vals.und_q) };
+  });
+  const hasUnd = undByYear.some(x => x.m > 0 || x.q > 0);
+
+  let h = "";
+  plist.forEach(({ p, isPartner }, idx) => {
+    const isLast = !hasUnd && idx === plist.length - 1;
+    const mByYr = Object.fromEntries((p.mentions || []).map(m => [m.year, m]));
+    const firstYr = p.mentions?.[0]?.year ?? years[0];
+    const isSelP = st.sel && st.sel.pid === p.id;
+    const varWarn = (p.birth_year_variants || []).length > 1
+      ? ` <span class="b bu" title="Avvikande födelseår i källan: ${esc(p.birth_year_variants.join(', '))}">⚠ ${esc(p.birth_year_variants.join('/'))}</span>`
+      : "";
+    const birthTxt = p.birth_year != null ? `<span class="pbirth">f. ${p.birth_year}</span>` : "";
+
+    h += `<tr class="prow${isLast ? " prow-last" : ""}">`;
+    h += `<td class="sticky-col pcell${isPartner ? " partner" : ""}${isSelP ? " sel" : ""}" onclick="selPerson('${u.id}', '${p.id}', ${firstYr})" title="Klicka för personkort (${esc(p.display_name)})">
+      ${isPartner ? '<span style="color:#94a3b8;margin-right:3px">↳</span>' : ""}<span class="pname">${esc(p.display_name)}</span>${birthTxt}${varWarn}
+    </td>`;
+
+    let i = 0;
+    while (i < years.length) {
+      const y = years[i];
+      const m = mByYr[y];
+      if (!m) {
+        h += `<td class="pempty">·</td>`;
+        i++;
+        continue;
+      }
+      // Slå ihop sammanhängande år med samma roll, etikett och status till en obruten Gantt-bana
+      let endIdx = i;
+      const notes = m.exempt_note ? [m.exempt_note] : [];
+      while (endIdx + 1 < years.length) {
+        const nm = mByYr[years[endIdx + 1]];
+        if (!nm || nm.role !== m.role || nm.role_label !== m.role_label || nm.status !== m.status) break;
+        if (nm.exempt_note && !notes.includes(nm.exempt_note)) notes.push(nm.exempt_note);
+        endIdx++;
+      }
+      const span = endIdx - i + 1;
+      const isSegSel = isSelP && st.sel.year >= years[i] && st.sel.year <= years[endIdx];
+      const infCls = m.status === "inferred" ? " inferred" : "";
+      const tipParts = [];
+      for (let k = i; k <= endIdx; k++) {
+        const km = mByYr[years[k]];
+        tipParts.push(`${years[k]}: ${km.role_label} — ${km.raw_text}`);
+      }
+      const noteHtml = notes.length ? ` <span class="pnote">· ${esc(notes.join(" / "))}</span>` : "";
+      h += `<td class="pbar" colspan="${span}" onclick="selPerson('${u.id}', '${p.id}', ${y})" title="${esc(tipParts.join('\n'))}">
+        <div class="pbar-inner role-${esc(m.role)}${infCls}${isSegSel ? " sel" : ""}">${esc(m.role_label)}${noteHtml}</div>
+      </td>`;
+      i += span;
+    }
+    h += `</tr>`;
+  });
+
+  if (hasUnd) {
+    h += `<tr class="prow prow-und prow-last"><td class="sticky-col pcell">Underåriga (ej namng.)</td>`;
+    for (const uo of undByYear) {
+      const parts = [];
+      if (uo.m) parts.push(`${fmtNum(uo.m)} m`);
+      if (uo.q) parts.push(`${fmtNum(uo.q)} k`);
+      h += `<td class="pund">${parts.length ? esc(parts.join(", ")) : "—"}</td>`;
+    }
+    h += `</tr>`;
+  }
+  return h;
+}
+
 function unitTitle(u) {
   return u.farm_name || u.slot_label || u.id;
 }
@@ -308,6 +445,9 @@ function filteredUnits() {
     for (const rec of Object.values(uym)) {
       parts.push(rec.entry.raw_name || "", rec.entry.marginal_note || "", rec.link.rationale || "");
       for (const s of rec.subs) parts.push(s.raw_name || "", s.raw_relation || "");
+    }
+    for (const pp of IDX.personsByUnit[u.id] || []) {
+      parts.push(pp.display_name || "", pp.birth_year != null ? String(pp.birth_year) : "", ...(pp.birth_year_variants || []));
     }
     return parts.join(" ").toLowerCase().includes(q);
   });
@@ -426,10 +566,16 @@ function renderTimeline() {
       const hasUnc = IDX.uncertainUnits.has(u.id);
 
       // Rad 1: fryst gårdskolumn + grå brukarbanor (tenures)
+      const uPersons = IDX.personsByUnit[u.id] || [];
+      const pOpen = isUnitPersonsOpen(u.id);
+      const pBtn = uPersons.length
+        ? `<div><button class="ptog${pOpen ? " open" : ""}" onclick="event.stopPropagation(); toggleUnitPersons('${u.id}')">${pOpen ? "▾" : "▸"} ${uPersons.length} pers</button></div>`
+        : "";
       h += `<tr><td class="sticky-col fid" rowspan="2" onclick="selUnit('${u.id}')">
         <div class="ft">${esc(unitTitle(u))} ${hasUnc ? '<span class="b bu">[?]</span>' : ""}</div>
         <div class="fs">${esc(u.id)} · ${esc(uPlaceName)}</div>
         ${u.notes ? `<div class="fs" style="color:#475569">${esc(u.notes.slice(0, 48))}</div>` : ""}
+        ${pBtn}
       </td>`;
 
       let i = 0;
@@ -487,7 +633,7 @@ function renderTimeline() {
           ? `<div class="host-tag" title="Underrad i källan under ${esc(hostEntry.raw_name)}">${esc(e.raw_relation || "underhushåll")} hos ${esc(hostEntry.raw_name)}</div>`
           : "";
 
-        const subHtml = rec.subs.length
+        const subHtml = (!pOpen && rec.subs.length)
           ? `<div class="sublist">${rec.subs.map(s => {
               const scc = conceptCounts(s, [], y);
               const stot = sumCounts(scc);
@@ -532,6 +678,9 @@ function renderTimeline() {
         </td>`;
       }
       h += `</tr>`;
+      if (pOpen) {
+        h += renderPersonRows(u, years, uym);
+      }
     }
   }
   return h + `</tbody></table>`;
@@ -877,10 +1026,35 @@ function renderInspector() {
     </div>`;
   }).join("");
 
+  let personCardHtml = "";
+  if (st.sel.pid && IDX.personById[st.sel.pid]) {
+    const pp = IDX.personById[st.sel.pid];
+    const partnerObj = pp.partner_of ? IDX.personById[pp.partner_of] : null;
+    const varHtml = (pp.birth_year_variants || []).length > 1
+      ? `<div class="k">Avvikande år</div><div><span class="b bu">⚠ ${esc(pp.birth_year_variants.join(", "))}</span></div>`
+      : "";
+    const mRows = (pp.mentions || []).map(m =>
+      `<div class="yr-item ${m.year === y ? "cur" : ""}" onclick="selPerson('${u.id}', '${pp.id}', ${m.year})">
+        <span><strong>${m.year}:</strong> <span class="b ${m.status === "inferred" ? "bo" : "bp"}">${esc(m.role_label)}</span> ${esc(m.raw_text)}</span>
+      </div>`
+    ).join("");
+    personCardHtml = `<div class="card">
+      <h3>Person i hushållet (Lager 2)</h3>
+      <div class="kv">
+        <div class="k">Namn</div><div><strong>${esc(pp.display_name)}</strong></div>
+        <div class="k">Födelseår</div><div>${pp.birth_year != null ? `f. ${pp.birth_year}` : "okänt"}</div>
+        ${varHtml}
+        ${partnerObj ? `<div class="k">Partner till</div><div><a href="#" onclick="event.preventDefault(); selPerson('${u.id}', '${partnerObj.id}', ${y || pp.mentions[0].year})">${esc(partnerObj.display_name)}</a></div>` : ""}
+      </div>
+      <div style="margin-top:6px">${mRows}</div>
+    </div>`;
+  }
+
   el.innerHTML = `
     <button class="close-btn" onclick="closeInsp()">✕</button>
     <h2>${esc(unitTitle(u))}${y ? ` · ${y}` : ""}</h2>
     <div style="font-size:12px;color:var(--mut)"><code>${esc(u.id)}</code> · ${esc(p.canonical_name)}</div>
+    ${personCardHtml}
     ${entryHtml}
     ${tenuresCardHtml}
     ${BUNDLE.read_only
@@ -1079,8 +1253,14 @@ async function resetTenures(unitId) {
 /* ==================== RENDERING & HÄNDELSER ==================== */
 function render() {
   if (!BUNDLE) return;
-  document.getElementById("chgWrap").style.display = st.view === "timeline" ? "inline-flex" : "none";
-  document.getElementById("sortMode").style.display = st.view === "timeline" ? "inline-block" : "none";
+  const isTl = st.view === "timeline";
+  document.getElementById("chgWrap").style.display = isTl ? "inline-flex" : "none";
+  document.getElementById("sortMode").style.display = isTl ? "inline-block" : "none";
+  const showP = isTl && IDX.hasPersons;
+  const pmEl = document.getElementById("personMode");
+  const psEl = document.getElementById("personSort");
+  if (pmEl) pmEl.style.display = showP ? "inline-flex" : "none";
+  if (psEl) psEl.style.display = showP ? "inline-block" : "none";
   const app = document.getElementById("app");
   if (st.view === "timeline") app.innerHTML = renderTimeline();
   else if (st.view === "yearsheet") app.innerHTML = renderYearSheet();
@@ -1089,10 +1269,19 @@ function render() {
 }
 
 window.toggleVil = id => { st.collapsed.has(id) ? st.collapsed.delete(id) : st.collapsed.add(id); render(); };
-window.selCell = (uid, year) => { st.sel = { uid, year }; render(); };
+window.toggleUnitPersons = uid => {
+  if (st.personMode === "expanded") {
+    st.closedPersons.has(uid) ? st.closedPersons.delete(uid) : st.closedPersons.add(uid);
+  } else {
+    st.openPersons.has(uid) ? st.openPersons.delete(uid) : st.openPersons.add(uid);
+  }
+  render();
+};
+window.selCell = (uid, year) => { st.sel = { uid, year, pid: null }; render(); };
+window.selPerson = (uid, pid, year) => { st.sel = { uid, year, pid }; render(); };
 window.selUnit = uid => {
   const yrs = Object.keys(IDX.unitYearEntry[uid] || {}).map(Number).sort((a, b) => a - b);
-  st.sel = { uid, year: yrs[yrs.length - 1] ?? null };
+  st.sel = { uid, year: yrs[yrs.length - 1] ?? null, pid: null };
   render();
 };
 window.closeInsp = () => { st.sel = null; renderInspector(); };
@@ -1123,6 +1312,8 @@ async function loadParish(parish) {
   st.sel = null;
   st.sjokFilter = "ALL";
   st.placeFilter = "ALL";
+  st.openPersons.clear();
+  st.closedPersons.clear();
   const pName = IDX.pmap[parish]?.canonical_name || parish;
   const genitive = /[sxz)]$/i.test(pName) ? pName : `${pName}s`;
   const yrSpan = IDX.years.length > 1 ? `${IDX.years[0]}–${IDX.years[IDX.years.length - 1]}` : `${IDX.years[0]}`;
@@ -1164,6 +1355,15 @@ async function init() {
     st.critMode = b.dataset.cm;
     render();
   }));
+  document.querySelectorAll("#personMode button").forEach(b => b.addEventListener("click", () => {
+    document.querySelectorAll("#personMode button").forEach(x => x.classList.remove("active"));
+    b.classList.add("active");
+    st.personMode = b.dataset.pmode;
+    st.openPersons.clear();
+    st.closedPersons.clear();
+    render();
+  }));
+  document.getElementById("personSort")?.addEventListener("change", e => { st.personSort = e.target.value; render(); });
   document.getElementById("sjokFilter").addEventListener("change", e => {
     st.sjokFilter = e.target.value;
     st.placeFilter = "ALL";

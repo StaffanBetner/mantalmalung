@@ -10789,5 +10789,5900 @@
         "meta_note": null
       }
     ]
+  },
+  "persons": {
+    "persons": [
+      {
+        "id": "malung-ostra-fors-p-0001",
+        "farm_unit": "malung-ostra-fors-001",
+        "display_name": "Lars Perssons änka",
+        "birth_year": 1776,
+        "birth_year_variants": [
+          "1776"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-1",
+            "role": "husbonde",
+            "role_label": "änka/hb",
+            "raw_text": "Hb Ag Marjo Lars Perss:s Ea (f 76.)",
+            "birth_raw": "f 76",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-5",
+            "role": "husbonde",
+            "role_label": "änka/hb",
+            "raw_text": "H Äg Marjo Lars Perss: E:a",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0002",
+        "farm_unit": "malung-ostra-fors-002",
+        "display_name": "Brita Eriksdotter",
+        "birth_year": 1786,
+        "birth_year_variants": [
+          "1786"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-2",
+            "role": "husbonde",
+            "role_label": "piga/hb",
+            "raw_text": "d:o Pig Brita Ersdtr (f 86)",
+            "birth_raw": "f 86",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-6",
+            "role": "husbonde",
+            "role_label": "piga/hb",
+            "raw_text": "d:o Pig Brita Ersd:tr",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0003",
+        "farm_unit": "malung-ostra-fors-002",
+        "display_name": "Kerstin",
+        "birth_year": 1799,
+        "birth_year_variants": [
+          "1799"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-3",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Kjerst f 99.",
+            "birth_raw": "f 99",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-7",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Kjerst f 99",
+            "birth_raw": "f 99",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0004",
+        "farm_unit": "malung-ostra-fors-003",
+        "display_name": "Kerstin Eriksdotter (änka)",
+        "birth_year": 1767,
+        "birth_year_variants": [
+          "1767"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-4",
+            "role": "husbonde",
+            "role_label": "änka/hb",
+            "raw_text": "d:o Ean Kjerst Ersdtr (f 67)",
+            "birth_raw": "f 67",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-10",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "Modr f 67.",
+            "birth_raw": "f 67",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0005",
+        "farm_unit": "malung-ostra-fors-003",
+        "display_name": "Halvar Gabrielsson",
+        "birth_year": 1791,
+        "birth_year_variants": [
+          "1791"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-5",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Halfvard f 91",
+            "birth_raw": "f 91",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-8",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Halfvard Gabrielsson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0006",
+        "farm_unit": "malung-ostra-fors-003",
+        "display_name": "Sonhustru",
+        "birth_year": 1785,
+        "birth_year_variants": [
+          "1785"
+        ],
+        "partner_of": "malung-ostra-fors-p-0005",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-6",
+            "role": "hustru",
+            "role_label": "sonh.",
+            "raw_text": "h f 85",
+            "birth_raw": "f 85",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-8",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0007",
+        "farm_unit": "malung-ostra-fors-003",
+        "display_name": "Per",
+        "birth_year": 1799,
+        "birth_year_variants": [
+          "1799"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-7",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Per f 99",
+            "birth_raw": "f 99",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-9",
+            "role": "barn",
+            "role_label": "bror",
+            "raw_text": "Per f 99",
+            "birth_raw": "f 99",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0008",
+        "farm_unit": "malung-ostra-fors-003",
+        "display_name": "Erik",
+        "birth_year": 1793,
+        "birth_year_variants": [
+          "1793"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-8",
+            "role": "befriad",
+            "role_label": "befriad",
+            "raw_text": "Eric f 93 (Krympl b:e)",
+            "birth_raw": "f 93",
+            "exempt_note": "Krympl b:e",
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-11",
+            "role": "befriad",
+            "role_label": "befriad",
+            "raw_text": "Eric f 93 (Krympl b:e)",
+            "birth_raw": "f 93",
+            "exempt_note": "Krympl b:e",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0009",
+        "farm_unit": "malung-ostra-fors-003",
+        "display_name": "Kerstin",
+        "birth_year": 1796,
+        "birth_year_variants": [
+          "1796"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-9",
+            "role": "befriad",
+            "role_label": "befriad",
+            "raw_text": "Kjerst f 96 (Krympl b:e)",
+            "birth_raw": "f 96",
+            "exempt_note": "Krympl b:e",
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-12",
+            "role": "befriad",
+            "role_label": "befriad",
+            "raw_text": "Kjerst f 96 (Krympl b:e)",
+            "birth_raw": "f 96",
+            "exempt_note": "Krympl b:e",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0010",
+        "farm_unit": "malung-ostra-fors-004",
+        "display_name": "Dan Jansson",
+        "birth_year": 1760,
+        "birth_year_variants": [
+          "1760"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-10",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Tros Dan Jansson (f 60)",
+            "birth_raw": "f 60",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-13",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Tros Daniel Persson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0011",
+        "farm_unit": "malung-ostra-fors-004",
+        "display_name": "Hustru",
+        "birth_year": 1769,
+        "birth_year_variants": [
+          "1769"
+        ],
+        "partner_of": "malung-ostra-fors-p-0010",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-11",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 69.",
+            "birth_raw": "f 69",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-13",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0012",
+        "farm_unit": "malung-ostra-fors-004",
+        "display_name": "Jonas",
+        "birth_year": 1792,
+        "birth_year_variants": [
+          "1792"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-12",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Jonas f 92.",
+            "birth_raw": "f 92",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-14",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Jonas f 92",
+            "birth_raw": "f 92",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0013",
+        "farm_unit": "malung-ostra-fors-004",
+        "display_name": "Daniel",
+        "birth_year": 1795,
+        "birth_year_variants": [
+          "1795"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-13",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Dan f 95",
+            "birth_raw": "f 95",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-15",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Dan f 95",
+            "birth_raw": "f 95",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0014",
+        "farm_unit": "malung-ostra-fors-004",
+        "display_name": "Erik",
+        "birth_year": 1798,
+        "birth_year_variants": [
+          "1798"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-14",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Eric f 98",
+            "birth_raw": "f 98",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-16",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Eric f 98",
+            "birth_raw": "f 98",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0015",
+        "farm_unit": "malung-ostra-fors-004",
+        "display_name": "Marit",
+        "birth_year": 1802,
+        "birth_year_variants": [
+          "1802"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-15",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Marit f 1802",
+            "birth_raw": "f 1802",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-17",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Marit f 1802",
+            "birth_raw": "f 1802",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0016",
+        "farm_unit": "malung-ostra-fors-005",
+        "display_name": "Olof Jonsson",
+        "birth_year": 1754,
+        "birth_year_variants": [
+          "1754"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-16",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d Joms Olof Jonsson (f 54)",
+            "birth_raw": "f 54",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-18",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Joms Olof Jonsson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0017",
+        "farm_unit": "malung-ostra-fors-005",
+        "display_name": "Hustru",
+        "birth_year": 1760,
+        "birth_year_variants": [
+          "1760"
+        ],
+        "partner_of": "malung-ostra-fors-p-0016",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-17",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 60",
+            "birth_raw": "f 60",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-18",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0018",
+        "farm_unit": "malung-ostra-fors-005",
+        "display_name": "Jonas",
+        "birth_year": 1782,
+        "birth_year_variants": [
+          "1782"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-18",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Jonas f 82",
+            "birth_raw": "f 82",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-19",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Jonas f 82",
+            "birth_raw": "f 82",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0019",
+        "farm_unit": "malung-ostra-fors-005",
+        "display_name": "Sonhustru",
+        "birth_year": 1797,
+        "birth_year_variants": [
+          "1797"
+        ],
+        "partner_of": "malung-ostra-fors-p-0018",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-19",
+            "role": "hustru",
+            "role_label": "sonh.",
+            "raw_text": "h f 97.",
+            "birth_raw": "f 97",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-20",
+            "role": "hustru",
+            "role_label": "sonh.",
+            "raw_text": "h f 97",
+            "birth_raw": "f 97",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0020",
+        "farm_unit": "malung-ostra-fors-005",
+        "display_name": "Erik",
+        "birth_year": 1792,
+        "birth_year_variants": [
+          "1792"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-20",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Eric f 92",
+            "birth_raw": "f 92",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-21",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Eric f 92",
+            "birth_raw": "f 92",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0021",
+        "farm_unit": "malung-ostra-fors-005",
+        "display_name": "Olof",
+        "birth_year": 1802,
+        "birth_year_variants": [
+          "1802"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-21",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Olof f 1802",
+            "birth_raw": "f 1802",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-22",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Olof 1802",
+            "birth_raw": "1802",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0022",
+        "farm_unit": "malung-ostra-fors-005",
+        "display_name": "Brita",
+        "birth_year": 1795,
+        "birth_year_variants": [
+          "1795"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-22",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Brita f 95.",
+            "birth_raw": "f 95",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-23",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Brita f 95",
+            "birth_raw": "f 95",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0023",
+        "farm_unit": "malung-ostra-fors-005",
+        "display_name": "Anna",
+        "birth_year": 1798,
+        "birth_year_variants": [
+          "1798"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-23",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Anna f 98.",
+            "birth_raw": "f 98",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-24",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Anna f 98",
+            "birth_raw": "f 98",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0024",
+        "farm_unit": "malung-ostra-fors-006",
+        "display_name": "Per Persson",
+        "birth_year": 1792,
+        "birth_year_variants": [
+          "1792"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-24",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Per Persson (f 92)",
+            "birth_raw": "f 92",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-25",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Per Persson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0025",
+        "farm_unit": "malung-ostra-fors-006",
+        "display_name": "Hustru",
+        "birth_year": 1792,
+        "birth_year_variants": [
+          "1792"
+        ],
+        "partner_of": "malung-ostra-fors-p-0024",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-25",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 92",
+            "birth_raw": "f 92",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-25",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0026",
+        "farm_unit": "malung-ostra-fors-006",
+        "display_name": "Erik",
+        "birth_year": 1794,
+        "birth_year_variants": [
+          "1794"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-26",
+            "role": "tjanstefolk",
+            "role_label": "dräng",
+            "raw_text": "Eric f 94",
+            "birth_raw": "f 94",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-26",
+            "role": "tjanstefolk",
+            "role_label": "dräng",
+            "raw_text": "Eric f 94",
+            "birth_raw": "f 94",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0027",
+        "farm_unit": "malung-ostra-fors-006",
+        "display_name": "Hustru",
+        "birth_year": 1793,
+        "birth_year_variants": [
+          "1793"
+        ],
+        "partner_of": "malung-ostra-fors-p-0026",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-27",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 93",
+            "birth_raw": "f 93",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-27",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 93",
+            "birth_raw": "f 93",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0028",
+        "farm_unit": "malung-ostra-fors-006",
+        "display_name": "Brita",
+        "birth_year": 1796,
+        "birth_year_variants": [
+          "1796"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-28",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Brita f 96",
+            "birth_raw": "f 96",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-28",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Brita f 96",
+            "birth_raw": "f 96",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0029",
+        "farm_unit": "malung-ostra-fors-006",
+        "display_name": "Marit",
+        "birth_year": 1800,
+        "birth_year_variants": [
+          "1800"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-29",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Marit f 1800",
+            "birth_raw": "f 1800",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-29",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Marit f 1800",
+            "birth_raw": "f 1800",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0030",
+        "farm_unit": "malung-ostra-fors-006",
+        "display_name": "Lars",
+        "birth_year": 1805,
+        "birth_year_variants": [
+          "1805"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-30",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Lars f 1805",
+            "birth_raw": "f 1805",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-30",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Lars f 1805",
+            "birth_raw": "f 1805",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0031",
+        "farm_unit": "malung-ostra-fors-006",
+        "display_name": "Mor",
+        "birth_year": 1759,
+        "birth_year_variants": [
+          "1759"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-31",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "Modr f 59.",
+            "birth_raw": "f 59",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-31",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "Modr f 59.",
+            "birth_raw": "f 59",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0032",
+        "farm_unit": "malung-ostra-fors-007",
+        "display_name": "Lars Olsson",
+        "birth_year": 1793,
+        "birth_year_variants": [
+          "1793"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-32",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Staffans Lars Olsson (f 93)",
+            "birth_raw": "f 93",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-32",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Staff Lars Olsson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0033",
+        "farm_unit": "malung-ostra-fors-007",
+        "display_name": "Marit",
+        "birth_year": 1789,
+        "birth_year_variants": [
+          "1789"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-33",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Marit f 89.",
+            "birth_raw": "f 89",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-33",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Marit f 89",
+            "birth_raw": "f 89",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0034",
+        "farm_unit": "malung-ostra-fors-007",
+        "display_name": "Mor",
+        "birth_year": 1752,
+        "birth_year_variants": [
+          "1752"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-34",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "Modr f 52 fattig",
+            "birth_raw": "f 52",
+            "exempt_note": "fattig",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0035",
+        "farm_unit": "malung-ostra-fors-007",
+        "display_name": "Kerstin",
+        "birth_year": 1767,
+        "birth_year_variants": [
+          "1767"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-35",
+            "role": "tjanstefolk",
+            "role_label": "piga",
+            "raw_text": "Kjerst f 67 går på Krycka",
+            "birth_raw": "f 67",
+            "exempt_note": "går på Krycka",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0036",
+        "farm_unit": "malung-ostra-fors-007",
+        "display_name": "Marit",
+        "birth_year": 1767,
+        "birth_year_variants": [
+          "1767"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1822,
+            "entry_id": "1822-34",
+            "role": "tjanstefolk",
+            "role_label": "piga",
+            "raw_text": "gl Pig Marit f 67 går på Kryka",
+            "birth_raw": "f 67",
+            "exempt_note": "går på Kryka",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0037",
+        "farm_unit": "malung-ostra-fors-008",
+        "display_name": "Jonas Olsson",
+        "birth_year": 1793,
+        "birth_year_variants": [
+          "1793"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-36",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Jonas Olsson (f 93)",
+            "birth_raw": "f 93",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-35",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Jonas Olsson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0038",
+        "farm_unit": "malung-ostra-fors-008",
+        "display_name": "Hustru",
+        "birth_year": 1788,
+        "birth_year_variants": [
+          "1788"
+        ],
+        "partner_of": "malung-ostra-fors-p-0037",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-37",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 88",
+            "birth_raw": "f 88",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-35",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0039",
+        "farm_unit": "malung-ostra-fors-008",
+        "display_name": "Sold. Hane",
+        "birth_year": 1782,
+        "birth_year_variants": [
+          "1782"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-38",
+            "role": "soldat",
+            "role_label": "soldat",
+            "raw_text": "Hane f 82",
+            "birth_raw": "f 82",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-36",
+            "role": "soldat",
+            "role_label": "soldat",
+            "raw_text": "Hane f 82",
+            "birth_raw": "f 82",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0040",
+        "farm_unit": "malung-ostra-fors-008",
+        "display_name": "Soldathustru",
+        "birth_year": 1779,
+        "birth_year_variants": [
+          "1779"
+        ],
+        "partner_of": "malung-ostra-fors-p-0039",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-39",
+            "role": "soldat",
+            "role_label": "sold.h",
+            "raw_text": "h f 79",
+            "birth_raw": "f 79",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-37",
+            "role": "soldat",
+            "role_label": "sold.h",
+            "raw_text": "h f 79",
+            "birth_raw": "f 79",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0041",
+        "farm_unit": "malung-ostra-fors-008",
+        "display_name": "Far",
+        "birth_year": 1748,
+        "birth_year_variants": [
+          "1748"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-40",
+            "role": "foralder",
+            "role_label": "far",
+            "raw_text": "Fadr f 48 fattige",
+            "birth_raw": "f 48",
+            "exempt_note": "fattige",
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-38",
+            "role": "foralder",
+            "role_label": "far",
+            "raw_text": "Fadr f 48 Utfattige",
+            "birth_raw": "f 48",
+            "exempt_note": "Utfattige",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0042",
+        "farm_unit": "malung-ostra-fors-008",
+        "display_name": "Mor",
+        "birth_year": 1755,
+        "birth_year_variants": [
+          "1755"
+        ],
+        "partner_of": "malung-ostra-fors-p-0041",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-41",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "h f 55 fattige",
+            "birth_raw": "f 55",
+            "exempt_note": "fattige",
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-39",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "h f 55 Utfattige",
+            "birth_raw": "f 55",
+            "exempt_note": "Utfattige",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0043",
+        "farm_unit": "malung-ostra-fors-009",
+        "display_name": "Lars Andersson",
+        "birth_year": 1787,
+        "birth_year_variants": [
+          "1787"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-42",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Joms Lars Andersson (f 87)",
+            "birth_raw": "f 87",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-40",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Joms Lars Andersson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0044",
+        "farm_unit": "malung-ostra-fors-009",
+        "display_name": "Hustru",
+        "birth_year": 1792,
+        "birth_year_variants": [
+          "1792"
+        ],
+        "partner_of": "malung-ostra-fors-p-0043",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-43",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 92",
+            "birth_raw": "f 92",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-40",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0045",
+        "farm_unit": "malung-ostra-fors-009",
+        "display_name": "Karin",
+        "birth_year": 1804,
+        "birth_year_variants": [
+          "1804"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-44",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Karin f 1804",
+            "birth_raw": "f 1804",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-42",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Karin f 1804",
+            "birth_raw": "f 1804",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0046",
+        "farm_unit": "malung-ostra-fors-009",
+        "display_name": "Mor",
+        "birth_year": 1764,
+        "birth_year_variants": [
+          "1764"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-45",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "Modr f 64 Blind",
+            "birth_raw": "f 64",
+            "exempt_note": "Blind",
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-43",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "Modr f 64 Blind",
+            "birth_raw": "f 64",
+            "exempt_note": "Blind",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0047",
+        "farm_unit": "malung-ostra-fors-009",
+        "display_name": "Kerstin",
+        "birth_year": 1797,
+        "birth_year_variants": [
+          "1797"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1822,
+            "entry_id": "1822-41",
+            "role": "tjanstefolk",
+            "role_label": "piga",
+            "raw_text": "Kjerst f 97",
+            "birth_raw": "f 97",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0048",
+        "farm_unit": "malung-ostra-fors-010",
+        "display_name": "Per Persson",
+        "birth_year": 1768,
+        "birth_year_variants": [
+          "1768"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-46",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Ingvalds Per Persson (f 68)",
+            "birth_raw": "f 68",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-44",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Ingvals Per Persson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0049",
+        "farm_unit": "malung-ostra-fors-010",
+        "display_name": "Hustru",
+        "birth_year": 1784,
+        "birth_year_variants": [
+          "1784"
+        ],
+        "partner_of": "malung-ostra-fors-p-0048",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-47",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 84",
+            "birth_raw": "f 84",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-44",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0050",
+        "farm_unit": "malung-ostra-fors-010",
+        "display_name": "Jonas",
+        "birth_year": 1800,
+        "birth_year_variants": [
+          "1800"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-48",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Jonas f 1800 19/12",
+            "birth_raw": "f 1800",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-45",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Jonas f 1800",
+            "birth_raw": "f 1800",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0051",
+        "farm_unit": "malung-ostra-fors-011",
+        "display_name": "Avsk. sold. Bojort",
+        "birth_year": 1772,
+        "birth_year_variants": [
+          "1772"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-49",
+            "role": "husbonde",
+            "role_label": "sold./hb",
+            "raw_text": "d:o Afsked Sold Boyort (f 72 har pension)",
+            "birth_raw": "f 72",
+            "exempt_note": "har pension",
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-46",
+            "role": "husbonde",
+            "role_label": "sold./hb",
+            "raw_text": "d:o afsked Sold Bojort (f 72 har Pension)",
+            "birth_raw": "f 72",
+            "exempt_note": "har Pension",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0052",
+        "farm_unit": "malung-ostra-fors-011",
+        "display_name": "Hustru",
+        "birth_year": 1781,
+        "birth_year_variants": [
+          "1781"
+        ],
+        "partner_of": "malung-ostra-fors-p-0051",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-50",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 81",
+            "birth_raw": "f 81",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-47",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 81",
+            "birth_raw": "f 81",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0053",
+        "farm_unit": "malung-ostra-fors-011",
+        "display_name": "Brita",
+        "birth_year": 1805,
+        "birth_year_variants": [
+          "1805"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-51",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Brita f 1805.",
+            "birth_raw": "f 1805",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-48",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Brita f 1805.",
+            "birth_raw": "f 1805",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0054",
+        "farm_unit": "malung-ostra-fors-012",
+        "display_name": "Avsk. sold. Olof Jonsson",
+        "birth_year": 1770,
+        "birth_year_variants": [
+          "1770"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-52",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o d:o Olof Jonsson (f 70)",
+            "birth_raw": "f 70",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-49",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o d:o Olof Jonsson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0055",
+        "farm_unit": "malung-ostra-fors-012",
+        "display_name": "Hustru",
+        "birth_year": 1780,
+        "birth_year_variants": [
+          "1780"
+        ],
+        "partner_of": "malung-ostra-fors-p-0054",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-53",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 80",
+            "birth_raw": "f 80",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-49",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0056",
+        "farm_unit": "malung-ostra-fors-012",
+        "display_name": "Anna",
+        "birth_year": 1766,
+        "birth_year_variants": [
+          "1766"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-54",
+            "role": "befriad",
+            "role_label": "befriad",
+            "raw_text": "Anna f 66 fånig och Lamb",
+            "birth_raw": "f 66",
+            "exempt_note": "fånig och Lamb",
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-50",
+            "role": "befriad",
+            "role_label": "befriad",
+            "raw_text": "Anna f 66 fånig och Dumb.",
+            "birth_raw": "f 66",
+            "exempt_note": "fånig och Dumb",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0057",
+        "farm_unit": "malung-ostra-fors-013",
+        "display_name": "Jonas Thomsson",
+        "birth_year": 1785,
+        "birth_year_variants": [
+          "1785"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-55",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Jonas Thomsson (f 85)",
+            "birth_raw": "f 85",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-51",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Jonas Thomsson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0058",
+        "farm_unit": "malung-ostra-fors-013",
+        "display_name": "Hustru",
+        "birth_year": 1787,
+        "birth_year_variants": [
+          "1787"
+        ],
+        "partner_of": "malung-ostra-fors-p-0057",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-56",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 87",
+            "birth_raw": "f 87",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-51",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0059",
+        "farm_unit": "malung-ostra-fors-013",
+        "display_name": "Far",
+        "birth_year": 1747,
+        "birth_year_variants": [
+          "1747"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-57",
+            "role": "foralder",
+            "role_label": "far",
+            "raw_text": "Fadr f 47 fattige",
+            "birth_raw": "f 47",
+            "exempt_note": "fattige",
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-52",
+            "role": "foralder",
+            "role_label": "far",
+            "raw_text": "Fadr f 47 Utfattige",
+            "birth_raw": "f 47",
+            "exempt_note": "Utfattige",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0060",
+        "farm_unit": "malung-ostra-fors-013",
+        "display_name": "Mor",
+        "birth_year": 1750,
+        "birth_year_variants": [
+          "1750"
+        ],
+        "partner_of": "malung-ostra-fors-p-0059",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-58",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "h f 50 fattige",
+            "birth_raw": "f 50",
+            "exempt_note": "fattige",
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-53",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "h f 50 Utfattige",
+            "birth_raw": "f 50",
+            "exempt_note": "Utfattige",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0061",
+        "farm_unit": "malung-ostra-fors-014",
+        "display_name": "Erik Thomsson",
+        "birth_year": 1776,
+        "birth_year_variants": [
+          "1776"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-59",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Eric Thomsson (f 76)",
+            "birth_raw": "f 76",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-54",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Eric Thomasson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0062",
+        "farm_unit": "malung-ostra-fors-014",
+        "display_name": "Hustru",
+        "birth_year": 1775,
+        "birth_year_variants": [
+          "1775"
+        ],
+        "partner_of": "malung-ostra-fors-p-0061",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-60",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 75",
+            "birth_raw": "f 75",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-54",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0063",
+        "farm_unit": "malung-ostra-fors-014",
+        "display_name": "Erik",
+        "birth_year": 1802,
+        "birth_year_variants": [
+          "1802"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-61",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Eric f 1802",
+            "birth_raw": "f 1802",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-55",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Eric f 1802",
+            "birth_raw": "f 1802",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0064",
+        "farm_unit": "malung-ostra-fors-014",
+        "display_name": "Kerstin",
+        "birth_year": 1804,
+        "birth_year_variants": [
+          "1804"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-62",
+            "role": "barn",
+            "role_label": "dotter",
+            "raw_text": "Kjerst f 1804.",
+            "birth_raw": "f 1804",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-56",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Kjerst f 1804.",
+            "birth_raw": "f 1804",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0065",
+        "farm_unit": "malung-ostra-fors-014",
+        "display_name": "Anna",
+        "birth_year": 1800,
+        "birth_year_variants": [
+          "1800"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1822,
+            "entry_id": "1822-57",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Anna f 1800.",
+            "birth_raw": "f 1800",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0066",
+        "farm_unit": "malung-ostra-fors-015",
+        "display_name": "Olof Persson",
+        "birth_year": 1781,
+        "birth_year_variants": [
+          "1781"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-63",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Ingvalds Olof Persson (f 81)",
+            "birth_raw": "f 81",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-58",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Ingvalds Olof Persson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0067",
+        "farm_unit": "malung-ostra-fors-015",
+        "display_name": "Hustru",
+        "birth_year": 1787,
+        "birth_year_variants": [
+          "1787"
+        ],
+        "partner_of": "malung-ostra-fors-p-0066",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-64",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 87",
+            "birth_raw": "f 87",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-58",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0068",
+        "farm_unit": "malung-ostra-fors-015",
+        "display_name": "Jonas",
+        "birth_year": 1791,
+        "birth_year_variants": [
+          "1791"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-65",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Jonas f 91",
+            "birth_raw": "f 91",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-59",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Jonas f 91",
+            "birth_raw": "f 91",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0069",
+        "farm_unit": "malung-ostra-fors-015",
+        "display_name": "Brita",
+        "birth_year": 1779,
+        "birth_year_variants": [
+          "1779"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-66",
+            "role": "tjanstefolk",
+            "role_label": "piga",
+            "raw_text": "Brita f 79 fånig",
+            "birth_raw": "f 79",
+            "exempt_note": "fånig",
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-60",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Brita f 79.",
+            "birth_raw": "f 79",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0070",
+        "farm_unit": "malung-ostra-fors-016",
+        "display_name": "Avsk. sold. Vatter",
+        "birth_year": 1779,
+        "birth_year_variants": [
+          "1779"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-67",
+            "role": "husbonde",
+            "role_label": "sold./hb",
+            "raw_text": "d:o Afsked Sold Watter (f 79)",
+            "birth_raw": "f 79",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-61",
+            "role": "husbonde",
+            "role_label": "sold./hb",
+            "raw_text": "d:o afsked Sold Watter",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0071",
+        "farm_unit": "malung-ostra-fors-016",
+        "display_name": "Hustru",
+        "birth_year": 1775,
+        "birth_year_variants": [
+          "1775"
+        ],
+        "partner_of": "malung-ostra-fors-p-0070",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-68",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 75",
+            "birth_raw": "f 75",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-61",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0072",
+        "farm_unit": "malung-ostra-fors-016",
+        "display_name": "Kerstin",
+        "birth_year": 1803,
+        "birth_year_variants": [
+          "1803"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-69",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Kjerst f 1803",
+            "birth_raw": "f 1803",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-62",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Kjerst f 1803",
+            "birth_raw": "f 1803",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0073",
+        "farm_unit": "malung-ostra-fors-016",
+        "display_name": "Mor",
+        "birth_year": 1752,
+        "birth_year_variants": [
+          "1752"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-70",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "Modr f 52 fattig",
+            "birth_raw": "f 52",
+            "exempt_note": "fattig",
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-63",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "Modr f 52 fattig",
+            "birth_raw": "f 52",
+            "exempt_note": "fattig",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0074",
+        "farm_unit": "malung-ostra-fors-017",
+        "display_name": "Halvar Larsson",
+        "birth_year": 1792,
+        "birth_year_variants": [
+          "1792"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-71",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Halfvard Larsson (f 92)",
+            "birth_raw": "f 92",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-64",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Halfvard Larsson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0075",
+        "farm_unit": "malung-ostra-fors-017",
+        "display_name": "Hustru",
+        "birth_year": 1793,
+        "birth_year_variants": [
+          "1793"
+        ],
+        "partner_of": "malung-ostra-fors-p-0074",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-72",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 93.",
+            "birth_raw": "f 93",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-64",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0076",
+        "farm_unit": "malung-ostra-fors-017",
+        "display_name": "Kerstin",
+        "birth_year": 1790,
+        "birth_year_variants": [
+          "1790"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-73",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Kjerst f 90.",
+            "birth_raw": "f 90",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-65",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Kjerst f 90",
+            "birth_raw": "f 90",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0077",
+        "farm_unit": "malung-ostra-fors-018",
+        "display_name": "Jonas Olsson",
+        "birth_year": 1798,
+        "birth_year_variants": [
+          "1798"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-74",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Britt Jonas Olsson (f 98.)",
+            "birth_raw": "f 98",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-66",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Britt Jonas Olsson (f 98)",
+            "birth_raw": "f 98",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0078",
+        "farm_unit": "malung-ostra-fors-018",
+        "display_name": "Karin",
+        "birth_year": 1794,
+        "birth_year_variants": [
+          "1794"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-75",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Karin f 94",
+            "birth_raw": "f 94",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-67",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Karin f 94",
+            "birth_raw": "f 94",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0079",
+        "farm_unit": "malung-ostra-fors-018",
+        "display_name": "Far",
+        "birth_year": 1747,
+        "birth_year_variants": [
+          "1747"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-76",
+            "role": "foralder",
+            "role_label": "far",
+            "raw_text": "Fadr f 47 fattige",
+            "birth_raw": "f 47",
+            "exempt_note": "fattige",
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-68",
+            "role": "foralder",
+            "role_label": "far",
+            "raw_text": "Fadr f 47 Utfattige",
+            "birth_raw": "f 47",
+            "exempt_note": "Utfattige",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0080",
+        "farm_unit": "malung-ostra-fors-018",
+        "display_name": "Mor",
+        "birth_year": 1755,
+        "birth_year_variants": [
+          "1755"
+        ],
+        "partner_of": "malung-ostra-fors-p-0079",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-77",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "h f 55 fattige",
+            "birth_raw": "f 55",
+            "exempt_note": "fattige",
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-69",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "h f 55 Utfattige",
+            "birth_raw": "f 55",
+            "exempt_note": "Utfattige",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0081",
+        "farm_unit": "malung-ostra-fors-019",
+        "display_name": "Karin Matsdotter (änka)",
+        "birth_year": 1784,
+        "birth_year_variants": [
+          "1784"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-78",
+            "role": "husbonde",
+            "role_label": "änka/hb",
+            "raw_text": "d:o Ean Karin Matsdtr (f 84.)",
+            "birth_raw": "f 84",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-70",
+            "role": "husbonde",
+            "role_label": "änka/hb",
+            "raw_text": "d:o E:a Karin Matsd:tr",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0082",
+        "farm_unit": "malung-ostra-fors-020",
+        "display_name": "Ingeborg Halvarsdotter",
+        "birth_year": 1773,
+        "birth_year_variants": [
+          "1773"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-79",
+            "role": "husbonde",
+            "role_label": "piga/hb",
+            "raw_text": "d:o Pig Ingeb Halfvardsdtr (f 73.)",
+            "birth_raw": "f 73",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-71",
+            "role": "husbonde",
+            "role_label": "piga/hb",
+            "raw_text": "d:o Pig Ingeb Halfvardsd:tr",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0083",
+        "farm_unit": "malung-ostra-fors-021",
+        "display_name": "Erik Larsson",
+        "birth_year": 1758,
+        "birth_year_variants": [
+          "1758"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-80",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Jacobs Eric Larsson (f 58)",
+            "birth_raw": "f 58",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-72",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "H.äg Jacob Eric Larsson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0084",
+        "farm_unit": "malung-ostra-fors-021",
+        "display_name": "Hustru",
+        "birth_year": 1754,
+        "birth_year_variants": [
+          "1754"
+        ],
+        "partner_of": "malung-ostra-fors-p-0083",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-81",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 54 Sängl",
+            "birth_raw": "f 54",
+            "exempt_note": "Sängl",
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-73",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 54 Sängl",
+            "birth_raw": "f 54",
+            "exempt_note": "Sängl",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0085",
+        "farm_unit": "malung-ostra-fors-021",
+        "display_name": "Per",
+        "birth_year": 1793,
+        "birth_year_variants": [
+          "1793"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-82",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Per f 93",
+            "birth_raw": "f 93",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-74",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Per f 93",
+            "birth_raw": "f 93",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0086",
+        "farm_unit": "malung-ostra-fors-021",
+        "display_name": "Sonhustru",
+        "birth_year": 1793,
+        "birth_year_variants": [
+          "1793"
+        ],
+        "partner_of": "malung-ostra-fors-p-0085",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-83",
+            "role": "hustru",
+            "role_label": "sonh.",
+            "raw_text": "h f 93",
+            "birth_raw": "f 93",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-75",
+            "role": "hustru",
+            "role_label": "sonh.",
+            "raw_text": "h f 93",
+            "birth_raw": "f 93",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0087",
+        "farm_unit": "malung-ostra-fors-021",
+        "display_name": "Jonas",
+        "birth_year": 1797,
+        "birth_year_variants": [
+          "1797"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-84",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Jonas f 97",
+            "birth_raw": "f 97",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-76",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Jonas f 97",
+            "birth_raw": "f 97",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0088",
+        "farm_unit": "malung-ostra-fors-021",
+        "display_name": "Lars",
+        "birth_year": 1777,
+        "birth_year_variants": [
+          "1777"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-85",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Lars f 77",
+            "birth_raw": "f 77",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0089",
+        "farm_unit": "malung-ostra-fors-021",
+        "display_name": "Sold. Modig",
+        "birth_year": 1786,
+        "birth_year_variants": [
+          "1786",
+          "1780"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-86",
+            "role": "soldat",
+            "role_label": "soldat",
+            "raw_text": "Modig f 86",
+            "birth_raw": "f 86",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-77",
+            "role": "soldat",
+            "role_label": "soldat",
+            "raw_text": "Modig f 80",
+            "birth_raw": "f 80",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0090",
+        "farm_unit": "malung-ostra-fors-021",
+        "display_name": "Soldathustru",
+        "birth_year": 1785,
+        "birth_year_variants": [
+          "1785"
+        ],
+        "partner_of": "malung-ostra-fors-p-0089",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-87",
+            "role": "soldat",
+            "role_label": "sold.h",
+            "raw_text": "h f 85.",
+            "birth_raw": "f 85",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-78",
+            "role": "soldat",
+            "role_label": "sold.h",
+            "raw_text": "h f 85",
+            "birth_raw": "f 85",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0091",
+        "farm_unit": "malung-ostra-fors-022",
+        "display_name": "Lars Larsson",
+        "birth_year": 1756,
+        "birth_year_variants": [
+          "1756"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-88",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o d:o Lars Larsson (f 56)",
+            "birth_raw": "f 56",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-79",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o d:o Lars Larsson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0092",
+        "farm_unit": "malung-ostra-fors-022",
+        "display_name": "Hustru",
+        "birth_year": 1772,
+        "birth_year_variants": [
+          "1772"
+        ],
+        "partner_of": "malung-ostra-fors-p-0091",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-89",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 72",
+            "birth_raw": "f 72",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-79",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0093",
+        "farm_unit": "malung-ostra-fors-022",
+        "display_name": "Erik",
+        "birth_year": 1800,
+        "birth_year_variants": [
+          "1800"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-90",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Eric f 1800 28/8.",
+            "birth_raw": "f 1800",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-80",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Eric f 1800",
+            "birth_raw": "f 1800",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0094",
+        "farm_unit": "malung-ostra-fors-023",
+        "display_name": "Anders Andersson",
+        "birth_year": 1792,
+        "birth_year_variants": [
+          "1792"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-91",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "Hb Ag Toris Anders Andersson (f 92)",
+            "birth_raw": "f 92",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-81",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Toris Anders Andersson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0095",
+        "farm_unit": "malung-ostra-fors-023",
+        "display_name": "Hustru",
+        "birth_year": 1790,
+        "birth_year_variants": [
+          "1790"
+        ],
+        "partner_of": "malung-ostra-fors-p-0094",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-92",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 90",
+            "birth_raw": "f 90",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-81",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0096",
+        "farm_unit": "malung-ostra-fors-023",
+        "display_name": "Erik",
+        "birth_year": 1800,
+        "birth_year_variants": [
+          "1800"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-93",
+            "role": "tjanstefolk",
+            "role_label": "dräng",
+            "raw_text": "Eric f 1800 14/11(?)",
+            "birth_raw": "f 1800",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-82",
+            "role": "barn",
+            "role_label": "bror",
+            "raw_text": "Eric f 1800",
+            "birth_raw": "f 1800",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0097",
+        "farm_unit": "malung-ostra-fors-023",
+        "display_name": "Brita",
+        "birth_year": 1790,
+        "birth_year_variants": [
+          "1790"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-94",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Brita f 90",
+            "birth_raw": "f 90",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0098",
+        "farm_unit": "malung-ostra-fors-023",
+        "display_name": "Mor",
+        "birth_year": 1760,
+        "birth_year_variants": [
+          "1760"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-95",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "Modr f 60",
+            "birth_raw": "f 60",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-83",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "Modr f 60",
+            "birth_raw": "f 60",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0099",
+        "farm_unit": "malung-ostra-fors-023",
+        "display_name": "Far",
+        "birth_year": 1755,
+        "birth_year_variants": [
+          "1755"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-96",
+            "role": "foralder",
+            "role_label": "far",
+            "raw_text": "Fadr f 55. Blind",
+            "birth_raw": "f 55",
+            "exempt_note": "Blind",
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-84",
+            "role": "foralder",
+            "role_label": "svärfar",
+            "raw_text": "SvFadr f 55 fattig",
+            "birth_raw": "f 55",
+            "exempt_note": "fattig",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0100",
+        "farm_unit": "malung-ostra-fors-024",
+        "display_name": "Erik Olsson",
+        "birth_year": 1766,
+        "birth_year_variants": [
+          "1766"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-97",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Lisskjerst Eric Olsson (f 66)",
+            "birth_raw": "f 66",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-85",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Lisskjerst Eric Olsson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0101",
+        "farm_unit": "malung-ostra-fors-024",
+        "display_name": "Hustru",
+        "birth_year": 1771,
+        "birth_year_variants": [
+          "1771"
+        ],
+        "partner_of": "malung-ostra-fors-p-0100",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-98",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 71",
+            "birth_raw": "f 71",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-85",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0102",
+        "farm_unit": "malung-ostra-fors-024",
+        "display_name": "Hans",
+        "birth_year": 1796,
+        "birth_year_variants": [
+          "1796"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-99",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Hans f 96",
+            "birth_raw": "f 96",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-86",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Hans f 96",
+            "birth_raw": "f 96",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0103",
+        "farm_unit": "malung-ostra-fors-024",
+        "display_name": "Erik",
+        "birth_year": 1799,
+        "birth_year_variants": [
+          "1799"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-100",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Eric f 99.",
+            "birth_raw": "f 99",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-88",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Eric f 99",
+            "birth_raw": "f 99",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0104",
+        "farm_unit": "malung-ostra-fors-024",
+        "display_name": "Olof",
+        "birth_year": 1794,
+        "birth_year_variants": [
+          "1794"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-101",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Olof f 94",
+            "birth_raw": "f 94",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-87",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Olof f 94",
+            "birth_raw": "f 94",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0105",
+        "farm_unit": "malung-ostra-fors-024",
+        "display_name": "Lars",
+        "birth_year": 1802,
+        "birth_year_variants": [
+          "1802"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-102",
+            "role": "befriad",
+            "role_label": "befriad",
+            "raw_text": "Lars f 1802 Svagsind",
+            "birth_raw": "f 1802",
+            "exempt_note": "Svagsind",
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-89",
+            "role": "befriad",
+            "role_label": "befriad",
+            "raw_text": "Lars f 1802 Svagsint",
+            "birth_raw": "f 1802",
+            "exempt_note": "Svagsint",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0106",
+        "farm_unit": "malung-ostra-fors-024",
+        "display_name": "Jonas",
+        "birth_year": 1805,
+        "birth_year_variants": [
+          "1805"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-103",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Jonas f 1805.",
+            "birth_raw": "f 1805",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-90",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Jonas f 1805",
+            "birth_raw": "f 1805",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0107",
+        "farm_unit": "malung-ostra-fors-025",
+        "display_name": "Anders Larsson",
+        "birth_year": 1764,
+        "birth_year_variants": [
+          "1764"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-104",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Toris Anders Larsson (f 64)",
+            "birth_raw": "f 64",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-91",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Toris Anders Larsson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0108",
+        "farm_unit": "malung-ostra-fors-025",
+        "display_name": "Hustru",
+        "birth_year": 1758,
+        "birth_year_variants": [
+          "1758"
+        ],
+        "partner_of": "malung-ostra-fors-p-0107",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-105",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 58",
+            "birth_raw": "f 58",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-91",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0109",
+        "farm_unit": "malung-ostra-fors-025",
+        "display_name": "Valborg",
+        "birth_year": 1766,
+        "birth_year_variants": [
+          "1766"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-106",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Walborg f 66.",
+            "birth_raw": "f 66",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-92",
+            "role": "befriad",
+            "role_label": "befriad",
+            "raw_text": "Wallborg f 66. Ofärdig och oförmög till Arb tigger",
+            "birth_raw": "f 66",
+            "exempt_note": "Ofärdig och oförmög till Arb tigger",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0110",
+        "farm_unit": "malung-ostra-fors-026",
+        "display_name": "gl. Halvar Gabrielsson",
+        "birth_year": 1746,
+        "birth_year_variants": [
+          "1746"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-107",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Lindjo gl Half: Gabrielsson (f 46)",
+            "birth_raw": "f 46",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-93",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Lindjo gl Halfv Gabrielsson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0111",
+        "farm_unit": "malung-ostra-fors-026",
+        "display_name": "Hustru",
+        "birth_year": 1746,
+        "birth_year_variants": [
+          "1746"
+        ],
+        "partner_of": "malung-ostra-fors-p-0110",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-108",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 46",
+            "birth_raw": "f 46",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-93",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0112",
+        "farm_unit": "malung-ostra-fors-026",
+        "display_name": "Olof",
+        "birth_year": 1775,
+        "birth_year_variants": [
+          "1775"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-109",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Olof f 75",
+            "birth_raw": "f 75",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-94",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Olof f 75",
+            "birth_raw": "f 75",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0113",
+        "farm_unit": "malung-ostra-fors-026",
+        "display_name": "Sonhustru",
+        "birth_year": 1782,
+        "birth_year_variants": [
+          "1782"
+        ],
+        "partner_of": "malung-ostra-fors-p-0112",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-110",
+            "role": "hustru",
+            "role_label": "sonh.",
+            "raw_text": "h f 82",
+            "birth_raw": "f 82",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-95",
+            "role": "hustru",
+            "role_label": "sonh.",
+            "raw_text": "h f 82",
+            "birth_raw": "f 82",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0114",
+        "farm_unit": "malung-ostra-fors-027",
+        "display_name": "u. Halvar Gabrielsson",
+        "birth_year": 1795,
+        "birth_year_variants": [
+          "1795"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-111",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o d u: Halfv: Gabrielsson (f 95)",
+            "birth_raw": "f 95",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-96",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o d:o u Halfv Gabrielsson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0115",
+        "farm_unit": "malung-ostra-fors-027",
+        "display_name": "Hustru",
+        "birth_year": 1780,
+        "birth_year_variants": [
+          "1780"
+        ],
+        "partner_of": "malung-ostra-fors-p-0114",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-112",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 80",
+            "birth_raw": "f 80",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-96",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0116",
+        "farm_unit": "malung-ostra-fors-027",
+        "display_name": "Per",
+        "birth_year": 1797,
+        "birth_year_variants": [
+          "1797"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-113",
+            "role": "tjanstefolk",
+            "role_label": "dräng",
+            "raw_text": "Per f 97",
+            "birth_raw": "f 97",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-97",
+            "role": "barn",
+            "role_label": "bror",
+            "raw_text": "Per f 97",
+            "birth_raw": "f 97",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0117",
+        "farm_unit": "malung-ostra-fors-027",
+        "display_name": "Gabriel",
+        "birth_year": 1800,
+        "birth_year_variants": [
+          "1800"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-114",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Gabriel f 1800 15/5.",
+            "birth_raw": "f 1800",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-98",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Gabr f 1800",
+            "birth_raw": "f 1800",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0118",
+        "farm_unit": "malung-ostra-fors-027",
+        "display_name": "Jonas",
+        "birth_year": 1803,
+        "birth_year_variants": [
+          "1803"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-115",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Jonas f 1803",
+            "birth_raw": "f 1803",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-99",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Jonas f 1803",
+            "birth_raw": "f 1803",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0119",
+        "farm_unit": "malung-ostra-fors-027",
+        "display_name": "Mor",
+        "birth_year": 1762,
+        "birth_year_variants": [
+          "1762"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-116",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "Modr f 62.",
+            "birth_raw": "f 62",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-100",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "Modr f 62",
+            "birth_raw": "f 62",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0120",
+        "farm_unit": "malung-ostra-fors-028",
+        "display_name": "Olof Jansson",
+        "birth_year": 1769,
+        "birth_year_variants": [
+          "1769"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-117",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Olof Jansson (f 69)",
+            "birth_raw": "f 69",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-101",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Olof Jansson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0121",
+        "farm_unit": "malung-ostra-fors-028",
+        "display_name": "Hustru",
+        "birth_year": 1763,
+        "birth_year_variants": [
+          "1763"
+        ],
+        "partner_of": "malung-ostra-fors-p-0120",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-118",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 63",
+            "birth_raw": "f 63",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-101",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0122",
+        "farm_unit": "malung-ostra-fors-028",
+        "display_name": "Jan",
+        "birth_year": 1794,
+        "birth_year_variants": [
+          "1794"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-119",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Jan f 94",
+            "birth_raw": "f 94",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-102",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Jan f 94",
+            "birth_raw": "f 94",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0123",
+        "farm_unit": "malung-ostra-fors-028",
+        "display_name": "Daniel",
+        "birth_year": 1804,
+        "birth_year_variants": [
+          "1804"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-120",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Dan f 1804",
+            "birth_raw": "f 1804",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-103",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Dan f 1804",
+            "birth_raw": "f 1804",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0124",
+        "farm_unit": "malung-ostra-fors-028",
+        "display_name": "Brita",
+        "birth_year": 1797,
+        "birth_year_variants": [
+          "1797"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-121",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Brita f 97.",
+            "birth_raw": "f 97",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-104",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Brita f 97.",
+            "birth_raw": "f 97",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0125",
+        "farm_unit": "malung-ostra-fors-029",
+        "display_name": "Jan Hansson",
+        "birth_year": 1792,
+        "birth_year_variants": [
+          "1792"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-122",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Jan Hansson (f 92)",
+            "birth_raw": "f 92",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-105",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Jan Hansson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0126",
+        "farm_unit": "malung-ostra-fors-029",
+        "display_name": "Hustru",
+        "birth_year": 1791,
+        "birth_year_variants": [
+          "1791"
+        ],
+        "partner_of": "malung-ostra-fors-p-0125",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-123",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 91.",
+            "birth_raw": "f 91",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-105",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0127",
+        "farm_unit": "malung-ostra-fors-029",
+        "display_name": "Mor",
+        "birth_year": 1764,
+        "birth_year_variants": [
+          "1764"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-124",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "Modr f 64",
+            "birth_raw": "f 64",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-106",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "Modr f 64",
+            "birth_raw": "f 64",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0128",
+        "farm_unit": "malung-ostra-fors-029",
+        "display_name": "Nils",
+        "birth_year": 1798,
+        "birth_year_variants": [
+          "1798"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-125",
+            "role": "tjanstefolk",
+            "role_label": "dräng",
+            "raw_text": "Nils f 98.",
+            "birth_raw": "f 98",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-107",
+            "role": "tjanstefolk",
+            "role_label": "dräng",
+            "raw_text": "Nils f 98.",
+            "birth_raw": "f 98",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0129",
+        "farm_unit": "malung-ostra-fors-030",
+        "display_name": "Gabriel Larsson",
+        "birth_year": 1784,
+        "birth_year_variants": [
+          "1784"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-126",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Lindjo Gabriel Larsson (f 84)",
+            "birth_raw": "f 84",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-108",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Lindjo Gabriel Larsson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0130",
+        "farm_unit": "malung-ostra-fors-030",
+        "display_name": "Hustru",
+        "birth_year": 1786,
+        "birth_year_variants": [
+          "1786"
+        ],
+        "partner_of": "malung-ostra-fors-p-0129",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-127",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 86",
+            "birth_raw": "f 86",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-108",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0131",
+        "farm_unit": "malung-ostra-fors-030",
+        "display_name": "Erik",
+        "birth_year": 1790,
+        "birth_year_variants": [
+          "1790"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-128",
+            "role": "tjanstefolk",
+            "role_label": "dräng",
+            "raw_text": "Eric f 90",
+            "birth_raw": "f 90",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-109",
+            "role": "tjanstefolk",
+            "role_label": "dräng",
+            "raw_text": "Eric f 90",
+            "birth_raw": "f 90",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0132",
+        "farm_unit": "malung-ostra-fors-030",
+        "display_name": "Jonas",
+        "birth_year": 1795,
+        "birth_year_variants": [
+          "1795"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-129",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Jonas f 95",
+            "birth_raw": "f 95",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-110",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Jonas f 95",
+            "birth_raw": "f 95",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0133",
+        "farm_unit": "malung-ostra-fors-030",
+        "display_name": "Hustru",
+        "birth_year": 1798,
+        "birth_year_variants": [
+          "1798"
+        ],
+        "partner_of": "malung-ostra-fors-p-0132",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-130",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 98",
+            "birth_raw": "f 98",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-111",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 98",
+            "birth_raw": "f 98",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0134",
+        "farm_unit": "malung-ostra-fors-030",
+        "display_name": "Ingeborg",
+        "birth_year": 1799,
+        "birth_year_variants": [
+          "1799"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-131",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Ingeb f 99.",
+            "birth_raw": "f 99",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-112",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Ingeb f 99",
+            "birth_raw": "f 99",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0135",
+        "farm_unit": "malung-ostra-fors-030",
+        "display_name": "Karin",
+        "birth_year": 1804,
+        "birth_year_variants": [
+          "1804"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-132",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Carin f 1804",
+            "birth_raw": "f 1804",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-113",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Karin f 1804",
+            "birth_raw": "f 1804",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0136",
+        "farm_unit": "malung-ostra-fors-031",
+        "display_name": "Erik Larsson",
+        "birth_year": 1769,
+        "birth_year_variants": [
+          "1769"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-133",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Ingeb Eric Larsson (f 69)",
+            "birth_raw": "f 69",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-114",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Ingeb Eric Larsson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0137",
+        "farm_unit": "malung-ostra-fors-031",
+        "display_name": "Hustru",
+        "birth_year": 1776,
+        "birth_year_variants": [
+          "1776"
+        ],
+        "partner_of": "malung-ostra-fors-p-0136",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-134",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 76",
+            "birth_raw": "f 76",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-114",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0138",
+        "farm_unit": "malung-ostra-fors-031",
+        "display_name": "Lars",
+        "birth_year": 1798,
+        "birth_year_variants": [
+          "1798"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-135",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Lars f 98",
+            "birth_raw": "f 98",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-115",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Lars f 98",
+            "birth_raw": "f 98",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0139",
+        "farm_unit": "malung-ostra-fors-031",
+        "display_name": "Sonhustru",
+        "birth_year": 1794,
+        "birth_year_variants": [
+          "1794"
+        ],
+        "partner_of": "malung-ostra-fors-p-0138",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-136",
+            "role": "hustru",
+            "role_label": "sonh.",
+            "raw_text": "h f 94",
+            "birth_raw": "f 94",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-116",
+            "role": "hustru",
+            "role_label": "sonh.",
+            "raw_text": "h f 94",
+            "birth_raw": "f 94",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0140",
+        "farm_unit": "malung-ostra-fors-032",
+        "display_name": "Karin Olsdotter (änka)",
+        "birth_year": 1778,
+        "birth_year_variants": [
+          "1778"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-137",
+            "role": "husbonde",
+            "role_label": "änka/hb",
+            "raw_text": "d:o Ean Karin Olsdtr (f 78)",
+            "birth_raw": "f 78",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-117",
+            "role": "husbonde",
+            "role_label": "änka/hb",
+            "raw_text": "d:o E:a Karin Olsd:tr",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0141",
+        "farm_unit": "malung-ostra-fors-033",
+        "display_name": "Gabriel Larsson",
+        "birth_year": 1774,
+        "birth_year_variants": [
+          "1774"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-138",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Ingeb: Gabriel Larsson (f 74)",
+            "birth_raw": "f 74",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-118",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Ingeb Gabriel Larsson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0142",
+        "farm_unit": "malung-ostra-fors-033",
+        "display_name": "Hustru",
+        "birth_year": 1776,
+        "birth_year_variants": [
+          "1776"
+        ],
+        "partner_of": "malung-ostra-fors-p-0141",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-139",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 76",
+            "birth_raw": "f 76",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-118",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0143",
+        "farm_unit": "malung-ostra-fors-033",
+        "display_name": "Lars",
+        "birth_year": 1798,
+        "birth_year_variants": [
+          "1798"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-140",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Lars f 98",
+            "birth_raw": "f 98",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-119",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Lars f 98",
+            "birth_raw": "f 98",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0144",
+        "farm_unit": "malung-ostra-fors-033",
+        "display_name": "Halvar",
+        "birth_year": 1801,
+        "birth_year_variants": [
+          "1801"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-141",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Halfv f 1801",
+            "birth_raw": "f 1801",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-120",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Halfv f 1801 26/4.",
+            "birth_raw": "f 1801",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0145",
+        "farm_unit": "malung-ostra-fors-033",
+        "display_name": "Marit",
+        "birth_year": 1805,
+        "birth_year_variants": [
+          "1805"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-142",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Marit f 1805",
+            "birth_raw": "f 1805",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0146",
+        "farm_unit": "malung-ostra-fors-033",
+        "display_name": "Olof",
+        "birth_year": 1752,
+        "birth_year_variants": [
+          "1752"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-143",
+            "role": "befriad",
+            "role_label": "enkling",
+            "raw_text": "E Olof f 52 fattig",
+            "birth_raw": "f 52",
+            "exempt_note": "fattig",
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-121",
+            "role": "befriad",
+            "role_label": "enkling",
+            "raw_text": "E Olof f 52 fattig",
+            "birth_raw": "f 52",
+            "exempt_note": "fattig",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0147",
+        "farm_unit": "malung-ostra-fors-034",
+        "display_name": "Erik Olssons änka",
+        "birth_year": 1775,
+        "birth_year_variants": [
+          "1775"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-144",
+            "role": "husbonde",
+            "role_label": "änka/hb",
+            "raw_text": "Hb Ag Eric Olssons Ea (f 75)",
+            "birth_raw": "f 75",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-122",
+            "role": "husbonde",
+            "role_label": "änka/hb",
+            "raw_text": "H.äg Eric Olssons E:a",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0148",
+        "farm_unit": "malung-ostra-fors-034",
+        "display_name": "Olof",
+        "birth_year": 1798,
+        "birth_year_variants": [
+          "1798"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-145",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Olof f 98",
+            "birth_raw": "f 98",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-123",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Olof f 98",
+            "birth_raw": "f 98",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0149",
+        "farm_unit": "malung-ostra-fors-034",
+        "display_name": "Kerstin",
+        "birth_year": 1802,
+        "birth_year_variants": [
+          "1802"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-146",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Kjerst f 1802",
+            "birth_raw": "f 1802",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-124",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Kjerst f 1802",
+            "birth_raw": "f 1802",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0150",
+        "farm_unit": "malung-ostra-fors-034",
+        "display_name": "Halvar",
+        "birth_year": 1805,
+        "birth_year_variants": [
+          "1805"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-147",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Halfv f 1805.",
+            "birth_raw": "f 1805",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-125",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Halfv f 1805.",
+            "birth_raw": "f 1805",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0151",
+        "farm_unit": "malung-ostra-fors-035",
+        "display_name": "Erik Larsson",
+        "birth_year": 1785,
+        "birth_year_variants": [
+          "1785"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-148",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Brus Eric Larsson (f 85)",
+            "birth_raw": "f 85",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-126",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Brus Eric Larsson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0152",
+        "farm_unit": "malung-ostra-fors-035",
+        "display_name": "Hustru",
+        "birth_year": 1788,
+        "birth_year_variants": [
+          "1788"
+        ],
+        "partner_of": "malung-ostra-fors-p-0151",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-149",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 88",
+            "birth_raw": "f 88",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-126",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0153",
+        "farm_unit": "malung-ostra-fors-035",
+        "display_name": "Far",
+        "birth_year": 1753,
+        "birth_year_variants": [
+          "1753"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-150",
+            "role": "foralder",
+            "role_label": "far",
+            "raw_text": "Fadr f 53 fattig",
+            "birth_raw": "f 53",
+            "exempt_note": "fattig",
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-127",
+            "role": "foralder",
+            "role_label": "far",
+            "raw_text": "Fadr f 53 fattig",
+            "birth_raw": "f 53",
+            "exempt_note": "fattig",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0154",
+        "farm_unit": "malung-ostra-fors-035",
+        "display_name": "Mor",
+        "birth_year": 1764,
+        "birth_year_variants": [
+          "1764"
+        ],
+        "partner_of": "malung-ostra-fors-p-0153",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-151",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "h f 64.",
+            "birth_raw": "f 64",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-128",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "h f 64.",
+            "birth_raw": "f 64",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0155",
+        "farm_unit": "malung-ostra-fors-036",
+        "display_name": "Ingeborg Persdotter",
+        "birth_year": 1797,
+        "birth_year_variants": [
+          "1797"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-152",
+            "role": "husbonde",
+            "role_label": "piga/hb",
+            "raw_text": "d:o Pig Ingeb: Persdtr (f 97)",
+            "birth_raw": "f 97",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-129",
+            "role": "husbonde",
+            "role_label": "piga/hb",
+            "raw_text": "d:o Pig Ingeborg Persd:tr",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0156",
+        "farm_unit": "malung-ostra-fors-036",
+        "display_name": "Mor",
+        "birth_year": 1767,
+        "birth_year_variants": [
+          "1767"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-153",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "Modr f 67 myket fattig mäst Sjuk",
+            "birth_raw": "f 67",
+            "exempt_note": "myket fattig mäst Sjuk",
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-130",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "Modr f 67 Sjuk, mycket fattig Medl",
+            "birth_raw": "f 67",
+            "exempt_note": "Sjuk",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0157",
+        "farm_unit": "malung-ostra-fors-036",
+        "display_name": "L Erss",
+        "birth_year": 1758,
+        "birth_year_variants": [
+          "1758"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-154",
+            "role": "befriad",
+            "role_label": "enkling",
+            "raw_text": "Enkl L Erss f 58 fånig",
+            "birth_raw": "f 58",
+            "exempt_note": "fånig",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0158",
+        "farm_unit": "malung-ostra-fors-037",
+        "display_name": "Lars Olsson",
+        "birth_year": 1774,
+        "birth_year_variants": [
+          "1774"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-155",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Lars Olsson (f 74)",
+            "birth_raw": "f 74",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-132",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Lars Olsson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0159",
+        "farm_unit": "malung-ostra-fors-037",
+        "display_name": "Hustru",
+        "birth_year": 1778,
+        "birth_year_variants": [
+          "1778"
+        ],
+        "partner_of": "malung-ostra-fors-p-0158",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-156",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 78.",
+            "birth_raw": "f 78",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-132",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0160",
+        "farm_unit": "malung-ostra-fors-038",
+        "display_name": "Erik Ersson",
+        "birth_year": 1775,
+        "birth_year_variants": [
+          "1775"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-157",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Eric Ersson (f 75)",
+            "birth_raw": "f 75",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-133",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Eric Ersson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0161",
+        "farm_unit": "malung-ostra-fors-038",
+        "display_name": "Hustru",
+        "birth_year": 1775,
+        "birth_year_variants": [
+          "1775"
+        ],
+        "partner_of": "malung-ostra-fors-p-0160",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-158",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 75",
+            "birth_raw": "f 75",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-133",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0162",
+        "farm_unit": "malung-ostra-fors-038",
+        "display_name": "Mor",
+        "birth_year": 1750,
+        "birth_year_variants": [
+          "1750",
+          "1752"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-159",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "Modr f 50 fattig",
+            "birth_raw": "f 50",
+            "exempt_note": "fattig",
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-134",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "Modr f 52 fattig.",
+            "birth_raw": "f 52",
+            "exempt_note": "fattig",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0163",
+        "farm_unit": "malung-ostra-fors-039",
+        "display_name": "Olof Olsson",
+        "birth_year": 1786,
+        "birth_year_variants": [
+          "1786"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-160",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d: Borta Olof Olsson (f 86)",
+            "birth_raw": "f 86",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-135",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Borta Olof Olsson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0164",
+        "farm_unit": "malung-ostra-fors-039",
+        "display_name": "Hustru",
+        "birth_year": 1788,
+        "birth_year_variants": [
+          "1788"
+        ],
+        "partner_of": "malung-ostra-fors-p-0163",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-161",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 88.",
+            "birth_raw": "f 88",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-135",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0165",
+        "farm_unit": "malung-ostra-fors-040",
+        "display_name": "Jonas Olsson",
+        "birth_year": 1756,
+        "birth_year_variants": [
+          "1756"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-162",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Lajos Jonas Olsson (f 56.)",
+            "birth_raw": "f 56",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-136",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Lissjös Jonas Olsson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0166",
+        "farm_unit": "malung-ostra-fors-040",
+        "display_name": "Olof",
+        "birth_year": 1790,
+        "birth_year_variants": [
+          "1790"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-163",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Olof f 90",
+            "birth_raw": "f 90",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-137",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Olof f 90",
+            "birth_raw": "f 90",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0167",
+        "farm_unit": "malung-ostra-fors-040",
+        "display_name": "Halvar",
+        "birth_year": 1794,
+        "birth_year_variants": [
+          "1794"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-164",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Halfv f 94",
+            "birth_raw": "f 94",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-139",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Halfv f 94",
+            "birth_raw": "f 94",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0168",
+        "farm_unit": "malung-ostra-fors-040",
+        "display_name": "Kerstin",
+        "birth_year": 1798,
+        "birth_year_variants": [
+          "1798"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-165",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Kjerst f 98.",
+            "birth_raw": "f 98",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-140",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Kjerst f 98.",
+            "birth_raw": "f 98",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0169",
+        "farm_unit": "malung-ostra-fors-040",
+        "display_name": "Sonhustru",
+        "birth_year": 1797,
+        "birth_year_variants": [
+          "1797"
+        ],
+        "partner_of": "malung-ostra-fors-p-0166",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1822,
+            "entry_id": "1822-138",
+            "role": "hustru",
+            "role_label": "sonh.",
+            "raw_text": "h f 97(?)",
+            "birth_raw": "f 97",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0170",
+        "farm_unit": "malung-ostra-fors-041",
+        "display_name": "Jonas Olsson",
+        "birth_year": 1767,
+        "birth_year_variants": [
+          "1767"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-166",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Perjos Jonas Olsson (f 67)",
+            "birth_raw": "f 67",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-141",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Perjös Jonas Olsson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0171",
+        "farm_unit": "malung-ostra-fors-041",
+        "display_name": "Hustru",
+        "birth_year": 1772,
+        "birth_year_variants": [
+          "1772"
+        ],
+        "partner_of": "malung-ostra-fors-p-0170",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-167",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 72",
+            "birth_raw": "f 72",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-141",
+            "role": "hustru",
+            "role_label": "hustru (c2)",
+            "raw_text": "Bekräftad via kolumn Hustrur (1), ej namngiven i Anteckningar",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "inferred"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0172",
+        "farm_unit": "malung-ostra-fors-041",
+        "display_name": "Halvar",
+        "birth_year": 1789,
+        "birth_year_variants": [
+          "1789"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-168",
+            "role": "barn",
+            "role_label": "måg",
+            "raw_text": "Halfv f 89",
+            "birth_raw": "f 89",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-142",
+            "role": "barn",
+            "role_label": "måg",
+            "raw_text": "Halfv f 89",
+            "birth_raw": "f 89",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0173",
+        "farm_unit": "malung-ostra-fors-041",
+        "display_name": "Måghustru",
+        "birth_year": 1791,
+        "birth_year_variants": [
+          "1791"
+        ],
+        "partner_of": "malung-ostra-fors-p-0172",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-169",
+            "role": "hustru",
+            "role_label": "mågh.",
+            "raw_text": "h f 91",
+            "birth_raw": "f 91",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-143",
+            "role": "hustru",
+            "role_label": "mågh.",
+            "raw_text": "h f 91",
+            "birth_raw": "f 91",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0174",
+        "farm_unit": "malung-ostra-fors-041",
+        "display_name": "Olof",
+        "birth_year": 1805,
+        "birth_year_variants": [
+          "1805"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-170",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Olof f 1805",
+            "birth_raw": "f 1805",
+            "exempt_note": null,
+            "status": "present"
+          },
+          {
+            "year": 1822,
+            "entry_id": "1822-144",
+            "role": "barn",
+            "role_label": "son",
+            "raw_text": "Olof f 1805",
+            "birth_raw": "f 1805",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0175",
+        "farm_unit": "malung-ostra-fors-041",
+        "display_name": "Mor",
+        "birth_year": 1737,
+        "birth_year_variants": [
+          "1737"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-171",
+            "role": "foralder",
+            "role_label": "mor",
+            "raw_text": "Modr f 37 fattig",
+            "birth_raw": "f 37",
+            "exempt_note": "fattig",
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0176",
+        "farm_unit": "malung-ostra-fors-042",
+        "display_name": "Lars Olsson",
+        "birth_year": 1771,
+        "birth_year_variants": [
+          "1771"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-172",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Lissmarit Lars Olsson (f 71)",
+            "birth_raw": "f 71",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0177",
+        "farm_unit": "malung-ostra-fors-042",
+        "display_name": "Hustru",
+        "birth_year": 1770,
+        "birth_year_variants": [
+          "1770"
+        ],
+        "partner_of": "malung-ostra-fors-p-0176",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-173",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 70",
+            "birth_raw": "f 70",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0178",
+        "farm_unit": "malung-ostra-fors-042",
+        "display_name": "Brita",
+        "birth_year": 1803,
+        "birth_year_variants": [
+          "1803"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-174",
+            "role": "barn",
+            "role_label": "dotter",
+            "raw_text": "Brita f 1803.",
+            "birth_raw": "f 1803",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0179",
+        "farm_unit": "malung-ostra-fors-043",
+        "display_name": "Erik Olsson",
+        "birth_year": 1779,
+        "birth_year_variants": [
+          "1779"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-175",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Oles Eric Olsson (f 79)",
+            "birth_raw": "f 79",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0180",
+        "farm_unit": "malung-ostra-fors-043",
+        "display_name": "Hustru",
+        "birth_year": 1776,
+        "birth_year_variants": [
+          "1776"
+        ],
+        "partner_of": "malung-ostra-fors-p-0179",
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1821,
+            "entry_id": "1821-176",
+            "role": "hustru",
+            "role_label": "hustru",
+            "raw_text": "h f 76",
+            "birth_raw": "f 76",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0181",
+        "farm_unit": "malung-ostra-fors-044",
+        "display_name": "Per Anderssons änka",
+        "birth_year": null,
+        "birth_year_variants": [],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1822,
+            "entry_id": "1822-1",
+            "role": "husbonde",
+            "role_label": "änka/hb",
+            "raw_text": "H.äg Tjäder Per Anderss: E:a",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0182",
+        "farm_unit": "malung-ostra-fors-044",
+        "display_name": "Karin",
+        "birth_year": 1801,
+        "birth_year_variants": [
+          "1801"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1822,
+            "entry_id": "1822-2",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Karin f 1801.",
+            "birth_raw": "f 1801",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0183",
+        "farm_unit": "malung-ostra-fors-045",
+        "display_name": "Brita Olsdotter (änka)",
+        "birth_year": null,
+        "birth_year_variants": [],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1822,
+            "entry_id": "1822-3",
+            "role": "husbonde",
+            "role_label": "änka/hb",
+            "raw_text": "d:o E:a Brita Olsd:tr",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0184",
+        "farm_unit": "malung-ostra-fors-045",
+        "display_name": "Brita",
+        "birth_year": 1800,
+        "birth_year_variants": [
+          "1800"
+        ],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1822,
+            "entry_id": "1822-4",
+            "role": "hushall",
+            "role_label": "hushåll",
+            "raw_text": "Brita f 1800",
+            "birth_raw": "f 1800",
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      },
+      {
+        "id": "malung-ostra-fors-p-0185",
+        "farm_unit": "malung-ostra-fors-046",
+        "display_name": "Lars Ersson",
+        "birth_year": null,
+        "birth_year_variants": [],
+        "partner_of": null,
+        "notes": null,
+        "mentions": [
+          {
+            "year": 1822,
+            "entry_id": "1822-131",
+            "role": "husbonde",
+            "role_label": "hb",
+            "raw_text": "d:o Lars Ersson",
+            "birth_raw": null,
+            "exempt_note": null,
+            "status": "present"
+          }
+        ]
+      }
+    ]
   }
 }

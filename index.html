@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Malungs mantalslängder</title>
-<meta name="mantal-static" content="899e676d77">
-<link rel="stylesheet" href="./style.css?v=899e676d77">
+<meta name="mantal-static" content="b92af9be54">
+<link rel="stylesheet" href="./style.css?v=b92af9be54">
 </head>
 <body>
 
@@ -37,6 +37,15 @@
     <button data-cm="raw">Lager 1: Rå källa</button>
   </div>
 
+  <div class="grp" id="personMode" style="display:none">
+    <button data-pmode="collapsed">Gårdar</button>
+    <button class="active" data-pmode="expanded">+ Personer (Gantt)</button>
+  </div>
+  <select id="personSort" style="display:none" title="Sortera personer inom hushåll">
+    <option value="birth_pairs">Personer: Födelseår (par ihop)</option>
+    <option value="birth_strict">Personer: Strikt födelseår</option>
+  </select>
+
   <select id="sjokFilter" title="Filtrera på by-sjok"></select>
   <select id="placeFilter" title="Filtrera på by"></select>
   <select id="sortMode" title="Sortera gårdar"></select>
@@ -53,6 +62,6 @@
 
 <div id="toast" class="toast"></div>
 
-<script src="./app.js?v=899e676d77"></script>
+<script src="./app.js?v=b92af9be54"></script>
 </body>
 </html>
