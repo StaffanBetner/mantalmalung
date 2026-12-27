@@ -284,7 +284,7 @@ function diffConcepts(prevRec, curRec, yrPrev, yrCur) {
 function expandBirthYears(text, yr) {
   if (!text || yr < 1800) return text;
   const yyCut = yr % 100;
-  return String(text).replace(/\bf\.?\s*(\d{2,4})\b/g, (m, digits) => {
+  let out = String(text).replace(/\bf\.?\s*(\d{2,4})\b/g, (m, digits) => {
     if (digits.length === 4) return `f. ${digits}`;
     if (digits.length === 2) {
       const n = Number(digits);
@@ -293,6 +293,14 @@ function expandBirthYears(text, yr) {
     }
     return m;
   });
+  if (yr >= 1827) {
+    out = out.replace(/(?<![/\d])(\d{2})(?![/\d]|\s*(?:Rdr?|Rd\.?|kan))/gi, (m, digits) => {
+      const n = Number(digits);
+      const full = n > yyCut ? 1700 + n : 1800 + n;
+      return `f. ${full}`;
+    });
+  }
+  return out;
 }
 
 function hasRichPersons(uid) {
@@ -420,7 +428,7 @@ function headColumnInfo(rec, y, roleLabel) {
   if (roleLabel === "änka/hb") {
     if ((cc.hustru || 0) >= 1) return { label: "1 h", deductKey: "hustru", kind: "norm" };
     if ((cc.bonde || 0) >= 1) return { label: "1 b", deductKey: "bonde", kind: "norm" };
-    if (y >= 1800 && parseNum(vals.befr_q) > 0) return { label: "befr", deductKey: null, kind: "befr" };
+    if (y >= 1800 && (parseNum(vals.bef_q) > 0 || parseNum(vals.befr_q) > 0)) return { label: "befr", deductKey: null, kind: "befr" };
     return { label: "ej i h", deductKey: null, kind: "none" };
   }
 
@@ -429,17 +437,18 @@ function headColumnInfo(rec, y, roleLabel) {
     if ((cc.piga || 0) >= 1) return { label: "1 p", deductKey: "piga", kind: "norm" };
     if ((cc.dotter || 0) >= 1) return { label: "1 d", deductKey: "dotter", kind: "norm" };
     if ((cc.hustru || 0) >= 1) return { label: "1 h", deductKey: "hustru", kind: "norm" };
-    if (y >= 1800 && parseNum(vals.befr_q) > 0) return { label: "befr", deductKey: null, kind: "befr" };
+    if (y >= 1800 && (parseNum(vals.bef_q) > 0 || parseNum(vals.befr_q) > 0)) return { label: "befr", deductKey: null, kind: "befr" };
     return { label: "ej i kol.", deductKey: null, kind: "none" };
   }
 
   // Manlig husbonde / soldat
   if ((cc.bonde || 0) >= 1) return { label: "1 b", deductKey: "bonde", kind: "norm" };
   if (roleLabel === "sold./hb" && (cc.knekt || 0) >= 1) return { label: "1 kn", deductKey: "knekt", kind: "norm" };
+  if (roleLabel === "sold./hb" && y >= 1800 && parseNum(vals.gem) > 0) return { label: "befr (sold.)", deductKey: null, kind: "befr" };
   if (/\b(son|måg|mågh)\b/i.test(e.raw_name || "") && (cc.son || 0) >= 1) {
     return { label: "1 s", deductKey: "son", kind: "norm" };
   }
-  if (y >= 1800 && parseNum(vals.befr_m) > 0) return { label: "befr", deductKey: null, kind: "befr" };
+  if (y >= 1800 && (parseNum(vals.bef_m) > 0 || parseNum(vals.befr_m) > 0)) return { label: "befr", deductKey: null, kind: "befr" };
   return { label: "ej i b", deductKey: null, kind: "none" };
 }
 
@@ -473,13 +482,22 @@ function anonItemsForYear(rec, y, uPersons) {
   const vals = activeValues(e);
   if (y >= 1800) {
     const items = [];
-    const um = parseNum(vals.und_m);
-    const uq = parseNum(vals.und_q);
-    if (um || uq) {
-      const parts = [];
-      if (um) parts.push(`${fmtNum(um)} m`);
-      if (uq) parts.push(`${fmtNum(uq)} k`);
-      items.push(`${parts.join(", ")} underår.`);
+    const allRows = [e, ...(rec.subs || [])];
+    const um = allRows.reduce((s, r) => s + parseNum(activeValues(r).und_m), 0);
+    const uq = allRows.reduce((s, r) => s + parseNum(activeValues(r).und_q), 0);
+    const namedUnder = uPersons.reduce(
+      (n, p) => n + (p.mentions || []).filter(m => m.year === y && m.role_label === "underår.").length,
+      0
+    );
+    if ((um + uq) > namedUnder) {
+      if (namedUnder === 0) {
+        const parts = [];
+        if (um) parts.push(`${fmtNum(um)} m`);
+        if (uq) parts.push(`${fmtNum(uq)} k`);
+        items.push(`${parts.join(", ")} underår.`);
+      } else {
+        items.push(`${fmtNum((um + uq) - namedUnder)} ej namng. underår.`);
+      }
     }
     if (parseNum(vals.c1) > 0 && parseNum(vals.c2) > 0) {
       const hasWife = uPersons.some(p => (p.mentions || []).some(m => m.year === y && m.role === "hustru"));
