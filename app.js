@@ -389,6 +389,78 @@ function packPersonLanes(list, years, mode) {
   return lanes;
 }
 
+function headColumnInfo(rec, y, roleLabel) {
+  if (!rec) return { label: null, deductKey: null, kind: "none" };
+  const e = rec.entry;
+  const cc = conceptCounts(e, [], y);
+  const vals = activeValues(e);
+  const keysWithVal = Object.keys(cc).filter(k => cc[k] > 0);
+
+  // Utbruten underrad med egna siffror (t.ex. inbrukare 2 inh, piga 1 p)
+  if (e.parent) {
+    const tot = sumCounts(cc);
+    return tot > 0
+      ? { label: fmtCounts(cc), deductKey: "__ALL__", kind: "norm" }
+      : { label: "fri", deductKey: null, kind: "none" };
+  }
+
+  // Klumpsumma (t.ex. 1642–1643 eller 1652 Prästgården 10 tot)
+  if (keysWithVal.length === 1 && keysWithVal[0] === "other") {
+    const v = cc.other;
+    return { label: v === 1 ? "1 tot" : `i ${fmtNum(v)} tot`, deductKey: "other", kind: "norm" };
+  }
+
+  // Änka / kvinnlig brukare
+  if (roleLabel === "änka/hb") {
+    if ((cc.hustru || 0) >= 1) return { label: "1 h", deductKey: "hustru", kind: "norm" };
+    if ((cc.bonde || 0) >= 1) return { label: "1 b", deductKey: "bonde", kind: "norm" };
+    if (y >= 1800 && parseNum(vals.befr_q) > 0) return { label: "befr", deductKey: null, kind: "befr" };
+    return { label: "ej i h", deductKey: null, kind: "none" };
+  }
+
+  // Piga som husbonde
+  if (roleLabel === "piga/hb") {
+    if ((cc.piga || 0) >= 1) return { label: "1 p", deductKey: "piga", kind: "norm" };
+    if ((cc.dotter || 0) >= 1) return { label: "1 d", deductKey: "dotter", kind: "norm" };
+    if ((cc.hustru || 0) >= 1) return { label: "1 h", deductKey: "hustru", kind: "norm" };
+    if (y >= 1800 && parseNum(vals.befr_q) > 0) return { label: "befr", deductKey: null, kind: "befr" };
+    return { label: "ej i kol.", deductKey: null, kind: "none" };
+  }
+
+  // Manlig husbonde / soldat
+  if ((cc.bonde || 0) >= 1) return { label: "1 b", deductKey: "bonde", kind: "norm" };
+  if (roleLabel === "sold./hb" && (cc.knekt || 0) >= 1) return { label: "1 kn", deductKey: "knekt", kind: "norm" };
+  if (/\b(son|måg|mågh)\b/i.test(e.raw_name || "") && (cc.son || 0) >= 1) {
+    return { label: "1 s", deductKey: "son", kind: "norm" };
+  }
+  if (y >= 1800 && parseNum(vals.befr_m) > 0) return { label: "befr", deductKey: null, kind: "befr" };
+  return { label: "ej i b", deductKey: null, kind: "none" };
+}
+
+function mentionColumnTag(m, rec, y) {
+  if (!rec) return null;
+  if (m.role === "husbonde") {
+    const info = headColumnInfo(rec, y, m.role_label);
+    return info.label ? { label: info.label, kind: info.kind } : null;
+  }
+  if (m.status === "inferred") {
+    return { label: "1 h", kind: "norm" };
+  }
+  if (y < 1800) {
+    const subE = IDX.entryById[m.entry_id];
+    if (!subE) return null;
+    const scc = conceptCounts(subE, [], y);
+    if (sumCounts(scc) > 0) return { label: fmtCounts(scc), kind: "norm" };
+    return { label: "fri", kind: "none" };
+  }
+  // 1800-tal: bara källsäkra kolumner (befriade och husbondens hustru i c2)
+  if (m.role === "befriad") return { label: "befr", kind: "befr" };
+  if (m.role === "hustru" && m.role_label === "hustru" && parseNum(activeValues(rec.entry).c2) > 0) {
+    return { label: "1 h", kind: "norm" };
+  }
+  return null;
+}
+
 function anonItemsForYear(rec, y, uPersons) {
   if (!rec) return [];
   const e = rec.entry;
@@ -409,13 +481,16 @@ function anonItemsForYear(rec, y, uPersons) {
     }
     return items;
   }
-  // 1600-tal: anonyma kolumnantal utöver huvudradens namngivna brukare
+  // 1600-tal: dra ENDAST bort den kolumn som husbonden bevisligen står i (aldrig felaktigt hustru när b är tom!)
+  const headMention = uPersons
+    .flatMap(p => p.mentions || [])
+    .find(m => m.year === y && m.role === "husbonde");
+  const info = headColumnInfo(rec, y, headMention?.role_label || "hb");
+  if (info.deductKey === "__ALL__") return [];
+
   const cc = { ...conceptCounts(e, [], y) };
-  for (const headKey of ["bonde", "hustru", "son", "dotter", "piga", "drang", "other"]) {
-    if ((cc[headKey] || 0) >= 1) {
-      cc[headKey] -= 1;
-      break;
-    }
+  if (info.deductKey && (cc[info.deductKey] || 0) >= 1) {
+    cc[info.deductKey] -= 1;
   }
   const items = [];
   for (const k of CONCEPT_ORDER) {
@@ -426,9 +501,8 @@ function anonItemsForYear(rec, y, uPersons) {
   return items;
 }
 
-function renderPersonRows(u, years, uym) {
+function renderPersonRows(u, years, uym, lanes) {
   const uPersons = IDX.personsByUnit[u.id] || [];
-  const lanes = packPersonLanes(uPersons, years, st.personSort);
   if (!lanes.length) return "";
 
   const anonByYear = years.map(y => anonItemsForYear(uym[y], y, uPersons));
@@ -436,13 +510,11 @@ function renderPersonRows(u, years, uym) {
   const n = years.length;
   let h = "";
 
-  lanes.forEach((lane, lIdx) => {
-    const isLastLane = !hasAnon && lIdx === lanes.length - 1;
+  lanes.forEach((lane) => {
     const startMap = Object.fromEntries(lane.map(it => [it.startIdx, it]));
 
-    // Rad A: Personens namnbalk (1A: in-line i tidslinjen med sticky-etikett)
-    h += `<tr class="pl-hdr${isLastLane ? " prow-last-pair" : ""}">`;
-    h += `<td class="sticky-col pl-gutter" rowspan="2"></td>`;
+    // Rad A: Personens namnbalk (ingen vänstercell — täcks av gårdens rowspan)
+    h += `<tr class="pl-hdr">`;
     let i = 0;
     while (i < n) {
       const it = startMap[i];
@@ -473,8 +545,8 @@ function renderPersonRows(u, years, uym) {
     }
     h += `</tr>`;
 
-    // Rad B: Årsrutor med källans text + tydlig hb-markering år för år
-    h += `<tr class="pl-yrs${isLastLane ? " prow-last" : ""}">`;
+    // Rad B: Årsrutor med källans text + tydlig hb-etikett + säker kolumn-tagg
+    h += `<tr class="pl-yrs">`;
     for (let yi = 0; yi < n; yi++) {
       const it = lane.find(x => yi >= x.startIdx && yi <= x.endIdx);
       if (!it) {
@@ -495,6 +567,10 @@ function renderPersonRows(u, years, uym) {
       const isSelCell = st.sel && st.sel.pid === p.id && st.sel.year === y;
       const tagCls = isHb ? "ptag-hb" : `ptag-${m.role}`;
       const rawTxt = isInf ? "ej i anteckn. (1 h i kol.)" : expandBirthYears(m.raw_text, y);
+      const colTag = mentionColumnTag(m, uym[y], y);
+      const colHtml = colTag
+        ? `<span class="pcol${colTag.kind === "none" ? " pcol-none" : (colTag.kind === "befr" ? " pcol-befr" : "")}" title="Kolumn i mantalslängden">${esc(colTag.label)}</span>`
+        : "";
       const boxCls = [
         "pl-box",
         isHb ? "is-hb" : "",
@@ -506,7 +582,7 @@ function renderPersonRows(u, years, uym) {
 
       h += `<td>
         <div class="${boxCls}" onclick="selPerson('${u.id}', '${p.id}', ${y})" title="${esc(`${y}: ${m.role_label} — ${m.raw_text}`)}">
-          <div><span class="ptag ${tagCls}">${esc(m.role_label)}</span></div>
+          <div class="pl-top"><span class="ptag ${tagCls}">${esc(m.role_label)}</span>${colHtml}</div>
           <div class="pl-raw">${esc(rawTxt)}</div>
         </div>
       </td>`;
@@ -514,18 +590,70 @@ function renderPersonRows(u, years, uym) {
     h += `</tr>`;
   });
 
-  // 3B: En enda lugn samlingsrad för Ej namngivna
-  if (hasAnon) {
-    h += `<tr class="prow prow-und prow-last"><td class="sticky-col pcell-anon">Ej namngivna</td>`;
-    for (const items of anonByYear) {
-      if (!items.length) {
-        h += `<td class="pund"><span class="pund-empty">—</span></td>`;
-      } else {
-        h += `<td class="pund"><div class="pund-wrap">${items.map(txt => `<span class="ptag-anon">${esc(txt)}</span>`).join("")}</div></td>`;
-      }
+  // Alt C fotrad: sammanslagen Ej namngivna + Summa / diff / not
+  h += `<tr class="pftr"><td class="sticky-col pftr-lbl">${hasAnon ? "Ej namng. / Summa" : "Summa"}</td>`;
+  for (let j = 0; j < n; j++) {
+    const y = years[j];
+    const rec = uym[y];
+    if (!rec) {
+      h += `<td class="pftr-empty">—</td>`;
+      continue;
     }
-    h += `</tr>`;
+    const e = rec.entry;
+    const lk = rec.link;
+    const pY = j > 0 ? years[j - 1] : null;
+    const pRec = pY ? uym[pY] : null;
+    const df = pY ? diffConcepts(pRec, rec, pY, y) : [];
+    const ccAll = conceptCounts(e, rec.subs, y);
+    const ccMain = conceptCounts(e, [], y);
+    const totAll = sumCounts(ccAll);
+    const totMain = sumCounts(ccMain);
+    const exAll = exemptCount(e, rec.subs, y);
+    const hasValSubs = rec.subs.some(s => sumCounts(conceptCounts(s, [], y)) > 0);
+    const hasCorr = (e.applied_corrections || []).length > 0;
+    const isSel = st.sel && st.sel.uid === u.id && st.sel.year === y && !st.sel.pid;
+    const isUnc = lk.status === "uncertain";
+    const isProp = lk.status === "proposed";
+
+    let fCls = "pftr-cell";
+    if (isSel) fCls += " sel";
+    else if (isUnc) fCls += " unc";
+    else if (hasCorr) fCls += " corr";
+
+    const hostEntry = e.parent ? IDX.entryById[e.parent] : null;
+    const hostTag = hostEntry
+      ? `<div class="host-tag" title="Underrad i källan under ${esc(hostEntry.raw_name)}">${esc(e.raw_relation || "underhushåll")} hos ${esc(hostEntry.raw_name)}</div>`
+      : "";
+    const detachedHtml = (rec.detachedSubs || []).map(({ sub, link }) => {
+      const targetU = (BUNDLE.farm_units.farm_units || []).find(x => x.id === link.farm_unit);
+      const tName = IDX.tenuresByUnit[link.farm_unit]?.[0]?.display_name || (targetU ? unitTitle(targetU) : link.farm_unit);
+      return `<div class="sub-ref" onclick="event.stopPropagation(); selCell('${link.farm_unit}', ${y})">↗ ${esc(sub.raw_relation)}: ${esc(tName)}</div>`;
+    }).join("");
+    const totBadge = hasValSubs && totMain > 0
+      ? `${fmtNum(totMain)}+${fmtNum(totAll - totMain)} p`
+      : `${fmtNum(totAll)} p`;
+
+    const anonItems = anonByYear[j];
+    const anonHtml = anonItems.length
+      ? `<div class="pftr-anon">${anonItems.map(txt => `<span class="ptag-anon">${esc(txt)}</span>`).join("")}</div>`
+      : "";
+
+    h += `<td class="${fCls}" onclick="selCell('${u.id}', ${y})" title="Klicka för att öppna hushållet ${y} i Inspektorn">
+      ${hostTag}
+      ${anonHtml}
+      <div class="pftr-tot">
+        <span class="b bs">${totBadge}</span>
+        ${exAll ? `<span class="b bo" title="Befriade personer (indelta, överåriga, underåriga)">+${fmtNum(exAll)} befr</span>` : ""}
+        ${isUnc ? `<span class="b bu" title="${esc(lk.rationale || "")}">? ${Math.round(lk.confidence * 100)}%</span>` : ""}
+        ${isProp ? `<span class="b bp" title="Föreslagen länk (ej manuellt godkänd)">föresl.</span>` : ""}
+        ${df.length && st.hiChg ? `<span class="b ${(!pRec && pY) ? "bn" : "bd"}">${esc(df.join(", "))}</span>` : ""}
+        ${hasCorr ? `<span class="b bc">${st.critMode === "corr" ? "L2-korr." : "Skrivfel"}</span>` : ""}
+        ${e.marginal_note ? `<span class="b bo" title="${esc(e.marginal_note)}">not</span>` : ""}
+      </div>
+      ${detachedHtml}
+    </td>`;
   }
+  h += `</tr>`;
   return h;
 }
 
@@ -680,11 +808,14 @@ function renderTimeline() {
 
       // Rad 1: fryst gårdskolumn + grå brukarbanor (tenures)
       const uPersons = IDX.personsByUnit[u.id] || [];
-      const pOpen = isUnitPersonsOpen(u.id);
+      const pOpenReq = isUnitPersonsOpen(u.id);
+      const lanes = pOpenReq ? packPersonLanes(uPersons, years, st.personSort) : [];
+      const pOpen = pOpenReq && lanes.length > 0;
       const pBtn = uPersons.length
         ? `<div><button class="ptog${pOpen ? " open" : ""}" onclick="event.stopPropagation(); toggleUnitPersons('${u.id}')">${pOpen ? "▾" : "▸"} ${uPersons.length} pers</button></div>`
         : "";
-      h += `<tr><td class="sticky-col fid" rowspan="2" onclick="selUnit('${u.id}')">
+      const fidRowspan = pOpen ? (1 + lanes.length * 2) : 2;
+      h += `<tr><td class="sticky-col fid${pOpen ? " fid-open" : ""}" rowspan="${fidRowspan}" onclick="selUnit('${u.id}')">
         <div class="ft">${esc(unitTitle(u))} ${hasUnc ? '<span class="b bu">[?]</span>' : ""}</div>
         <div class="fs">${esc(u.id)} · ${esc(uPlaceName)}</div>
         ${u.notes ? `<div class="fs" style="color:#475569">${esc(u.notes.slice(0, 48))}</div>` : ""}
@@ -700,16 +831,26 @@ function renderTimeline() {
           while (endIdx + 1 < years.length && years[endIdx + 1] <= t.year_to) endIdx++;
           const span = endIdx - i + 1;
           const mCls = t.manual ? " manual" : "";
-          h += `<td class="tbar${mCls}" colspan="${span}" onclick="selCell('${u.id}', ${t.year_from})" title="Klicka för att visa/redigera brukarbana">${esc(t.display_name)}${t.meta_note ? `<span class="tm">${esc(t.meta_note)}</span>` : ""}</td>`;
+          const inner = span > 1
+            ? `<span class="sticky-bar-lbl">${esc(t.display_name)}${t.meta_note ? `<span class="tm" style="display:inline;margin-left:4px">· ${esc(t.meta_note)}</span>` : ""}</span>`
+            : `${esc(t.display_name)}${t.meta_note ? `<span class="tm">${esc(t.meta_note)}</span>` : ""}`;
+          h += `<td class="tbar${mCls}" colspan="${span}" onclick="selCell('${u.id}', ${t.year_from})" title="Klicka för att visa/redigera brukarbana">${inner}</td>`;
           i += span;
         } else {
           h += `<td class="tempty"></td>`;
           i++;
         }
       }
-      h += `</tr><tr>`;
+      h += `</tr>`;
 
-      // Rad 2: råavskrift per år (Lager 1) + badges
+      if (pOpen) {
+        // Alt C: direkt personspår under toppbalken + sammanslagen Ej namng./Summa-fotrad längst ned
+        h += renderPersonRows(u, years, uym, lanes);
+        continue;
+      }
+
+      // Ihopfällt läge: klassisk gårdsrad med råavskrift + kolumner + badges
+      h += `<tr>`;
       for (let j = 0; j < years.length; j++) {
         const y = years[j];
         const rec = uym[y];
@@ -733,20 +874,19 @@ function renderTimeline() {
         const isUnc = lk.status === "uncertain";
         const isProp = lk.status === "proposed";
 
-        let cls = pOpen ? "ec ec-compact" : "ec";
+        let cls = "ec";
         if (isSel) cls += " sel";
         else if (isUnc) cls += " unc";
         else if (hasCorr) cls += " corr";
-        else if (!pOpen && st.hiChg && !pRec && pY) cls += " isnew";
-        else if (!pOpen && st.hiChg && df.length) cls += " chg";
+        else if (st.hiChg && !pRec && pY) cls += " isnew";
+        else if (st.hiChg && df.length) cls += " chg";
 
-        // Om cellen själv är en utbruten underrad: visa vilken värdgård den stod under i källan
         const hostEntry = e.parent ? IDX.entryById[e.parent] : null;
         const hostTag = hostEntry
           ? `<div class="host-tag" title="Underrad i källan under ${esc(hostEntry.raw_name)}">${esc(e.raw_relation || "underhushåll")} hos ${esc(hostEntry.raw_name)}</div>`
           : "";
 
-        const subHtml = (!pOpen && rec.subs.length)
+        const subHtml = rec.subs.length
           ? `<div class="sublist">${rec.subs.map(s => {
               const scc = conceptCounts(s, [], y);
               const stot = sumCounts(scc);
@@ -762,7 +902,6 @@ function renderTimeline() {
             }).join("")}</div>`
           : "";
 
-        // Diskret klickbar hänvisning för underrader som brutits ut till egna FarmUnits (ingen dubbelräkning)
         const detachedHtml = (rec.detachedSubs || []).map(({ sub, link }) => {
           const targetU = (BUNDLE.farm_units.farm_units || []).find(x => x.id === link.farm_unit);
           const tName = IDX.tenuresByUnit[link.farm_unit]?.[0]?.display_name || (targetU ? unitTitle(targetU) : link.farm_unit);
@@ -773,45 +912,24 @@ function renderTimeline() {
           ? `${fmtNum(totMain)}+${fmtNum(totAll - totMain)} p`
           : `${fmtNum(totAll)} p`;
 
-        if (pOpen) {
-          // 2B: Kompakt gårdslist (bara siffror/taggar — källnamnen bor i personspåren under)
-          h += `<td class="${cls}" onclick="selCell('${u.id}', ${y})">
-            ${hostTag}
-            <div class="cl">${esc(fmtCounts(ccMain))}</div>
-            <div class="badges">
-              <span class="b bs">${totBadge}</span>
-              ${exAll ? `<span class="b bo" title="Befriade personer (indelta, överåriga, underåriga)">+${fmtNum(exAll)} befr</span>` : ""}
-              ${isUnc ? `<span class="b bu" title="${esc(lk.rationale || "")}">? ${Math.round(lk.confidence * 100)}%</span>` : ""}
-              ${isProp ? `<span class="b bp" title="Föreslagen länk (ej manuellt godkänd)">föresl.</span>` : ""}
-              ${df.length && st.hiChg ? `<span class="b ${(!pRec && pY) ? "bn" : "bd"}">${esc(df.join(", "))}</span>` : ""}
-              ${hasCorr ? `<span class="b bc">${st.critMode === "corr" ? "L2-korr." : "Skrivfel"}</span>` : ""}
-              ${e.marginal_note ? `<span class="b bo" title="${esc(e.marginal_note)}">not</span>` : ""}
-            </div>
-            ${detachedHtml}
-          </td>`;
-        } else {
-          h += `<td class="${cls}" onclick="selCell('${u.id}', ${y})">
-            ${hostTag}
-            <div class="rn">${esc(e.raw_name)}${e.raw_birth ? `<span class="birth-tag" title="${esc(e.raw_birth)}">${esc(expandBirthYears(e.raw_birth, y))}</span>` : ""}</div>
-            <div class="cl">${esc(fmtCounts(ccMain))}</div>
-            ${subHtml}
-            ${detachedHtml}
-            <div class="badges">
-              <span class="b bs">${totBadge}</span>
-              ${exAll ? `<span class="b bo" title="Befriade personer (indelta, överåriga, underåriga)">+${fmtNum(exAll)} befr</span>` : ""}
-              ${isUnc ? `<span class="b bu" title="${esc(lk.rationale || "")}">? ${Math.round(lk.confidence * 100)}%</span>` : ""}
-              ${isProp ? `<span class="b bp" title="Föreslagen länk (ej manuellt godkänd)">föresl.</span>` : ""}
-              ${df.length && st.hiChg ? `<span class="b ${(!pRec && pY) ? "bn" : "bd"}">${esc(df.join(", "))}</span>` : ""}
-              ${hasCorr ? `<span class="b bc">${st.critMode === "corr" ? "L2-korr." : "Skrivfel"}</span>` : ""}
-              ${e.marginal_note ? `<span class="b bo" title="${esc(e.marginal_note)}">not</span>` : ""}
-            </div>
-          </td>`;
-        }
+        h += `<td class="${cls}" onclick="selCell('${u.id}', ${y})">
+          ${hostTag}
+          <div class="rn">${esc(e.raw_name)}${e.raw_birth ? `<span class="birth-tag" title="${esc(e.raw_birth)}">${esc(expandBirthYears(e.raw_birth, y))}</span>` : ""}</div>
+          <div class="cl">${esc(fmtCounts(ccMain))}</div>
+          ${subHtml}
+          ${detachedHtml}
+          <div class="badges">
+            <span class="b bs">${totBadge}</span>
+            ${exAll ? `<span class="b bo" title="Befriade personer (indelta, överåriga, underåriga)">+${fmtNum(exAll)} befr</span>` : ""}
+            ${isUnc ? `<span class="b bu" title="${esc(lk.rationale || "")}">? ${Math.round(lk.confidence * 100)}%</span>` : ""}
+            ${isProp ? `<span class="b bp" title="Föreslagen länk (ej manuellt godkänd)">föresl.</span>` : ""}
+            ${df.length && st.hiChg ? `<span class="b ${(!pRec && pY) ? "bn" : "bd"}">${esc(df.join(", "))}</span>` : ""}
+            ${hasCorr ? `<span class="b bc">${st.critMode === "corr" ? "L2-korr." : "Skrivfel"}</span>` : ""}
+            ${e.marginal_note ? `<span class="b bo" title="${esc(e.marginal_note)}">not</span>` : ""}
+          </div>
+        </td>`;
       }
       h += `</tr>`;
-      if (pOpen) {
-        h += renderPersonRows(u, years, uym);
-      }
     }
   }
   return h + `</tbody></table>`;
